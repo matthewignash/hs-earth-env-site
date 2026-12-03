@@ -169,6 +169,18 @@ breadcrumbs:
     <li>What happens to stress on a fault between one earthquake and the next?</li>
   </ul>
   <p>You may decide that what you found is a chain and not a loop. If you can show why it does not close, that counts.</p>
+  <p><strong>An example from Unit 1.</strong> This is the Arctic sea ice loop. It shows what a finished loop needs. Your loop will be about your event.</p>
+  {% set model = "loop" %}{% include "partials/model-box.njk" %}
+  <div class="model-text">
+    <p>The same loop in words:</p>
+    <ol>
+      <li>Air temperature goes up. Warmer air <strong>melts</strong> sea ice.</li>
+      <li>Less sea ice <strong>uncovers</strong> dark open water.</li>
+      <li>Dark open water <strong>absorbs</strong> more sunlight.</li>
+      <li>The absorbed sunlight <strong>warms</strong> the air. The loop is back where it started.</li>
+    </ol>
+    <p>Sign test: I pushed air temperature up, and it came back bigger, because dark open water absorbs the sunlight the ice used to reflect. Sign: +.</p>
+  </div>
 </div>
 
 <h2>Using AI</h2>
@@ -229,3 +241,4 @@ breadcrumbs:
 
 <script src="/assets/event-tabs.js" defer></script>
 <script src="/assets/step-checklist.js" defer></script>
+<script src="/assets/models/load.js" defer></script>

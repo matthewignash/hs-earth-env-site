@@ -100,7 +100,7 @@ export function createStage(box) {
   if (!renderer) return null;
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(35, 4 / 3, 0.1, 100);
-  camera.position.set(0, 5, 11);
+  camera.position.set(0, 5.5, 9.5);
   camera.lookAt(0, 0, 0);
   const world = makeWorld(scene);
   const labels = [];
