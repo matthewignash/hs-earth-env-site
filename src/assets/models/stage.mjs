@@ -24,13 +24,15 @@ function makeWorld(scene) {
   return world;
 }
 
-function placeLabels(labels, camera) {
+function placeLabels(labels, camera, view) {
   const at = new THREE.Vector3();
   labels.forEach(({ el, target, lift }) => {
     target.getWorldPosition(at);
     at.y += lift;
     at.project(camera);
-    el.style.left = (at.x + 1) * 50 + '%';
+    const half = el.offsetWidth / 2 + 4;
+    const x = (at.x + 1) / 2 * view.clientWidth;
+    el.style.left = Math.max(half, Math.min(view.clientWidth - half, x)) + 'px';
     el.style.top = (1 - at.y) * 50 + '%';
   });
 }
@@ -48,7 +50,7 @@ function fitToView(view, renderer, camera, render) {
 function turnByDrag(view, world, render) {
   let lastX = null;
   view.addEventListener('pointerdown', e => { lastX = e.clientX; view.setPointerCapture(e.pointerId); });
-  view.addEventListener('pointerup', () => { lastX = null; });
+  ['pointerup', 'pointercancel'].forEach(type => view.addEventListener(type, () => { lastX = null; }));
   view.addEventListener('pointermove', e => {
     if (lastX === null) return;
     world.rotation.y += (e.clientX - lastX) * 0.01;
@@ -104,7 +106,7 @@ export function createStage(box) {
   camera.lookAt(0, 0, 0);
   const world = makeWorld(scene);
   const labels = [];
-  const render = () => { renderer.render(scene, camera); placeLabels(labels, camera); };
+  const render = () => { renderer.render(scene, camera); placeLabels(labels, camera, view); };
   fitToView(view, renderer, camera, render);
   turnByDrag(view, world, render);
   const turn = by => () => { world.rotation.y += by; render(); };

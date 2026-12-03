@@ -6,7 +6,7 @@
   { "id": "step-where", "tab": "Where", "title": "Step 3: Where", "when": "R6",
     "checks": ["I made my own copy of the poster template.", "My map shows my event and the plates involved.", "The source is under my map."] },
   { "id": "step-cause", "tab": "Cause", "title": "Step 4: Cause", "when": "R6",
-    "checks": ["My diagram shows the plates.", "My diagram shows the direction each plate moves.", "My diagram shows where the energy or magma came from.", "I turned in a photo of my diagram before I left class."] },
+    "checks": ["My diagram shows the plates.", "My diagram shows the direction each plate moves.", "My diagram shows where the energy or magma came from.", "I turned in a photo of my diagram before I left class.", "I put the photo of my diagram on my poster."] },
   { "id": "step-effect", "tab": "Effect", "title": "Step 5: Effect", "when": "R6",
     "checks": ["I wrote what happened at the surface and to people.", "I explained why this setting produced this hazard and not a different one.", "I have two pieces of evidence, each cited, at least one of them data.", "I used six to eight key terms where they are needed."] },
   { "id": "step-solutions", "tab": "Solutions", "title": "Step 6: Solutions", "when": "R7",

@@ -16,7 +16,7 @@ function addNode(stage, i) {
   const slab = new THREE.Mesh(new THREE.BoxGeometry(2, 0.5, 1.2), new THREE.MeshStandardMaterial({ color: stage.color('--primary') }));
   slab.position.copy(spot(THREE, i));
   world.add(slab);
-  return stage.label(nodes[i], slab, 0.9);
+  return stage.label(nodes[i], slab, 0.75);
 }
 
 function addArrow(stage, arrow) {
@@ -32,7 +32,7 @@ function addArrow(stage, arrow) {
   const middle = new THREE.Object3D();
   middle.position.copy(path.getPoint(0.5));
   world.add(new THREE.Mesh(new THREE.TubeGeometry(path, 24, 0.07, 8), material), head, middle);
-  return { material, verb: stage.label(arrow.verb, middle, 0.45) };
+  return { material, verb: stage.label(arrow.verb, middle, 0) };
 }
 
 function statusFor(step) {
@@ -51,12 +51,16 @@ function show(parts, step, stage) {
     parts.links[k].verb.classList.toggle('is-current', current);
   });
   parts.status.textContent = statusFor(step);
-  parts.next.disabled = step >= arrows.length;
+  const done = step >= arrows.length;
+  if (done && document.activeElement === parts.next) parts.again.focus();
+  parts.next.disabled = done;
   stage.render();
 }
 
 export function mount(box, stage) {
   let step = -1;
+  stage.world.rotation.x = 0.62;
+  stage.world.scale.setScalar(0.88);
   const parts = {
     names: nodes.map((name, i) => addNode(stage, i)),
     links: arrows.map(arrow => addArrow(stage, arrow)),
@@ -64,6 +68,6 @@ export function mount(box, stage) {
     next: addButton(box, 'Next arrow', () => { step += 1; show(parts, step, stage); })
   };
   parts.next.classList.add('is-main');
-  addButton(box, 'Start again', () => { step = -1; show(parts, step, stage); });
+  parts.again = addButton(box, 'Start again', () => { step = -1; show(parts, step, stage); });
   show(parts, step, stage);
 }

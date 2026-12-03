@@ -54,6 +54,7 @@ function build(stage) {
   const marker = new THREE.Object3D();
   world.add(mantle, marker);
   world.scale.setScalar(0.85);
+  world.rotation.y = -0.45;
   stage.label('mantle', mantle, -0.9);
   const parts = { a: a.plate, b: b.plate, arrows: [a.arrow, b.arrow], bSlab: b.slab, bLabel: b.label, marker, mark: stage.label('', marker, 0.4) };
   return Object.assign(parts, addExtras(stage, a.plate, b.plate));

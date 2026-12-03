@@ -105,11 +105,12 @@ breadcrumbs:
     <ul>
       <li>Your plate diagram is drawn by hand, in class, on {{ "R6" | sessionDate }} (Mr. Matt's class).</li>
       <li>Turn in a photo of it before you leave class. That photo is the diagram scored for Knowledge and Understanding.</li>
-      <li>If you find a mistake in your diagram later, draw it again by hand and label the new drawing "revised" on your poster.</li>
+      <li>Put the photo of your diagram on your poster.</li>
+      <li>If you find a mistake in your diagram later, draw it again by hand and label the new drawing "revised" on your poster. The new drawing does not change the score for your diagram. It can help your explanation.</li>
     </ul>
     {% set submit = { id: "u3-diagram-photo", text: "Turn in your diagram photo in Google Classroom", pending: "Plate diagram photo" } %}{% include "partials/submit-link.njk" %}
     <h3>A model of five plate settings</h3>
-    <p>Turn this model to see each setting. It shows Plate A and Plate B, not your event. Your diagram must show your plates.</p>
+    <p>Press a button to see each setting. Turn the model to look from another side. It shows Plate A and Plate B, not your event. Your diagram must show your plates.</p>
     {% set model = "plate" %}{% include "partials/model-box.njk" %}
     <div class="model-text">
       <p>The five settings in words:</p>
@@ -131,7 +132,7 @@ breadcrumbs:
     <ul>
       <li>Write what happened at the surface and to people.</li>
       <li>Explain why this setting produced this hazard and not a different one.</li>
-      <li>Include at least two pieces of evidence, each with a short citation next to it.</li>
+      <li>Include at least two pieces of evidence, each with a short citation next to it. At least one must be data.</li>
     </ul>
     <p><strong>Key terms.</strong> Choose the six to eight terms from the unit vocabulary list that someone needs in order to understand your event. Use each one correctly in your explanation. Do not make a glossary box: the terms should appear where they are needed.</p>
     {% include "partials/step-checks.njk" %}

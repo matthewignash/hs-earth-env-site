@@ -19,7 +19,7 @@ export const settings = [
     source: "Magma: hot rock rises from deep in the mantle and melts near the top.",
     hazards: "Lava flows and volcanic gas." },
   { id: "intraplate", label: "Inside a plate", mark: "fault", single: true, a: [0, 0, 0], b: [0, 0, 0],
-    say: "This is inside one plate, far from the boundary. Forces from the distant boundary still push on the plate. An old fault inside the plate can slip.",
+    say: "This is inside one plate, far from a boundary. Forces from the distant boundary still push on the plate. An old fault inside the plate can slip.",
     source: "Energy: stress builds slowly on the old fault, then the fault slips. There is no magma.",
     hazards: "Earthquakes that are rare but can do great damage, because buildings are often not built for them." }
 ];

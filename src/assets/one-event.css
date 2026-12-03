@@ -22,3 +22,9 @@
 .model-button:focus-visible { outline: 3px solid var(--primary-deep); outline-offset: 2px; }
 .model-status { min-height: 3em; font-weight: 600; }
 .model-button:disabled { opacity: 0.45; cursor: default; }
+
+/* Printing shows every step, not only the open tab. The 3D boxes are left out; their text versions print. */
+@media print {
+  .step-tabs .event-tablist, .model-box { display: none; }
+  .step-tabs .event-panel[hidden] { display: block; }
+}
