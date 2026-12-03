@@ -1,0 +1,7 @@
+{# A 3D model box. Usage: {% set model = "loop" %}{% include "partials/model-box.njk" %} then the text version inside
+   a <div class="model-text"> right after it. assets/models/load.js starts the model. #}
+<div class="model-box" data-model="{{ model }}">
+  <div class="model-view"></div>
+  <div class="model-controls"></div>
+  <p class="model-status" aria-live="polite"></p>
+</div>

@@ -8,3 +8,16 @@
 .step-checks label { display: flex; gap: var(--s3); align-items: flex-start; min-height: 44px; padding: var(--s2) var(--s3); border: 1px solid var(--line); border-radius: 8px; background: var(--surface); cursor: pointer; }
 .step-check { accent-color: var(--primary); width: 20px; height: 20px; margin-top: 2px; flex: none; }
 .step-check:checked + span { color: var(--ink-quiet); }
+
+/* 3D model boxes (partials/model-box.njk + assets/models/). Without JavaScript or WebGL only the text version shows. */
+.model-box { margin: var(--s4) 0; }
+.model-view { display: none; position: relative; aspect-ratio: 4 / 3; max-height: 440px; width: 100%; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: var(--wash); touch-action: pan-y; cursor: grab; }
+.model-box.is-live .model-view { display: block; }
+.model-view canvas { display: block; width: 100%; height: 100%; }
+.model-label { position: absolute; transform: translate(-50%, -50%); padding: 2px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); font-size: var(--fs-small); font-weight: 600; white-space: nowrap; pointer-events: none; }
+.model-label.is-current { border-color: var(--primary); background: var(--primary); color: var(--surface); }
+.model-controls { display: flex; flex-wrap: wrap; gap: var(--s2); margin: var(--s3) 0; }
+.model-button { font: inherit; font-size: var(--fs-small); font-weight: 600; min-height: 44px; padding: 6px 14px; border: 2px solid var(--primary); border-radius: 999px; background: var(--surface); color: var(--primary); cursor: pointer; }
+.model-button[aria-pressed="true"], .model-button.is-main { background: var(--primary); color: var(--surface); }
+.model-button:focus-visible { outline: 3px solid var(--primary-deep); outline-offset: 2px; }
+.model-status { min-height: 3em; font-weight: 600; }
