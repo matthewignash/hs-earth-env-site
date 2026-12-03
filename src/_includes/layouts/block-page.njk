@@ -33,8 +33,9 @@ extraStylesheets:
     <p class="std-label">On track looks like:</p>
     <p>{{ entry.onTrack }}</p>
     {%- endif %}
-    {%- if entry.help.length %}
-    <p class="std-help">{% for h in entry.help %}{% if h.url %}<a href="{{ h.url }}">{{ h.label }}</a>{% else %}<span>{{ h.label }}</span>{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</p>
+    {%- set help = entry.help | withoutPartners if unit == 3 else entry.help %}
+    {%- if help.length %}
+    <p class="std-help">{% for h in help %}{% if h.url %}<a href="{{ h.url }}">{{ h.label }}</a>{% else %}<span>{{ h.label }}</span>{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</p>
     {%- endif %}
   </div>
 {% endmacro %}

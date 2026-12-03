@@ -164,6 +164,7 @@ module.exports = function (eleventyConfig) {
 
   // As-run sessions (Units 2 and 3, Nov-Dec 2026): see lib/as-run.js.
   eleventyConfig.addFilter("sessionLabel", asRun.sessionLabel);
+  eleventyConfig.addFilter("withoutPartners", function (help) { return (help || []).filter(function (h) { return !(h.url || "").startsWith("/ai-partners/"); }); });
   eleventyConfig.addFilter("sessionDate", asRun.sessionDate);
   eleventyConfig.addFilter("sessionsFor", function (unit) { return asRun.sessionsFor(unit); });
   eleventyConfig.addFilter("unitHomeUrl", function (url) {
