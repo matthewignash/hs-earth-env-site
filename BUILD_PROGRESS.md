@@ -2,9 +2,20 @@
 
 > **Purpose:** Living status doc. Tells you (and future Claude Code sessions) what's built, what's stubbed, what to build next, and in what order. The charter is in `CLAUDE.md` — do NOT modify that. Update this file at the end of each build session.
 
-**Last updated:** 2026-11-24 (C47 Part B on branch `c47b-u3-mini-checkpoints`, not pushed; C47 Part A merged and live. Addenda 3–52 below. U0–U6 complete; U7 is next.)
+**Last updated:** 2026-12-03 (C48 two-block sequence, step tabs and 3D models on branch `c48-u3-two-block`, not pushed. Before that: C47 Part B on branch `c47b-u3-mini-checkpoints`, not pushed; C47 Part A merged and live. Addenda 3–52 below. U0–U6 complete; U7 is next.)
 
-### 2026-12-03: Two-block sequence (branch `c48-u3-two-block`, not committed, not deployed)
+### 2026-12-03: One Event step tabs and 3D models (branch `c48-u3-two-block`, committed, not pushed, not deployed)
+
+Design: `docs/superpowers/specs/2026-12-03-one-event-steps-and-3d-design.md`. Plan: `docs/superpowers/plans/2026-12-03-one-event-steps-and-3d.md`.
+
+- **Amendment to `CLAUDE.md` section 10 ("No animation libraries").** Three.js is used on the One Event page only, at Matt's request. It is vendored at `src/assets/vendor/three/three.min.js` (731 KB, about 190 KB compressed), rebuilt with `npm run sync-three`, and downloaded only when a model box scrolls into view.
+- **Step tabs.** Steps 1 to 3, "What happens in each class" and "Before you submit" are now seven tabs (Choose, Evidence, Where, Cause, Effect, Solutions, Submit) driven by `src/_data/oneEventSteps.json` and the existing `event-tabs.js`. Tick boxes are saved on the device by `step-checklist.js` (key `one-event-steps`). Without JavaScript every step shows in order.
+- **Loop exemplar** (stretch box). The Arctic sea ice loop from Unit 1 Block 2b, stepped one arrow at a time with the "I pushed" sign test. Data in `models/loop-data.mjs`.
+- **Plate model** (Cause tab). Plate A and Plate B in five settings. No real plates, places or events. Data in `models/plate-data.mjs`, motion in `models/plate-poses.mjs`.
+- **Tests.** `npm test` runs `tests/*.test.mjs` with Node's test runner (new script).
+- **New dev dependencies:** `three`, `esbuild` (used only by `sync-three`).
+
+### 2026-12-03: Two-block sequence (branch `c48-u3-two-block`, committed, not pushed, not deployed)
 
 Source: `Nov-Dec 2026 Replan (U2 and U3)/7 - Two-Block Sequence 3 to 9 Dec.md`. The three mini checkpoints are gone. The vocabulary quiz is on paper.
 

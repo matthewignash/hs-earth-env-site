@@ -108,6 +108,19 @@ breadcrumbs:
       <li>If you find a mistake in your diagram later, draw it again by hand and label the new drawing "revised" on your poster.</li>
     </ul>
     {% set submit = { id: "u3-diagram-photo", text: "Turn in your diagram photo in Google Classroom", pending: "Plate diagram photo" } %}{% include "partials/submit-link.njk" %}
+    <h3>A model of five plate settings</h3>
+    <p>Turn this model to see each setting. It shows Plate A and Plate B, not your event. Your diagram must show your plates.</p>
+    {% set model = "plate" %}{% include "partials/model-box.njk" %}
+    <div class="model-text">
+      <p>The five settings in words:</p>
+      <ul>
+        <li><strong>Convergent:</strong> two plates move toward each other. One plate sinks beneath the other. This is subduction.</li>
+        <li><strong>Divergent:</strong> two plates move apart. Hot mantle rock rises and makes new crust.</li>
+        <li><strong>Transform:</strong> two plates slide past each other along a fault.</li>
+        <li><strong>Hotspot:</strong> one plate moves over a column of hot rock that stays in place.</li>
+        <li><strong>Inside a plate:</strong> an old fault inside one plate slips, far from the boundary.</li>
+      </ul>
+    </div>
     {% include "partials/step-checks.njk" %}
   </section>
 
