@@ -1,0 +1,8 @@
+{# Tick boxes for one step on the One Event page. Usage: {% set step = oneEventSteps[0] %}{% include "partials/step-checks.njk" %}
+   assets/step-checklist.js saves the ticks on the device. #}
+<p class="step-checks-title"><strong>Tick when done</strong></p>
+<ul class="step-checks">
+  {%- for check in step.checks %}
+  <li><label><input type="checkbox" class="step-check" data-step="{{ step.id }}" data-i="{{ loop.index0 }}"><span>{{ check }}</span></label></li>
+  {%- endfor %}
+</ul>

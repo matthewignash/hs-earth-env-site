@@ -2,6 +2,7 @@
 layout: layouts/base.njk
 title: "Semester 1 Final: One Event, One Plate Boundary"
 tagline: Choose one real earthquake, tsunami or volcanic eruption. Explain what caused it, what it did, and what people did about it. One poster, submitted in class.
+extraStylesheets: ["/assets/one-event.css"]
 breadcrumbs:
   - { url: /, label: Home }
   - { url: /units/, label: Units }
@@ -19,9 +20,9 @@ breadcrumbs:
 <div class="callout">
   <div class="callout-title">When things happen</div>
   <ul>
-    <li><strong>Task launch, event chosen, mini checkpoint 1:</strong> {{ "R5" | sessionLabel }}</li>
-    <li><strong>Vocabulary quiz, mini checkpoint 2:</strong> {{ "R6" | sessionLabel }}</li>
-    <li><strong>Mini checkpoint 3, poster submitted in class:</strong> {{ "R7" | sessionLabel }}</li>
+    <li><strong>Task introduced, top three events ranked:</strong> {{ "R5" | sessionLabel }}</li>
+    <li><strong>Vocabulary quiz on paper, plate diagram drawn by hand in class:</strong> {{ "R6" | sessionLabel }}</li>
+    <li><strong>Poster submitted in class:</strong> {{ "R7" | sessionLabel }}</li>
   </ul>
 </div>
 
@@ -32,94 +33,131 @@ breadcrumbs:
 
 <h2>Vocabulary quiz</h2>
 <p>{{ "R6" | sessionLabel }}</p>
-<p>20 terms, in the first 15 minutes of class, notebook closed. It counts toward Knowledge and Understanding. The terms come from the unit vocabulary list on the <a href="/foundations/eal/u3/">vocabulary page</a> and the three Unit 3 pages.</p>
-{% set submit = { id: "u3-vocab-quiz", text: "Open the vocabulary quiz in Google Classroom", pending: "Vocabulary quiz" } %}{% include "partials/submit-link.njk" %}
+<p>20 terms, on paper, in the first 10 minutes of class, notebook closed. It counts toward Knowledge and Understanding. The terms come from the unit vocabulary list on the <a href="/foundations/eal/u3/">vocabulary page</a> and the three Unit 3 pages.</p>
+<p>Study all 20 terms. Some of them are in the part of Take-home 2 that you do not read.</p>
 
-<h2>Step 1: Choose your event</h2>
-<p>Read the event list. Rank your top three. Ms. Jayanthi/Mr. Matt will confirm your event before you leave class. No more than two students in a class can take the same event.</p>
-<p>Compare the nine events on <a href="/units/unit-3/event-research/">Choose Your Event: Starting Research</a>. Each one has sources to start from.</p>
+<h2>Your poster, step by step</h2>
+<p>One poster with three parts: key terms, cause and effect, and solutions. A reader should be able to understand your main claim from 2 meters away in under 30 seconds. Put details lower down and in smaller text.</p>
+<p>Work through the seven steps. Your ticks are saved on this device.</p>
 
 </div>
 
-<section aria-label="The nine events">
-  <div class="section-grid">
-    <a class="section-card" href="/reference/case-studies/sumatra-andaman-2004/">
-      <div class="card-title">Sumatra-Andaman earthquake and Indian Ocean tsunami, 2004</div>
-      <div class="card-desc"><strong>Setting:</strong> Subduction zone<br><strong>Main hazard:</strong> Tsunami. Reached the Chennai coast</div>
-      <div class="card-meta">Case study page</div>
-    </a>
-    <a class="section-card" href="/reference/case-studies/tohoku-2011/">
-      <div class="card-title">Tōhoku earthquake and tsunami, 2011</div>
-      <div class="card-desc"><strong>Setting:</strong> Subduction zone<br><strong>Main hazard:</strong> Tsunami, nuclear accident</div>
-      <div class="card-meta">Case study page</div>
-    </a>
-    <a class="section-card" href="/reference/case-studies/alaska-1964/">
-      <div class="card-title">Great Alaska earthquake, 1964</div>
-      <div class="card-desc"><strong>Setting:</strong> Subduction zone<br><strong>Main hazard:</strong> Shaking, liquefaction, tsunami</div>
-      <div class="card-meta">Case study page</div>
-    </a>
-    <a class="section-card" href="/reference/case-studies/kobe-1995/">
-      <div class="card-title">Great Hanshin (Kobe) earthquake, 1995</div>
-      <div class="card-desc"><strong>Setting:</strong> Fault beneath a city, near a subduction zone<br><strong>Main hazard:</strong> Shaking, fire</div>
-      <div class="card-meta">Case study page</div>
-    </a>
-    <a class="section-card" href="/reference/case-studies/bhuj-2001/">
-      <div class="card-title">Bhuj (Gujarat) earthquake, 2001</div>
-      <div class="card-desc"><strong>Setting:</strong> Inside a plate, away from the boundary<br><strong>Main hazard:</strong> Shaking, building collapse</div>
-      <div class="card-meta">Case study page</div>
-    </a>
-    <a class="section-card" href="/reference/case-studies/tangshan-1976/">
-      <div class="card-title">Tangshan earthquake, 1976</div>
-      <div class="card-desc"><strong>Setting:</strong> Inside a plate<br><strong>Main hazard:</strong> Shaking, building collapse</div>
-      <div class="card-meta">Case study page</div>
-    </a>
-    <a class="section-card" href="/reference/case-studies/pinatubo-1991/">
-      <div class="card-title">Pinatubo eruption, 1991</div>
-      <div class="card-desc"><strong>Setting:</strong> Volcano above a subduction zone<br><strong>Main hazard:</strong> Ash, pyroclastic flows, lahars</div>
-      <div class="card-meta">Case study page</div>
-    </a>
-    <a class="section-card" href="/reference/case-studies/merapi-2010/">
-      <div class="card-title">Merapi eruption, 2010</div>
-      <div class="card-desc"><strong>Setting:</strong> Volcano above a subduction zone<br><strong>Main hazard:</strong> Pyroclastic flows</div>
-      <div class="card-meta">Case study page</div>
-    </a>
-    <a class="section-card" href="/reference/case-studies/pompeii-79/">
-      <div class="card-title">Pompeii and Herculaneum, 79 CE</div>
-      <div class="card-desc"><strong>Setting:</strong> Volcano above a subduction zone<br><strong>Main hazard:</strong> Pyroclastic flows, ash</div>
-      <div class="card-meta">Case study page</div>
-    </a>
+<div class="event-tabs step-tabs" data-event-tabs>
+  <div class="event-tablist" role="tablist" aria-label="Steps" hidden>
+    {%- for step in oneEventSteps %}
+    <button type="button" role="tab" id="tab-{{ step.id }}" aria-controls="{{ step.id }}" aria-selected="{{ 'true' if loop.first else 'false' }}"{% if not loop.first %} tabindex="-1"{% endif %}>{{ step.tab }} <span class="step-count"></span></button>
+    {%- endfor %}
   </div>
-</section>
+
+  <section class="event-panel prose" id="step-choose" role="tabpanel" aria-labelledby="tab-step-choose">
+    {% set step = oneEventSteps[0] %}
+    <h2>{{ step.title }}</h2>
+    <p class="step-when">{% if step.home %}At home, before class. {% endif %}{{ step.when | sessionLabel }}</p>
+    <p>Read the event list. Rank your top three in Google Classroom. Ms. Jayanthi/Mr. Matt will confirm your event in Google Classroom. No more than two students in a class can take the same event.</p>
+    <p>Compare the nine events on <a href="/units/unit-3/event-research/">Choose Your Event: Starting Research</a>. Each one has sources to start from.</p>
+    {% set submit = { id: "s1-event-choice", text: "Rank your top three in Google Classroom", pending: "Event choice question" } %}{% include "partials/submit-link.njk" %}
+    <div class="section-grid">
+      {%- for e in eventResearch.events %}
+      <a class="section-card" href="/reference/case-studies/{{ e.slug }}/">
+        <div class="card-title">{{ e.title }}</div>
+        <div class="card-desc"><strong>Setting:</strong> {{ e.setting }}<br><strong>Main hazard:</strong> {{ e.hazard }}</div>
+        <div class="card-meta">Case study page</div>
+      </a>
+      {%- endfor %}
+    </div>
+    {% include "partials/step-checks.njk" %}
+  </section>
+
+  <section class="event-panel prose" id="step-evidence" role="tabpanel" aria-labelledby="tab-step-evidence">
+    {% set step = oneEventSteps[1] %}
+    <h2>{{ step.title }}</h2>
+    <p class="step-when">{% if step.home %}At home, before class. {% endif %}{{ step.when | sessionLabel }}</p>
+    <p><strong>Read these first:</strong></p>
+    <ul>
+      <li><a href="/units/unit-3/block-1/">Take-home 1: Inside Earth and Plate Boundaries</a>.</li>
+      <li>The part of Take-home 2 that matches your event: <a href="/units/unit-3/block-2/">part 1</a> for an earthquake or tsunami, <a href="/units/unit-3/block-3/">part 2</a> for a volcano.</li>
+      <li>The <a href="/reference/case-studies/">Case Study Library</a> card and the <a href="/units/unit-3/event-research/">starting sources</a> for your event.</li>
+    </ul>
+    <p><strong>Then collect your sources:</strong></p>
+    <ul>
+      <li>Use at least three sources. At least one must be data: a measured record, a map, or an official event report. A news article is useful but it is not data.</li>
+      <li>Find at least one source yourself.</li>
+      <li>Write one or two lines of <a href="/foundations/opvl-framework/">OPVL</a> for each source on a separate source page.</li>
+    </ul>
+    {% include "partials/step-checks.njk" %}
+  </section>
+
+  <section class="event-panel prose" id="step-where" role="tabpanel" aria-labelledby="tab-step-where">
+    {% set step = oneEventSteps[2] %}
+    <h2>{{ step.title }}</h2>
+    <p class="step-when">{% if step.home %}At home, before class. {% endif %}{{ step.when | sessionLabel }}</p>
+    <p>Build your poster in the Semester 1 Final Poster Template. It is one slide. Make your own copy first.</p>
+    {% set submit = { id: "s1-poster-template", text: "Open the poster template", pending: "Poster template" } %}{% include "partials/submit-link.njk" %}
+    <p>Add your event, your name and a working title. Then add a map showing the event and the plates involved. Put the source under the map.</p>
+    {% include "partials/step-checks.njk" %}
+  </section>
+
+  <section class="event-panel prose" id="step-cause" role="tabpanel" aria-labelledby="tab-step-cause">
+    {% set step = oneEventSteps[3] %}
+    <h2>{{ step.title }}</h2>
+    <p class="step-when">{% if step.home %}At home, before class. {% endif %}{{ step.when | sessionLabel }}</p>
+    <p>Draw a diagram of what the plates were doing. Show the plates, the direction each one moves, and where the energy or magma came from.</p>
+    <ul>
+      <li>Your plate diagram is drawn by hand, in class, on {{ "R6" | sessionDate }} (Mr. Matt's class).</li>
+      <li>Turn in a photo of it before you leave class. That photo is the diagram scored for Knowledge and Understanding.</li>
+      <li>If you find a mistake in your diagram later, draw it again by hand and label the new drawing "revised" on your poster.</li>
+    </ul>
+    {% set submit = { id: "u3-diagram-photo", text: "Turn in your diagram photo in Google Classroom", pending: "Plate diagram photo" } %}{% include "partials/submit-link.njk" %}
+    {% include "partials/step-checks.njk" %}
+  </section>
+
+  <section class="event-panel prose" id="step-effect" role="tabpanel" aria-labelledby="tab-step-effect">
+    {% set step = oneEventSteps[4] %}
+    <h2>{{ step.title }}</h2>
+    <p class="step-when">{% if step.home %}At home, before class. {% endif %}{{ step.when | sessionLabel }}</p>
+    <ul>
+      <li>Write what happened at the surface and to people.</li>
+      <li>Explain why this setting produced this hazard and not a different one.</li>
+      <li>Include at least two pieces of evidence, each with a short citation next to it.</li>
+    </ul>
+    <p><strong>Key terms.</strong> Choose the six to eight terms from the unit vocabulary list that someone needs in order to understand your event. Use each one correctly in your explanation. Do not make a glossary box: the terms should appear where they are needed.</p>
+    {% include "partials/step-checks.njk" %}
+  </section>
+
+  <section class="event-panel prose" id="step-solutions" role="tabpanel" aria-labelledby="tab-step-solutions">
+    {% set step = oneEventSteps[5] %}
+    <h2>{{ step.title }}</h2>
+    <p class="step-when">{% if step.home %}At home, before class. {% endif %}{{ step.when | sessionLabel }}</p>
+    <p><strong>At home, before this class:</strong></p>
+    <ul>
+      <li>Find one specific change people made after your event, and one source that shows whether it worked.</li>
+      <li>Write your source page: one or two lines of OPVL for each source.</li>
+    </ul>
+    <p><strong>In class, write your Solutions part from your notes:</strong></p>
+    <ul>
+      <li>What did people change after this event? Name one specific change (a building code, a warning system, an evacuation plan, a land-use rule).</li>
+      <li>Did it work? Give evidence if you can find it.</li>
+      <li>What would you recommend now, and what is one thing we still do not know?</li>
+    </ul>
+    {% include "partials/step-checks.njk" %}
+  </section>
+
+  <section class="event-panel prose" id="step-submit" role="tabpanel" aria-labelledby="tab-step-submit">
+    {% set step = oneEventSteps[6] %}
+    <h2>{{ step.title }}</h2>
+    <p class="step-when">{% if step.home %}At home, before class. {% endif %}{{ step.when | sessionLabel }}</p>
+    <ul>
+      <li>A partner checks your poster against this page and the list on the second slide of the template.</li>
+      <li>Finish your poster. Write your title last.</li>
+      <li>Delete the instruction slide. Then submit your poster, your source page and your AI Documentation in Google Classroom before the end of class.</li>
+    </ul>
+    <p>Give your poster a title that is a claim, not a topic. "The warning came, but the wall was too low" is a claim. "The 2011 Japan Earthquake" is a topic.</p>
+    {% set submit = { id: "s1-poster", text: "Submit via Google Classroom" } %}{% include "partials/submit-link.njk" %}
+    {% include "partials/step-checks.njk" %}
+  </section>
+</div>
 
 <div class="prose">
-
-<h2>Step 2: Build your evidence</h2>
-<ul>
-  <li>Start with the <a href="/reference/case-studies/">Case Study Library</a> card and the <a href="/units/unit-3/event-research/">starting sources</a> for your event.</li>
-  <li>Use at least three sources. At least one must be data: a measured record, a map, or an official event report. A news article is useful but it is not data.</li>
-  <li>Find at least one source yourself.</li>
-  <li>Write one or two lines of <a href="/foundations/opvl-framework/">OPVL</a> for each source on a separate source page.</li>
-</ul>
-
-<h2>Step 3: Make your poster</h2>
-<p>One poster, A3 or A2, printed or digital. It must have three parts.</p>
-<p>A visitor should be able to understand your main claim from 2 meters away in under 30 seconds. Put details lower down and in smaller text.</p>
-<p><strong>Part 1: Key terms.</strong> Choose the six to eight terms from the unit vocabulary list that someone needs in order to understand your event. Use each one correctly in your explanation. Do not make a glossary box: the terms should appear where they are needed.</p>
-<p><strong>Part 2: Cause and effect.</strong></p>
-<ul>
-  <li>Where: a map showing the event and the plates involved.</li>
-  <li>Cause: a diagram of what the plates were doing, drawn by you. Show the plates, the direction each one moves, and where the energy or magma came from.</li>
-  <li>Your plate diagram is drawn by hand, in class, on {{ "R6" | sessionDate }} (Mr. Matt's class).</li>
-  <li>Effect: what happened at the surface and to people. Explain why this setting produced this hazard and not a different one.</li>
-  <li>Include at least two pieces of evidence, each with a short citation next to it.</li>
-</ul>
-<p><strong>Part 3: Solutions.</strong></p>
-<ul>
-  <li>What did people change after this event? Name one specific change (a building code, a warning system, an evacuation plan, a land-use rule).</li>
-  <li>Did it work? Give evidence if you can find it.</li>
-  <li>What would you recommend now, and what is one thing we still do not know?</li>
-</ul>
-<p>Give your poster a title that is a claim, not a topic. "The warning came, but the wall was too low" is a claim. "The 2011 Japan Earthquake" is a topic.</p>
 
 <div class="callout extend">
   <div class="callout-title">Stretch: find a feedback loop</div>
@@ -133,29 +171,6 @@ breadcrumbs:
   <p>You may decide that what you found is a chain and not a loop. If you can show why it does not close, that counts.</p>
 </div>
 
-<h2>Three mini checkpoints</h2>
-<p>Each one is feedback only and does not go in the gradebook.</p>
-
-<div class="callout checkpoint">
-  <div class="callout-title">Mini checkpoint 1: My event and its setting</div>
-  <p>{{ "R5" | sessionLabel }}</p>
-  <p>End of class, in a Google Form, open notes. Your event; which plates; the kind of setting; one sentence on what the plates are doing; one source that counts as data.</p>
-  {% set submit = { id: "u3-mini1", text: "Open mini checkpoint 1 in Google Classroom", pending: "Mini checkpoint 1" } %}{% include "partials/submit-link.njk" %}
-</div>
-
-<div class="callout checkpoint">
-  <div class="callout-title">Mini checkpoint 2: Cause and Effect</div>
-  <p>{{ "R6" | sessionLabel }}</p>
-  <p>End of class. A photo of your hand-drawn plate diagram, and your Effect paragraph with two pieces of evidence, each cited. At least one piece of evidence must be data. The diagram you draw in this class is the one scored for K/U with your poster.</p>
-  {% set submit = { id: "u3-mini2", text: "Open mini checkpoint 2 in Google Classroom", pending: "Mini checkpoint 2" } %}{% include "partials/submit-link.njk" %}
-</div>
-
-<div class="callout checkpoint">
-  <div class="callout-title">Mini checkpoint 3: Solutions and sources</div>
-  <p>{{ "R7" | sessionLabel }}</p>
-  <p>About 30 minutes into class, in the room. A partner checks your Solutions part and your source page against the Before you submit list while Ms. Jayanthi/Mr. Matt circulates. Nothing to submit separately.</p>
-</div>
-
 <h2>Using AI</h2>
 <p>You may use AI to find sources, check your reasoning and edit your wording.</p>
 <p>You may not use AI to draw or generate your plate boundary diagram. The diagram is your model, and it is what is being assessed.</p>
@@ -167,19 +182,8 @@ breadcrumbs:
   <p>These are real disasters in which many people died, and some happened within living memory in this region. Write and speak about them with respect. Use numbers accurately, and do not use images of injured people or victims.</p>
 </div>
 
-<h2>Before you submit</h2>
-<ul>
-  <li>My title is a claim.</li>
-  <li>Part 1: six to eight key terms, used correctly where they are needed.</li>
-  <li>Part 2: a map, my own diagram of the plates, and an explanation of why this hazard happened here.</li>
-  <li>Part 3: one specific change, whether it worked, my recommendation, one unknown.</li>
-  <li>At least three sources, one of them data, one I found myself.</li>
-  <li>Source page with OPVL.</li>
-  <li>AI Documentation, if I used AI.</li>
-</ul>
-
 <h2>Rubric</h2>
-<p>Each strand is scored on the department 8-point scale and reported separately. The strands are not added together. The poster is scored with the vocabulary quiz (K/U) and the diagram you drew in class at mini checkpoint 2 (K/U).</p>
+<p>Each strand is scored on the department 8-point scale and reported separately. The strands are not added together. The poster is scored with the vocabulary quiz (K/U) and the diagram you drew by hand in class (K/U).</p>
 
 <h3>Knowledge and Understanding (K/U)</h3>
 <p><em>The student recalls facts, terms and definitions while also explaining concepts, ideas, processes, themes, and the like. The student learns and performs skills related to their studies.</em></p>
@@ -193,7 +197,7 @@ breadcrumbs:
     <tr><td>Six to eight key terms are used precisely, where they are needed.</td><td>Most terms are used correctly.</td><td>Terms are listed or defined but not used, or used with errors.</td><td>Terms are largely absent or misused.</td></tr>
   </tbody>
 </table>
-<p>The vocabulary quiz also informs the K/U band.</p>
+<p>The vocabulary quiz and the photo of your hand-drawn diagram also inform the K/U band.</p>
 
 <h3>Thinking and Transfer (T/T)</h3>
 <p><em>The student plans for learning by formulating questions, generating ideas, and researching. The student thinks about learning critically by analyzing, interpreting, evaluating, and using other metacognitive skills. The student applies knowledge and skills to unfamiliar or new contexts.</em></p>
@@ -222,3 +226,6 @@ breadcrumbs:
 </table>
 
 </div>
+
+<script src="/assets/event-tabs.js" defer></script>
+<script src="/assets/step-checklist.js" defer></script>

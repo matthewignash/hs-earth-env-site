@@ -17,14 +17,14 @@
       "inClass": "Landscape Reading work day: Sections 3 and 4, source page",
       "u2": { "pages": [{ "url": "/units/unit-2/assessment-landscape-reading/", "label": "Landscape Reading" }], "due": "Checkpoint 3: your source page, turned in inside your Landscape Reading at the end of class" } },
     { "code": "R5", "milestone": { "label": "Landscape Reading due", "url": "/units/unit-2/assessment-landscape-reading/" }, "n": 32, "jayanthiA": null, "jayanthiB": null,
-      "inClass": "Landscape Reading submitted in the first 20 minutes. Then Unit 3 and the Semester 1 Final launch",
-      "u2": { "pages": [{ "url": "/units/unit-2/assessment-landscape-reading/", "label": "Landscape Reading" }], "due": "Landscape Reading, submitted in the first 20 minutes of class" },
-      "u3": { "pages": [{ "url": "/units/unit-3/assessment-one-event-one-boundary/", "label": "One Event, One Plate Boundary" }, { "url": "/units/unit-3/event-research/", "label": "Choose your event" }, { "url": "/units/unit-3/block-1/", "label": "Take-home 1: Inside Earth and Plate Boundaries" }, { "url": "/units/unit-3/block-2/", "label": "Take-home 2, part 1: Earthquakes and Tsunamis" }, { "url": "/units/unit-3/block-3/", "label": "Take-home 2, part 2: Volcanoes" }], "due": "Unit 3 mini checkpoint 1, in class. At home afterward: Take-home 1, then only the Take-home 2 part that matches your event (part 1 for an earthquake or tsunami, part 2 for a volcano), with self-checks" } },
-    { "code": "R6", "milestone": { "label": "Unit 3 mini checkpoint 2: Cause and Effect", "url": "/units/unit-3/assessment-one-event-one-boundary/" }, "n": 33, "jayanthiA": null, "jayanthiB": null,
-      "inClass": "Vocabulary quiz. Cause and Effect: draw your plate diagram by hand, in class",
-      "u3": { "pages": [{ "url": "/units/unit-3/assessment-one-event-one-boundary/", "label": "One Event, One Plate Boundary" }], "due": "Vocabulary quiz, in class. Mini checkpoint 2: a photo of your hand-drawn diagram and your Effect paragraph, with two cited pieces of evidence" } },
+      "inClass": "The Semester 1 Final is introduced in the first 10 minutes. Then a Landscape Reading work day",
+      "u2": { "pages": [{ "url": "/units/unit-2/assessment-landscape-reading/", "label": "Landscape Reading" }], "due": "Landscape Reading, submitted in class" },
+      "u3": { "pages": [{ "url": "/units/unit-3/assessment-one-event-one-boundary/", "label": "One Event, One Plate Boundary" }, { "url": "/units/unit-3/event-research/", "label": "Choose your event" }, { "url": "/units/unit-3/block-1/", "label": "Take-home 1: Inside Earth and Plate Boundaries" }, { "url": "/units/unit-3/block-2/", "label": "Take-home 2, part 1: Earthquakes and Tsunamis" }, { "url": "/units/unit-3/block-3/", "label": "Take-home 2, part 2: Volcanoes" }], "due": "Your top three events, ranked in Google Classroom by the end of the day. At home afterward: study the 20 quiz terms, read the Case Study Library card for your event, Take-home 1, then only the Take-home 2 part that matches your event (part 1 for an earthquake or tsunami, part 2 for a volcano), with self-checks" } },
+    { "code": "R6", "milestone": { "label": "Vocabulary quiz and plate diagram", "url": "/units/unit-3/assessment-one-event-one-boundary/" }, "n": 33, "jayanthiA": null, "jayanthiB": null,
+      "inClass": "Vocabulary quiz on paper. Where, Cause and Effect: draw your plate diagram by hand, in class",
+      "u3": { "pages": [{ "url": "/units/unit-3/assessment-one-event-one-boundary/", "label": "One Event, One Plate Boundary" }], "due": "Vocabulary quiz, in class. A photo of your hand-drawn diagram, turned in before you leave. At home afterward: find one change made after your event and write your source page" } },
     { "code": "R7", "milestone": { "label": "Poster due", "url": "/units/unit-3/assessment-one-event-one-boundary/" }, "n": 34, "jayanthiA": null, "jayanthiB": null,
-      "inClass": "Solutions and source page. Mini checkpoint 3. Poster submitted in class",
-      "u3": { "pages": [{ "url": "/units/unit-3/assessment-one-event-one-boundary/", "label": "One Event, One Plate Boundary" }], "due": "Mini checkpoint 3, in class. Poster submitted at the end of class" } }
+      "inClass": "Solutions. Finish the poster and submit it in class",
+      "u3": { "pages": [{ "url": "/units/unit-3/assessment-one-event-one-boundary/", "label": "One Event, One Plate Boundary" }], "due": "Poster, source page and AI Documentation, submitted before the end of class" } }
   ]
 }

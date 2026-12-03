@@ -4,6 +4,16 @@
 
 **Last updated:** 2026-11-24 (C47 Part B on branch `c47b-u3-mini-checkpoints`, not pushed; C47 Part A merged and live. Addenda 3–52 below. U0–U6 complete; U7 is next.)
 
+### 2026-12-03: Two-block sequence (branch `c48-u3-two-block`, not committed, not deployed)
+
+Source: `Nov-Dec 2026 Replan (U2 and U3)/7 - Two-Block Sequence 3 to 9 Dec.md`. The three mini checkpoints are gone. The vocabulary quiz is on paper.
+
+- **One Event page.** "When things happen" lists R5 (task introduced, events ranked), R6 (paper quiz, hand-drawn diagram), R7 (poster). "Three mini checkpoints" is replaced by "What happens in each class", with homework after R5 and R6. Step 1 confirms events in Google Classroom. Step 3 names the one-slide poster template (`s1-poster-template`, empty key) and says the R6 photo is the diagram scored for K/U, with a hand-drawn "revised" redraw allowed. Before you submit matches the template's second slide. Rubric lines no longer mention mini checkpoint 2.
+- **`classroomLinks.json`.** Removed `u3-vocab-quiz`, `u3-mini1`, `u3-mini2`. Added `u3-diagram-photo` and `s1-poster-template`, both empty.
+- **`asRun.json`.** R5 is a Landscape Reading work day with a 10-minute introduction to the final. R6 milestone is "Vocabulary quiz and plate diagram". R7 has no mini checkpoint.
+- **Landscape Reading page and How to Submit.** "in the first 20 minutes of class" is now "in class". How to Submit poster format is "one slide, built in the poster template".
+- **Not decided, left as is:** the feedback loop stretch stays on the page.
+
 ### 2026-11-24: C47 Part B (branch `c47b-u3-mini-checkpoints`, not pushed, not deployed)
 
 The Semester 1 Final has three mini checkpoints and no defense, in every section. Decisions applied: vocabulary quiz on R6 (Mon 7 Dec), first 15 minutes; R8 (Fri 11 Dec) removed from `asRun.json`; Ms. Jayanthi's sections have no defense either.

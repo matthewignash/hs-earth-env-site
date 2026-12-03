@@ -1,0 +1,16 @@
+[
+  { "id": "step-choose", "tab": "Choose", "title": "Step 1: Choose your event", "when": "R5",
+    "checks": ["I read the event list.", "I ranked my top three events in Google Classroom.", "My teacher confirmed my event in Google Classroom."] },
+  { "id": "step-evidence", "tab": "Evidence", "title": "Step 2: Build your evidence", "when": "R6", "home": true,
+    "checks": ["I read Take-home 1.", "I read the part of Take-home 2 that matches my event.", "I read the Case Study Library card for my event.", "I studied all 20 terms for the vocabulary quiz."] },
+  { "id": "step-where", "tab": "Where", "title": "Step 3: Where", "when": "R6",
+    "checks": ["I made my own copy of the poster template.", "My map shows my event and the plates involved.", "The source is under my map."] },
+  { "id": "step-cause", "tab": "Cause", "title": "Step 4: Cause", "when": "R6",
+    "checks": ["My diagram shows the plates.", "My diagram shows the direction each plate moves.", "My diagram shows where the energy or magma came from.", "I turned in a photo of my diagram before I left class."] },
+  { "id": "step-effect", "tab": "Effect", "title": "Step 5: Effect", "when": "R6",
+    "checks": ["I wrote what happened at the surface and to people.", "I explained why this setting produced this hazard and not a different one.", "I have two pieces of evidence, each cited, at least one of them data.", "I used six to eight key terms where they are needed."] },
+  { "id": "step-solutions", "tab": "Solutions", "title": "Step 6: Solutions", "when": "R7",
+    "checks": ["I named one specific change people made after my event.", "I said whether it worked, with a reason or evidence.", "I gave my recommendation.", "I named one thing we still do not know.", "My source page has OPVL for each source."] },
+  { "id": "step-submit", "tab": "Submit", "title": "Step 7: Check and submit", "when": "R7",
+    "checks": ["My title is a claim.", "I have at least three sources: one is data, and one I found myself.", "My AI Documentation is ready, if I used AI.", "I used no images of injured people or victims, and my numbers are accurate.", "I deleted the instruction slide and submitted my poster, source page and AI Documentation."] }
+]
