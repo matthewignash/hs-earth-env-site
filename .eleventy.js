@@ -145,7 +145,7 @@ module.exports = function (eleventyConfig) {
         title: p.data.title,
         url: p.url,
         assessment: p.data.scheduleTag || "",
-        session: (p.data.asRun || {}).inClass
+        session: p.data.asRun && (asRun.firstSessionFor(p.url) || p.data.asRun.inClass)
       };
     });
     api.getAll()
@@ -254,7 +254,7 @@ module.exports = function (eleventyConfig) {
         return (s.ngss || []).concat(s.ailit || []).map(baseStandardId).includes(id);
       })
       .map(function (p) {
-        return { url: p.url, unit: p.data.unit, block: p.data.block, title: p.data.title };
+        return { url: p.url, unit: p.data.unit, block: p.data.blockLabel || p.data.block, title: p.data.title };
       });
   });
 
@@ -272,7 +272,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("lensTrail", function (blocks, lensId, catalog) {
     return blocks
       .filter((p) => ((p.data.standards || {}).ngss || []).some((s) => catalog[baseStandardId(s)].lens === lensId))
-      .map((p) => ({ url: p.url, unit: p.data.unit, block: p.data.block, title: p.data.title }));
+      .map((p) => ({ url: p.url, unit: p.data.unit, block: p.data.blockLabel || p.data.block, title: p.data.title }));
   });
 
   return {
