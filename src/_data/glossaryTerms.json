@@ -1,0 +1,232 @@
+[
+ {
+  "slug": "subduction",
+  "title": "Subduction",
+  "card": "When one tectonic plate sinks beneath another. The setup for the largest earthquakes and tsunamis on Earth.",
+  "tagline": "When one tectonic plate sinks beneath another at a convergent boundary.",
+  "definition": "Subduction is what happens when two plates move toward each other and one sinks beneath the other into the mantle. The plate that sinks is usually the denser one, which is ocean plate.",
+  "think": [
+   "Ocean plate is made of dense rock. As it ages it cools and gets denser still. When it meets a lighter continental plate, or a younger ocean plate, it bends and slides down underneath. The place where it bends is marked by a deep ocean trench.",
+   "Two things follow. First, the two plates do not slide smoothly. They lock together, strain builds for decades or centuries, and then the contact slips all at once. That slip is a megathrust earthquake, and if it lifts the sea floor it makes a tsunami. Second, the sinking plate carries water down with it. At depth the water lowers the melting point of the mantle above, magma forms, and a line of explosive volcanoes grows on the upper plate."
+  ],
+  "exampleTitle": "Example: Japan, 2011",
+  "example": [
+   "East of Japan, the Pacific plate sinks beneath the plate that carries northern Japan at about 8 to 9 centimeters a year. On 11 March 2011 a long section of that contact slipped. The result was the magnitude 9.1 Tōhoku earthquake and the tsunami that followed."
+  ],
+  "confusions": [
+   "<strong>Subduction is not a collision that stops.</strong> The plate keeps sinking. The motion is slow and steady over millions of years, with sudden slips along the way.",
+   "<strong>Not every convergent boundary has subduction.</strong> When two continents meet, neither sinks easily. They crumple into mountains, as India and Asia do at the Himalaya.",
+   "<strong>The volcanoes are not at the trench.</strong> They sit on the upper plate, usually 100 to 300 kilometers inland from the trench, above the place where the sinking plate is deep enough to release water."
+  ],
+  "where": [
+   "<a href=\"/units/unit-3/block-1/\">Unit 3, Take-home 1</a>: Inside Earth and Plate Boundaries.",
+   "<a href=\"/units/unit-3/block-2/\">Unit 3, Take-home 2, part 1</a>: Earthquakes and Tsunamis.",
+   "<a href=\"/units/unit-3/block-3/\">Unit 3, Take-home 2, part 2</a>: Volcanoes.",
+   "<a href=\"/reference/case-studies/tohoku-2011/\">Tōhoku 2011</a> in the Case Study Library.",
+   "<a href=\"/reference/case-studies/sumatra-andaman-2004/\">Sumatra-Andaman 2004</a> in the Case Study Library."
+  ]
+ },
+ {
+  "slug": "megathrust",
+  "title": "Megathrust",
+  "card": "The largest kind of earthquake: a sudden slip on the contact between two plates in a subduction zone.",
+  "tagline": "A sudden slip on the contact between two plates in a subduction zone.",
+  "definition": "A megathrust is the huge, gently sloping fault where one plate sinks beneath another. A megathrust earthquake is a sudden slip on that fault. These are the largest earthquakes on Earth.",
+  "think": [
+   "An earthquake's size depends on how much fault area slips and how far it slips. A megathrust fault is very long and very wide, because it follows the whole contact between two plates. So it can store and release more energy than any other kind of fault.",
+   "Every recorded earthquake of magnitude 9 or greater has been a megathrust earthquake. Because the fault lies under the sea and the upper plate springs upward when it slips, the sea floor rises and pushes the whole water column up. That is how a megathrust earthquake makes a tsunami."
+  ],
+  "exampleTitle": "Example: Sumatra, 2004",
+  "example": [
+   "On 26 December 2004 about 1,300 kilometers of the megathrust off Sumatra slipped in a magnitude 9.1 earthquake. The tsunami crossed the Indian Ocean and reached the coast of Tamil Nadu, including Chennai, about two hours later. It killed about 230,000 people in 14 countries."
+  ],
+  "confusions": [
+   "<strong>Megathrust names the fault, not only the earthquake.</strong> The fault is there all the time. The earthquake is the moment it slips.",
+   "<strong>A large magnitude does not always mean a tsunami.</strong> The sea floor has to move up or down. A megathrust slip does this. A fault that slides sideways usually does not.",
+   "<strong>Long quiet periods are not safe periods.</strong> A locked megathrust that has been quiet for centuries has been storing strain for all that time."
+  ],
+  "where": [
+   "<a href=\"/units/unit-3/block-2/\">Unit 3, Take-home 2, part 1</a>: Earthquakes and Tsunamis.",
+   "<a href=\"/reference/case-studies/sumatra-andaman-2004/\">Sumatra-Andaman 2004</a> in the Case Study Library.",
+   "<a href=\"/reference/case-studies/tohoku-2011/\">Tōhoku 2011</a> in the Case Study Library.",
+   "<a href=\"/reference/case-studies/alaska-1964/\">Great Alaska 1964</a> in the Case Study Library."
+  ]
+ },
+ {
+  "slug": "pyroclastic-flow",
+  "title": "Pyroclastic flow",
+  "card": "A fast-moving cloud of hot gas, ash and rock from a volcanic eruption. Only distance and warning save lives.",
+  "tagline": "A fast-moving cloud of hot gas, ash and rock that runs down the side of a volcano.",
+  "definition": "A pyroclastic flow is a dense, hot mix of gas, ash and rock fragments that rushes down the side of a volcano during an explosive eruption. It stays close to the ground and follows valleys.",
+  "think": [
+   "A pyroclastic flow forms when an eruption column gets too heavy to keep rising and falls back, or when a lava dome on the summit collapses. The mix is heavier than air, so it flows downhill like a liquid.",
+   "Typical flows are between 200 and 700 degrees Celsius and move faster than 80 kilometers an hour. A person cannot outrun one, and a building does not protect the people inside it. The only protection is to be somewhere else before it arrives, which is why monitoring and evacuation matter more here than construction."
+  ],
+  "exampleTitle": "Example: Merapi, 2010",
+  "example": [
+   "In October and November 2010, Merapi in Indonesia sent pyroclastic flows as far as 15 kilometers down its southern side. More than 350 people died. Scientists had seen the warning signs, and about 350,000 people had already been moved out of the danger zone. Without that evacuation the death toll would have been far higher."
+  ],
+  "confusions": [
+   "<strong>A pyroclastic flow is not lava.</strong> Lava is molten rock that usually moves slowly. A pyroclastic flow is a cloud of gas and hot fragments that moves very fast.",
+   "<strong>It is not ash fall.</strong> Ash fall drifts down from the sky over a wide area. A pyroclastic flow runs along the ground.",
+   "<strong>There is no building design that makes people safe from it.</strong> The answer is land-use planning, monitoring and early evacuation."
+  ],
+  "where": [
+   "<a href=\"/units/unit-3/block-3/\">Unit 3, Take-home 2, part 2</a>: Volcanoes.",
+   "<a href=\"/reference/case-studies/merapi-2010/\">Merapi 2010</a> in the Case Study Library.",
+   "<a href=\"/reference/case-studies/pompeii-79/\">Pompeii 79 CE</a> in the Case Study Library.",
+   "<a href=\"/reference/case-studies/pinatubo-1991/\">Pinatubo 1991</a> in the Case Study Library."
+  ]
+ },
+ {
+  "slug": "lahar",
+  "title": "Lahar",
+  "card": "A volcanic mudflow: ash and rock mixed with water, moving down valleys like wet concrete.",
+  "tagline": "A volcanic mudflow that moves down river valleys like wet concrete.",
+  "definition": "A lahar is a fast flow of water mixed with volcanic ash and rock. It starts on the slopes of a volcano and follows river valleys, sometimes for tens of kilometers.",
+  "think": [
+   "A lahar needs two things: loose volcanic material and a lot of water. The water can come from heavy rain on fresh ash, from snow and ice melted by an eruption, or from a crater lake that breaks out.",
+   "The mix is much denser than water. It can carry boulders, trees and bridges, and it sets hard when it stops. Because a lahar follows valleys, it can reach towns that are far from the volcano and that feel safe. It can also happen years after an eruption, each time heavy rain falls on old ash."
+  ],
+  "exampleTitle": "Example: Nevado del Ruiz, 1985",
+  "example": [
+   "In November 1985 a small eruption of Nevado del Ruiz in Colombia melted part of the ice on its summit. Lahars ran down the river valleys and, about two hours later, buried the town of Armero, about 70 kilometers away. About 23,000 people died. A hazard map had been made a month earlier, and it showed Armero in the path."
+  ],
+  "confusions": [
+   "<strong>A lahar is not a lava flow.</strong> It is mud and rock carried by water, and it can be cold.",
+   "<strong>A lahar does not need an eruption on the same day.</strong> Rain on loose ash is enough. After Pinatubo erupted in 1991, lahars went on for years.",
+   "<strong>Distance from the crater is not the right measure of safety.</strong> What matters is whether you are in a valley that drains the volcano."
+  ],
+  "where": [
+   "<a href=\"/units/unit-3/block-3/\">Unit 3, Take-home 2, part 2</a>: Volcanoes.",
+   "<a href=\"/reference/case-studies/pinatubo-1991/\">Pinatubo 1991</a> in the Case Study Library.",
+   "<a href=\"/reference/case-studies/merapi-2010/\">Merapi 2010</a> in the Case Study Library."
+  ]
+ },
+ {
+  "slug": "magnitude-vs-intensity",
+  "title": "Magnitude vs. intensity",
+  "card": "Two different things: how much energy an earthquake released (magnitude) and how strongly the ground shook in one place (intensity).",
+  "tagline": "How big the earthquake was at its source, and how strongly the ground shook in one place.",
+  "definition": "Magnitude measures the size of an earthquake at its source. An earthquake has one magnitude. Intensity measures the shaking and damage at one location. An earthquake has many intensities, one for each place.",
+  "think": [
+   "Magnitude comes from instruments. It depends on how much of the fault slipped and how far. The scale is logarithmic: each whole number is 10 times more ground motion and about 32 times more energy. So a magnitude 7 releases about 1,000 times the energy of a magnitude 5.",
+   "Intensity comes from what people felt and what was damaged. It is written in Roman numerals on the Modified Mercalli scale, from I (not felt) to XII (total destruction). Intensity depends on the magnitude, but also on how far away you are, how deep the earthquake was, and what kind of ground you are standing on. Soft, wet sediment shakes much harder than solid rock."
+  ],
+  "exampleTitle": "Example: Mexico City, 1985",
+  "example": [
+   "The magnitude 8.0 earthquake of September 1985 happened under the Pacific coast of Mexico, about 350 kilometers from Mexico City. Towns closer to the source had less damage than parts of the capital. Central Mexico City is built on the soft sediment of an old lake bed, which made the shaking stronger and longer. One earthquake, one magnitude, very different intensities."
+  ],
+  "confusions": [
+   "<strong>A news report gives the magnitude, not the intensity.</strong> \"Magnitude 7.6\" tells you about the source. It does not tell you how hard any one city shook.",
+   "<strong>One step in magnitude is not a small step.</strong> A magnitude 8 is not \"a bit bigger\" than a 7. It releases about 32 times more energy.",
+   "<strong>A moderate earthquake can be deadly.</strong> A magnitude 6 that is shallow and directly under a city with weak buildings can produce very high intensity."
+  ],
+  "where": [
+   "<a href=\"/units/unit-3/block-2/\">Unit 3, Take-home 2, part 1</a>: Earthquakes and Tsunamis.",
+   "<a href=\"/reference/case-studies/kobe-1995/\">Kobe 1995</a> in the Case Study Library.",
+   "<a href=\"/reference/case-studies/bhuj-2001/\">Bhuj 2001</a> in the Case Study Library.",
+   "<a href=\"/reference/case-studies/tangshan-1976/\">Tangshan 1976</a> in the Case Study Library.",
+   "<a href=\"/reference/glossary/liquefaction/\">Liquefaction</a>: one reason soft ground raises intensity."
+  ]
+ },
+ {
+  "slug": "volcanic-explosivity-index",
+  "title": "Volcanic Explosivity Index (VEI)",
+  "card": "The 0 to 8 scale for the size of an explosive eruption. Pinatubo 1991 was VEI 6.",
+  "tagline": "The 0 to 8 scale for the size of an explosive eruption.",
+  "definition": "The Volcanic Explosivity Index, or VEI, ranks an eruption from 0 to 8 by how much material it threw out and how high the eruption column rose.",
+  "think": [
+   "VEI is to eruptions what magnitude is to earthquakes: one number for the size of the event. It is mainly based on the volume of ash and rock erupted. From VEI 2 upward, each step means about 10 times more material.",
+   "A VEI 0 or 1 eruption is gentle, with lava flowing or fountaining. A VEI 5 sends a column more than 25 kilometers high. A VEI 6 or 7 can cool the whole planet for a year or more, because the sulfur gas it puts in the upper atmosphere reflects sunlight."
+  ],
+  "exampleTitle": "Example: Pinatubo, 1991",
+  "example": [
+   "The June 1991 eruption of Pinatubo in the Philippines was VEI 6. It erupted roughly 10 cubic kilometers of material and sent a column about 35 kilometers high. The gas it released lowered the average global temperature by about half a degree Celsius for the next year or so. For comparison, Mount St. Helens in 1980 was VEI 5, and Merapi in 2010 was VEI 4."
+  ],
+  "confusions": [
+   "<strong>VEI measures size, not harm.</strong> Nevado del Ruiz in 1985 was only VEI 3 and killed about 23,000 people. Pinatubo was VEI 6 and killed far fewer, because people were moved in time.",
+   "<strong>VEI says little about lava eruptions.</strong> Hawaii's eruptions can pour out a lot of lava and still rate VEI 0 or 1, because they are not explosive.",
+   "<strong>Each step is a factor of ten.</strong> A VEI 6 is not \"one more\" than a VEI 5. It is about ten times larger."
+  ],
+  "where": [
+   "<a href=\"/units/unit-3/block-3/\">Unit 3, Take-home 2, part 2</a>: Volcanoes.",
+   "<a href=\"/reference/case-studies/pinatubo-1991/\">Pinatubo 1991</a> in the Case Study Library.",
+   "<a href=\"/reference/case-studies/merapi-2010/\">Merapi 2010</a> in the Case Study Library.",
+   "<a href=\"/reference/case-studies/pompeii-79/\">Pompeii 79 CE</a> in the Case Study Library."
+  ]
+ },
+ {
+  "slug": "lithosphere-asthenosphere",
+  "title": "Lithosphere / asthenosphere",
+  "card": "The rigid outer shell of Earth that is broken into plates (lithosphere) and the weak, slowly flowing layer beneath it (asthenosphere).",
+  "tagline": "The rigid outer shell that is broken into plates, and the weak layer the plates move on.",
+  "definition": "The lithosphere is Earth's cold, rigid outer layer: the crust plus the top part of the mantle. It is broken into the tectonic plates. The asthenosphere is the hot, weak layer of mantle directly below, which flows very slowly and lets the plates move.",
+  "think": [
+   "These two layers are defined by how the rock behaves, not by what it is made of. Lithosphere is cool enough to be stiff and to break. It is about 100 kilometers thick on average, thinner under the oceans and thicker under old continents.",
+   "The asthenosphere is hotter and closer to its melting point, so it is soft. It is still solid rock, but over millions of years it flows, a few centimeters a year. A useful picture is a stiff cracker lying on thick, warm wax. The cracker is the plate. The wax lets it slide."
+  ],
+  "exampleTitle": "Example: the plate under Chennai",
+  "example": [
+   "Chennai sits on the Indian plate. The plate is a piece of lithosphere that includes both the continent of India and the ocean floor around it. It moves northeast over the asthenosphere at about 5 centimeters a year, roughly the speed your fingernails grow, and pushes into Asia to build the Himalaya."
+  ],
+  "confusions": [
+   "<strong>Lithosphere is not the same as crust.</strong> The crust is only the top part. A plate is crust plus the rigid upper mantle stuck to it.",
+   "<strong>The asthenosphere is not liquid.</strong> It is solid rock that flows very slowly. Plates do not float on an ocean of magma.",
+   "<strong>Plates are not only continents.</strong> Most plates carry both continent and ocean floor, and some are almost all ocean floor."
+  ],
+  "where": [
+   "<a href=\"/units/unit-3/block-1/\">Unit 3, Take-home 1</a>: Inside Earth and Plate Boundaries.",
+   "<a href=\"/foundations/eal/u3/\">Unit 3 vocabulary list</a>: tectonic plate."
+  ]
+ },
+ {
+  "slug": "transform-fault",
+  "title": "Transform fault",
+  "card": "Where two plates slide past each other sideways. Strong shaking, usually no tsunami. Example: the San Andreas Fault.",
+  "tagline": "Where two plates slide past each other sideways.",
+  "definition": "A transform fault is a plate boundary where two plates slide horizontally past each other. Crust is neither made nor destroyed there.",
+  "think": [
+   "At a transform boundary the plates move side by side in opposite directions. The rock on each side sticks, bends, and then breaks free in an earthquake. This sideways motion is called strike-slip.",
+   "Because the motion is horizontal, the sea floor is not lifted, so these earthquakes rarely make large tsunamis. Because no plate is sinking, no magma forms, so there are no volcanoes. What a transform fault does produce is strong, shallow shaking, often close to where people live."
+  ],
+  "exampleTitle": "Example: San Francisco, 1906",
+  "example": [
+   "The San Andreas Fault in California is the boundary between the Pacific plate and the North American plate. In April 1906 about 480 kilometers of it slipped in a magnitude 7.9 earthquake. Fences and roads that crossed the fault were offset sideways by as much as 6 meters."
+  ],
+  "confusions": [
+   "<strong>Most transform faults are not on land.</strong> They are short faults on the ocean floor that connect sections of mid-ocean ridge. The famous ones on land are the exceptions.",
+   "<strong>No volcanoes does not mean low risk.</strong> The earthquakes are shallow, so the shaking at the surface is strong.",
+   "<strong>The plates are not grinding to a stop.</strong> The long-term motion continues at a few centimeters a year. Sections that are locked today will slip later."
+  ],
+  "where": [
+   "<a href=\"/units/unit-3/block-1/\">Unit 3, Take-home 1</a>: Inside Earth and Plate Boundaries.",
+   "<a href=\"/units/unit-3/block-2/\">Unit 3, Take-home 2, part 1</a>: Earthquakes and Tsunamis.",
+   "<a href=\"/foundations/eal/u3/\">Unit 3 vocabulary list</a>: transform boundary, fault."
+  ]
+ },
+ {
+  "slug": "hotspot",
+  "title": "Hotspot",
+  "card": "A column of hot mantle rock that rises under a plate and makes volcanoes far from any plate boundary. Hawaii is the example.",
+  "tagline": "A column of hot mantle rock that makes volcanoes far from a plate boundary.",
+  "definition": "A hotspot is a place where unusually hot rock rises from deep in the mantle and melts near the surface. It makes volcanoes in the middle of a plate, not at a plate boundary.",
+  "think": [
+   "Most volcanoes sit along plate boundaries. A hotspot is different. The source of heat is below the plate and stays roughly in one place while the plate moves over it.",
+   "The result is a chain of volcanoes. The one over the hotspot is active. The older ones have been carried away by the plate, have gone quiet, and are slowly wearing down. The line of the chain shows the direction the plate has moved, and the ages of the volcanoes show how fast."
+  ],
+  "exampleTitle": "Example: Hawaii",
+  "example": [
+   "The island of Hawaii sits over a hotspot under the Pacific plate, thousands of kilometers from the nearest plate boundary. Its volcanoes are active today. The islands to the northwest are older, in order: Kauai's rock is about 5 million years old. The Pacific plate is moving northwest at about 7 to 10 centimeters a year."
+  ],
+  "confusions": [
+   "<strong>A hotspot is not a plate boundary.</strong> It is the fourth setting in Unit 3 for that reason: convergent, divergent, transform, and hotspot.",
+   "<strong>The hotspot does not move along the chain. The plate does.</strong>",
+   "<strong>Not every hotspot eruption is gentle.</strong> Hawaii's basalt lava is runny and erupts quietly. The Yellowstone hotspot sits under thick continental crust and has produced some of the largest explosive eruptions known."
+  ],
+  "where": [
+   "<a href=\"/units/unit-3/block-1/\">Unit 3, Take-home 1</a>: Inside Earth and Plate Boundaries.",
+   "<a href=\"/units/unit-3/block-3/\">Unit 3, Take-home 2, part 2</a>: Volcanoes."
+  ]
+ }
+]

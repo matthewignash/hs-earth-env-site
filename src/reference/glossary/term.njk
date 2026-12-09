@@ -1,0 +1,51 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: glossaryTerms
+  size: 1
+  alias: term
+permalink: "/reference/glossary/{{ term.slug }}/"
+eleventyComputed:
+  title: "{{ term.title }}"
+  tagline: "{{ term.tagline }}"
+  breadcrumbs:
+    - { url: /, label: Home }
+    - { url: /reference/, label: Reference }
+    - { url: /reference/glossary/, label: Glossary }
+    - { label: "{{ term.title }}" }
+---
+{# One page per entry in src/_data/glossaryTerms.json. Liquefaction and the
+   Lovelock word bank predate this template and are their own files. #}
+
+<div class="prose">
+
+<div class="callout">
+  <div class="callout-title">Quick definition</div>
+  {{ term.definition | safe }}
+</div>
+
+<h2>How to think about it</h2>
+{% for p in term.think %}
+<p>{{ p | safe }}</p>
+{% endfor %}
+
+<h2>{{ term.exampleTitle }}</h2>
+{% for p in term.example %}
+<p>{{ p | safe }}</p>
+{% endfor %}
+
+<h2>Common confusions</h2>
+<ul>
+  {%- for c in term.confusions %}
+  <li>{{ c | safe }}</li>
+  {%- endfor %}
+</ul>
+
+<h2>Where this shows up in the course</h2>
+<ul>
+  {%- for w in term.where %}
+  <li>{{ w | safe }}</li>
+  {%- endfor %}
+</ul>
+
+</div>
