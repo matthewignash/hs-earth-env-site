@@ -2,9 +2,78 @@
 
 > **Purpose:** Living status doc. Tells you (and future Claude Code sessions) what's built, what's stubbed, what to build next, and in what order. The charter is in `CLAUDE.md` — do NOT modify that. Update this file at the end of each build session.
 
-**Last updated:** 2026-12-03 (C48 two-block sequence, step tabs and 3D models on branch `c48-u3-two-block`, not pushed. Before that: C47 Part B on branch `c47b-u3-mini-checkpoints`, not pushed; C47 Part A merged and live. Addenda 3–52 below. U0–U6 complete; U7 is next.)
+**Last updated:** 2026-12-09 (C49 Part A on branch `c49a-semester-2-ready`, committed, not pushed, not deployed. `main` and `origin/main` are at `88b3610`, which contains C48 and "Remove AI tutor and partner links from Unit 3"; both are live. Open placeholders by unit are counted in the C49 Part A entry below. Unit 7 is not built.)
 
-### 2026-12-03: One Event step tabs and 3D models (branch `c48-u3-two-block`, committed, not pushed, not deployed)
+### 2026-12-09: C49 Part A, end of Semester 1 audit fixes (branch `c49a-semester-2-ready`, 10 commits, not pushed)
+
+Task and findings: `docs/c49/prompt-c49.md` and `docs/c49/audit-2026-12-09.md` (repo copies; a few teacher-only lines were left out because this repo is public). Decisions applied: AI Documentation rule as on the Rubric page; late work follows the AISC High School policy; the defense count is removed.
+
+**Step 0, cloud sessions.** The audit and the prompt are in `docs/c49/`. `HANDOFF.md` has a "Running in a cloud session" section. Parts B and C can run from a clone once this branch is on GitHub.
+
+**Step 1, templates.**
+- `reflect.njk`: "Link posted in August" is now "Link posted in Google Classroom" (61 pages).
+- Standards strip prints `blockLabel` (`standardsTrail` and `lensTrail` in `.eleventy.js`): "U1 B2.5" is now "U1 B2b" (19 pages).
+- `unit-schedule.njk`: when any row has a session, one "When" column and no rotation note. Units 2 and 3 only.
+- Calendar rows use the earliest session that lists the page (`firstSessionFor` in `lib/as-run.js`, tested in `tests/as-run.test.mjs`). **One row changed:** Unit 2 Block 1, Thu Nov 19 to Tue Nov 17. Unit 2 Blocks 2 to 4 and Unit 3 Blocks 1 to 3 are unchanged.
+
+**Step 2, stale text.** All eleven items done. Lines changed for the defense count (DECISION 3):
+- `welcome.njk`: paragraph "Two." ("eight times" to "many times", "By the eighth" to "By the end of the year"); heading "The eight defenses" to "The defenses"; the paragraph under it (one major assessment per unit, most units end with presenting or defending, "a Regional Planning Board" to "a public Earth Week presentation"); "By the eighth defense" to "By the last defense of the year".
+- `class-expectations.njk`: heading "Eight units, eight defenses" to "Eight units, and the defenses"; the sentence under it.
+- `how-the-year-fits-together.njk`: Thread 3 cell; "The eight defenses are not a fifth thread" paragraph; "Units 5 and 6 are taught" to "are built".
+- `foundations/index.njk`: Welcome card.
+- `defending-your-work.njk`: the short version callout, the "So when we design" paragraph, the rehearsal callout (Planning Board to the public Earth Week presentation), and two "eight defenses" / "eight chances" sentences near the end.
+- `for-parents.njk`: section 4 opening, plus three more "eight" sentences (lines 22, 26 and 114 before the edit).
+- `the-rubric.njk`: "The eight defenses" to "The defenses".
+- Also fixed, outside the list: `404.njk` ("The five starter partners"), the Goldilocks page's list of later defenses (it named a U3 Engineering Defense and a U6 Planning Board).
+- Unit 3 Take-home 1: the bell ringer is now a "Predict first" callout, following Block 2. Block 3 never had one and was left alone.
+- How to Submit: Goldilocks row added; "Policy TBD" replaced.
+
+**Step 3, AI partners.** Index rewritten by unit; the three full-length Unit 3 partners sit under their own heading and each page carries a "Not in use this year" callout. Empty launch state is "Your class's link is posted in Google Classroom" (one edit in `partner-launch.njk`, 12 pages). How to Use AI Partners: table rebuilt around partners in use.
+
+**Step 4, one AI Documentation rule.** Reference wording: returned as incomplete, not scored until the documentation arrives, no strand capped. Every hit of the search and what was done:
+- `unit-4/assessment-chennai-climate-brief.njk` (two lines): rewritten.
+- `unit-1/assessment-goldilocks-report.njk` ("K/U-AI-Doc band scores 1-2 Limited"): rewritten.
+- `unit-2/assessment-landscape-reading-full.njk` (two lines, not-taught page): rewritten.
+- `unit-4/block-10.njk` ("still-open caps"): reworded.
+- Unit 5 and Unit 6 landing and assessment pages, short Landscape Reading, One Event: already matched, unchanged.
+- "1-2 Limited" in rubric table headers (Units 2 and 3): band names, unchanged.
+- `unit-0/assessment-source-dossier.njk`: "the two gates above" now names the AI Documentation requirement. Only one rule is on that page; the second "gate" was the old strand cap.
+
+**Step 5, Reference.** Index and Simulator Hub wording fixed; Habitability Zone Calculator listed. **Glossary: the entries were written.** There were nine "Coming soon" terms, not ten. They are now pages built from `src/_data/glossaryTerms.json` through `reference/glossary/term.njk`: subduction, megathrust, pyroclastic flow, lahar, magnitude vs. intensity, VEI, lithosphere / asthenosphere, transform fault, hotspot. Numbers in the examples are from memory of standard sources and were not opened one by one; worth a read by a teacher before students rely on them.
+
+**Step 6, Unit 4.** All 12 blocks are now one reading, one task, support and extension. No "TBD" and no choice board remain in Unit 4. Block 1 learning intention and success criteria rewritten to match the energy-balance task. Sources are logged in `MEDIA_REVIEW.md` ("U4 reading pass").
+
+Unit 4 videos to make (Watch cards removed):
+- B1: greenhouse mechanism (which gases, natural vs enhanced).
+- B3: fast and slow carbon cycles.
+- B4: the Mauna Loa CO2 record and who Keeling was.
+- B5: what the IPCC is, the five SSP scenarios, the confidence words.
+- B7: why regional climate differs from the global average, with a South Asia example.
+- B8: tipping points (ice sheets, AMOC, Amazon, permafrost).
+- B9: adaptation case studies from three cities.
+- B11 and B12: a sample 4-minute pitch. There is no earlier class to record; make one after this year's panel, with permission.
+
+Unit 4, still open:
+- **B7 Chennai Climate Action Plan excerpt (visible placeholder card).** No student-readable official version was found. Needs a teacher-made excerpt posted in Google Classroom.
+- B2: the original Path A (Earth at 280, 420 and 560 ppm) needed an absorption lookup table that has no checked source. The task is now the no-atmosphere temperature of Earth, Venus and Mars from the NASA fact sheets. The block's learning intention still mentions "different GHG concentrations".
+- B4: the human flux numbers (about 10, 1 to 2, 0.4, 1 to 2 GtC a year) were already on the page and are given in class; not re-sourced.
+- B9: the city's own list of adaptation priorities is not on the page, for the same reason as B7.
+- B6: the Climate.gov models page uses RCP scenario names; the block page says so.
+- Climate Modeler and Policy Aide still have no launch links (paste `flintUrl` before 6 Jan).
+
+**Step 7.** The Unit 6 build banner is removed from the landing page. Its content, for the record: all ten blocks are deep; the Sustainable Neighborhood Plan handout is complete with rubric and standards; both AI partners have full specs; still placeholders are the exact Chennai areas with their data cards and the Land Allocation Optimizer; the public artifact goes out through a student takeover of the school Instagram account; the Earth Week date (Block 9, Thu 15 Apr A / Fri 16 Apr B on the site) is not confirmed against the school calendar. How to Use This Site describes the one-task shape. The Choice Board Templates card is gone from the Student Hub; the page still builds with a "Not in use this year" callout.
+
+**Step 8.** Em dashes: 13 removed from `model-comparison.njk`, 17 from `earthPlanetSlides.json`. OPVL as a verb: replaced in 17 files, including headings and paths the prompt's grep did not list (Unit 0 Blocks 4 and 5, the Source Dossier, Unit 1 readings, Unit 2 Block 5, Unit 4 and 5 blocks).
+
+**Step 9, checks on `_site/`.** "TBD" in `units/unit-4`: none. The stale-phrase list: none. "choose one path" in Unit 4: none. Em dashes outside the simulators: 0. Unit 2 and Unit 3 calendars show one "When" column. This Week lists Unit 4 Block 1 on Wed Jan 6 (A) and Thu Jan 7 (B). Unit 4 Block 1 checked at 375 px: no sideways scroll. `npm test`: 17 pass.
+
+**Open placeholders by unit (count of "TBD" in block pages).** U0: 2. U1: 4. U2: 7, all on the not-taught Blocks 5 to 9. U3: 1, on a not-taught page. U4: 0, plus the one labeled Chennai plan card. U5: 20. U6: 20. Also 1 each on the Liquefaction and Tōhoku pages. Units 5 and 6 still use the four-path board (Part B).
+
+### 2026-12-03: Remove AI tutor and partner links from Unit 3 (commit `88b3610`, on `main`, pushed, live)
+
+Unit 3 is taught without AI tutors or AI resources in 2026-27. Students may still use AI on the final, with AI Documentation. Partner pills and partner links came off the Unit 3 block pages (a `withoutPartners` filter in `.eleventy.js` and the block-page layout), the Plate Tectonics Tutor page and the AI Partners index were noted as not in use for Unit 3, and the Unit 3 EAL page and standards catalog lost their partner references. This entry was missing from the log until C49.
+
+### 2026-12-03: One Event step tabs and 3D models (C48; merged to `main`, pushed, live)
 
 Design: `docs/superpowers/specs/2026-12-03-one-event-steps-and-3d-design.md`. Plan: `docs/superpowers/plans/2026-12-03-one-event-steps-and-3d.md`.
 
