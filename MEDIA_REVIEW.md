@@ -227,6 +227,30 @@ Added on branch `replan-nov-dec-2026`. Credits of record: `src/assets/img/u2/CRE
   - **Open both before the page goes live.**
 - **Three more Earle sections** linked as Read cards, all confirmed in a browser (the site blocks scripted requests): 10.4, 11.2 and 4.1. The 4.1 address was taken from the book's table of contents.
 
+### Confirmed: U4 reading pass (C49 Part A, placed 2026-12-09)
+
+Every link opened and read on 2026-12-09. IPCC, Climate.gov and opentextbc.ca refuse automated fetches (403) but load normally in a browser. Text of the IPCC PDFs was read; figures inside them were not viewed.
+
+| Block | Source | URL | What it covers | Notes |
+|---|---|---|---|---|
+| U4 B1 Read | NASA Science: What is the greenhouse effect? | https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/ | Plain explanation, gases named, water vapor as feedback | About 240 words. Does not use the word "enhanced". |
+| U4 B2 Read | NASA Planetary Fact Sheet | https://nssdc.gsfc.nasa.gov/planetary/factsheet/ | Distance from Sun and mean temperature, all planets | Bond albedo and solar irradiance are on the per-planet sheets. Earth sheet opened (albedo 0.294, 1361.0 W/m2). Venus and Mars sheets not opened. |
+| U4 B3 Read | NASA Earth Observatory: The Carbon Cycle | https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle | Slow and fast carbon cycle, stores and flows | Old earthobservatory.nasa.gov URL redirects here. Long (26 min); two sections assigned. Data are from 2009 to 2011 (387 ppm). Units are "billion metric tons". |
+| U4 B4 Read | NOAA Climate.gov: Climate change: atmospheric carbon dioxide | https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide | Mauna Loa record since 1958, seasonal cycle, 2024 average 422.8 ppm | Published 21 May 2025. The phrase "Keeling curve" was not seen in the part read. |
+| U4 B4 support | NASA Science: The Causes of Climate Change | https://science.nasa.gov/climate-change/causes/ | Rules out the Sun; isotopic fingerprint of fossil CO2 | Does not rule out volcanoes explicitly. |
+| U4 B4 extend | IPCC AR6 WG1 FAQ 3.1 (PDF) | https://www.ipcc.ch/report/ar6/wg1/downloads/faqs/IPCC_AR6_WGI_FAQ_Chapter_03.pdf | "How do we know humans are responsible for climate change?" Sun and volcanoes as the natural drivers | Grade 12+ reading level. |
+| U4 B5, B6 figure | IPCC AR6 WG1 Figure SPM.8 | https://www.ipcc.ch/report/ar6/wg1/figures/summary-for-policymakers/figure-spm-8/ | Temperature, Arctic sea ice, ocean pH, sea level under five scenarios | Caption read; image not viewed. |
+| U4 B6 Read | NOAA Climate.gov: Climate Models | https://www.climate.gov/maps-data/climate-data-primer/predicting-climate/climate-models | What a model is, grid cells, hind-casting | Uses SRES and RCP scenario names, not SSPs. Does not define projection vs prediction or ensembles; the block page does. |
+| U4 B6, B7 | IPCC AR6 WG1 Regional Fact Sheet: Asia (PDF) | https://www.ipcc.ch/report/ar6/wg1/downloads/factsheets/IPCC_AR6_WGI_Regional_Fact_Sheet_Asia.pdf | South Asia: heatwaves and humid heat stress, monsoon rainfall (both medium confidence); sea level in the all-Asia list | 2 pages. |
+| U4 B6 support | IPCC AR6 WG1 Summary for Policymakers, footnote 4 | https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/ | The likelihood scale quoted on the block page | Not linked from the page; source of the numbers. |
+| U4 B7 task | Greater Chennai Corporation: Chennai Climate Action Plan page | https://chennaicorporation.gov.in/gcc/CCAP/ | 2022 draft consultation page | The PDF there is 49.5 MB and could not be read. See open item below. |
+| U4 B8 Read | UCAR Center for Science Education: Climate Tipping Points | https://scied.ucar.edu/learning-zone/earth-system/climate-system/key-tipping-points | Greenland and Antarctic ice sheets, ocean circulation, permafrost, Amazon | About 650 words. |
+| U4 B9 Read | NASA Science: Mitigation and Adaptation | https://science.nasa.gov/climate-change/adaptation-mitigation/ | Definitions and examples of each | Grade 12+ vocabulary. |
+
+**Open: Chennai Climate Action Plan excerpt (U4 B7, B9).** The final plan launched 13 June 2023 (net zero by 2050, per C40, https://www.c40.org/?p=38537). No student-readable official version was found. The sector names and other targets were only seen in a news report (DT Next, 13 June 2023), and it disagrees with C40 on the 2030 figure. A teacher-made excerpt, checked against the plan, is needed before Block 7.
+
+**Considered and not used:** Earle, Physical Geology 2nd ed., 19.1 (long, and stronger on feedbacks than on the greenhouse effect or carbon cycle); NASA Earth Observatory, Climate and Earth's Energy Budget (19 min, technical); UK Met Office tipping points blog (no permafrost).
+
 ## Pending — librarian collaboration
 
 ### U0 Anchor Article specification — ✅ RESOLVED (2026-05-28)

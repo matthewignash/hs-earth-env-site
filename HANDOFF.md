@@ -66,3 +66,13 @@ Build after every change. **Verify against rendered output, not source** — sev
 When a task's stated scope turns out smaller than the problem, fix the whole thing and record the extension in BUILD_PROGRESS rather than leaving the site self-contradictory. That happened repeatedly this session: deleting a choice path orphaned three cross-references, renaming a notebook touched 20 files, and adding a second notebook rewrote the A4 print target.
 
 **File-size limits** (CLAUDE.md): function body 25 lines, file 300 lines, nesting depth 3. `block-page.css` and `reading-page.css` exceed 300 by design; split new big features into their own stylesheet.
+
+## Running in a cloud session (added 2026-12-09)
+
+The repo is self-contained. A cloud clone needs only `npm ci` and `npm run build`; `npm test` runs the unit tests.
+
+- **Task files are in `docs/c49/`**: the end of Semester 1 audit and the C49 prompt (Parts A, B, C). Paste one PART block per session.
+- **The `sync-*` scripts do not work in a clone.** They copy from sibling folders that exist only on the Mac. They are not part of the build; the simulators are already committed under `src/assets/simulators/`.
+- **Course documents are not visible.** The UbD plans, handouts and the waterfall master live in the home repo on the Mac, which has no remote. If a task needs one, stop and ask.
+- **Work on a branch and open a PR.** Vercel deploys production only when `main` changes.
+- **This repo is public.** Do not commit marking notes, student detail or tool URLs that are meant to stay in Google Classroom.

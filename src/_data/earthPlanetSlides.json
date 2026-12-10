@@ -22,7 +22,7 @@
           "terms": [],
           "image": "/assets/img/u1/openstax-8-2-blue-marble.webp",
           "imageAlt": "The full disk of Earth photographed by the Apollo 17 crew: Africa, the Arabian Peninsula and the Antarctic ice sheet visible against black space.",
-          "imageCredit": "OpenStax Astronomy 2e, Figure 8.2 — credit: modification of work by NASA"
+          "imageCredit": "OpenStax Astronomy 2e, Figure 8.2, credit: modification of work by NASA"
         },
         {
           "n": 2,
@@ -41,14 +41,14 @@
         {
           "n": 4,
           "title": "How we look inside",
-          "body": "Earthquakes send waves through the whole planet. The waves speed up, slow down and bend as they cross from one material into another, and some of them stop dead at a liquid. Detectors all over the world record when each wave arrives. From the pattern of arrivals — including the places where nothing arrives at all — the layers can be mapped. It is the same idea as an ultrasound scan.",
+          "body": "Earthquakes send waves through the whole planet. The waves speed up, slow down and bend as they cross from one material into another, and some of them stop dead at a liquid. Detectors all over the world record when each wave arrives. From the pattern of arrivals, including the places where nothing arrives at all, the layers can be mapped. It is the same idea as an ultrasound scan.",
           "cite": "OpenStax Astronomy 2e, 8.1",
           "terms": ["seismic wave", "shadow zone"]
         },
         {
           "n": 5,
           "title": "What the waves found",
-          "body": "Four layers. The crust is the thin skin: about 6 km of basalt under the oceans, 20 to 70 km of granite under the continents, and only 0.3 percent of the planet's mass. The mantle is the huge solid middle, reaching down 2,900 km. Below that the outer core is liquid metal, and at the center sits a solid inner core about 2,400 km across. Take the metal core as a whole and it is about 7,000 km wide — substantially larger than the entire planet Mercury.",
+          "body": "Four layers. The crust is the thin skin: about 6 km of basalt under the oceans, 20 to 70 km of granite under the continents, and only 0.3 percent of the planet's mass. The mantle is the huge solid middle, reaching down 2,900 km. Below that the outer core is liquid metal, and at the center sits a solid inner core about 2,400 km across. Take the metal core as a whole and it is about 7,000 km wide, substantially larger than the entire planet Mercury.",
           "cite": "OpenStax Astronomy 2e, 8.1",
           "terms": ["crust", "mantle", "core", "basalt", "granite"],
           "image": "/assets/img/u1/openstax-8-3-earth-interior.webp",
@@ -72,7 +72,7 @@
         {
           "n": 8,
           "title": "What the field buys you",
-          "body": "The Sun blows a constant stream of charged particles past us at hundreds of kilometers per second. Earth's magnetic field carves out a protected bubble in that stream, called the magnetosphere. It reaches roughly 60,000 km toward the Sun and is dragged out into a long tail on the night side. Particles that do get caught are held in the Van Allen belts, found by Explorer 1 in 1958 — the first discovery of the space age.",
+          "body": "The Sun blows a constant stream of charged particles past us at hundreds of kilometers per second. Earth's magnetic field carves out a protected bubble in that stream, called the magnetosphere. It reaches roughly 60,000 km toward the Sun and is dragged out into a long tail on the night side. Particles that do get caught are held in the Van Allen belts, found by Explorer 1 in 1958, the first discovery of the space age.",
           "cite": "OpenStax Astronomy 2e, 8.1",
           "terms": ["magnetosphere", "solar wind", "Van Allen belts"],
           "image": "/assets/img/u1/openstax-8-5-magnetosphere.webp",
@@ -97,7 +97,7 @@
         {
           "n": 1,
           "title": "Not original equipment",
-          "body": "The air you are breathing is not the air this planet started with. A small, warm planet cannot hold on to hydrogen or helium, so whatever Earth captured from the cloud it formed in leaked away early. What replaced it is less settled than you might expect. OpenStax lists three candidate sources — gas trapped as Earth built itself, gas released from the interior, and material delivered by comets and asteroids — and says the evidence currently favors the last two.",
+          "body": "The air you are breathing is not the air this planet started with. A small, warm planet cannot hold on to hydrogen or helium, so whatever Earth captured from the cloud it formed in leaked away early. What replaced it is less settled than you might expect. OpenStax lists three candidate sources (gas trapped as Earth built itself, gas released from the interior, and material delivered by comets and asteroids) and says the evidence currently favors the last two.",
           "cite": "OpenStax Astronomy 2e, 8.3",
           "terms": ["primary atmosphere"]
         },
@@ -118,7 +118,7 @@
         {
           "n": 4,
           "title": "Where most of the carbon went",
-          "body": "The water vapor cooled and rained out, and the oceans are what is left of that rain. Carbon dioxide dissolves in water, and dissolved carbon dioxide reacts with rock to make carbonate, which settles as sediment. So Earth's early carbon dioxide is not gone: most of it is in the limestone. Venus, with no oceans, kept its carbon dioxide in the air — and runs at about 460 degrees Celsius.",
+          "body": "The water vapor cooled and rained out, and the oceans are what is left of that rain. Carbon dioxide dissolves in water, and dissolved carbon dioxide reacts with rock to make carbonate, which settles as sediment. So Earth's early carbon dioxide is not gone: most of it is in the limestone. Venus, with no oceans, kept its carbon dioxide in the air, and runs at about 460 degrees Celsius.",
           "cite": "OpenStax Astronomy 2e, 8.3 and 8.4; Venus surface temperature from NASA",
           "terms": ["carbonate"]
         },
@@ -130,7 +130,7 @@
           "terms": ["stromatolite", "microbe"],
           "image": "/assets/img/u1/openstax-8-15-stromatolites.webp",
           "imageAlt": "Polished cross-section through a fossil stromatolite showing stacked dome-shaped layers of trapped sediment.",
-          "imageCredit": "OpenStax Astronomy 2e, Figure 8.15 — credit: James St. John"
+          "imageCredit": "OpenStax Astronomy 2e, Figure 8.15, credit: James St. John"
         },
         {
           "n": 6,
@@ -159,7 +159,7 @@
         {
           "n": 9,
           "title": "Now the part that is yours",
-          "body": "Two questions to take into Block 7. First: which entries in Earth's column of your framework are causes of life, and which are consequences of it? Second: if you applied your framework to Earth as it was 3 billion years ago — no oxygen, no ozone, life definitely present — how many criteria would Earth fail? If the answer is any, your framework has a problem worth writing about.",
+          "body": "Two questions to take into Block 7. First: which entries in Earth's column of your framework are causes of life, and which are consequences of it? Second: if you applied your framework to Earth as it was 3 billion years ago (no oxygen, no ozone, life definitely present), how many criteria would Earth fail? If the answer is any, your framework has a problem worth writing about.",
           "cite": "Links to Unit 1, Block 7",
           "terms": [],
           "isTask": true
@@ -193,7 +193,7 @@
           "terms": [],
           "image": "/assets/img/u1/openstax-8-21-meteor-crater.webp",
           "imageAlt": "Aerial photograph of Meteor Crater, Arizona: a circular bowl with a raised rim standing in flat desert.",
-          "imageCredit": "OpenStax Astronomy 2e, Figure 8.21 — modification of work by D. Roddy/USGS"
+          "imageCredit": "OpenStax Astronomy 2e, Figure 8.21, modification of work by D. Roddy/USGS"
         },
         {
           "n": 4,
@@ -203,7 +203,7 @@
           "terms": [],
           "image": "/assets/img/u1/openstax-8-20-tunguska.webp",
           "imageAlt": "Photograph taken 19 years after the Tunguska explosion showing a forest of trees snapped off and lying flattened in one direction.",
-          "imageCredit": "OpenStax Astronomy 2e, Figure 8.20 — modification of work by Leonid Kulik"
+          "imageCredit": "OpenStax Astronomy 2e, Figure 8.20, modification of work by Leonid Kulik"
         },
         {
           "n": 5,
@@ -213,19 +213,19 @@
           "terms": ["mass extinction"],
           "image": "/assets/img/u1/openstax-8-22-chicxulub.webp",
           "imageAlt": "Map of the Yucatán peninsula in Mexico with the buried Chicxulub crater outlined off the northern coast.",
-          "imageCredit": "OpenStax Astronomy 2e, Figure 8.22 — modification of work by \"Carport\"/Wikimedia"
+          "imageCredit": "OpenStax Astronomy 2e, Figure 8.22, modification of work by \"Carport\"/Wikimedia"
         },
         {
           "n": 6,
           "title": "How that was worked out",
-          "body": "Nobody went looking for a crater. In 1980 a team reported that a thin clay layer laid down at exactly the extinction boundary — measured at sites in Italy, Denmark and New Zealand — was unusually rich in iridium, a metal rare in Earth's crust and common in asteroids. From that they predicted a large impact. Here is the part worth sitting with: a buried circular structure under the Yucatán had already been mapped by oil-company geophysicists in 1978, and nobody had read it as a crater. It was recognized as one in 1991, in the place and of the age the prediction required. The evidence was on the shelf before anyone knew what question it answered.",
+          "body": "Nobody went looking for a crater. In 1980 a team reported that a thin clay layer laid down at exactly the extinction boundary (measured at sites in Italy, Denmark and New Zealand) was unusually rich in iridium, a metal rare in Earth's crust and common in asteroids. From that they predicted a large impact. Here is the part worth sitting with: a buried circular structure under the Yucatán had already been mapped by oil-company geophysicists in 1978, and nobody had read it as a crater. It was recognized as one in 1991, in the place and of the age the prediction required. The evidence was on the shelf before anyone knew what question it answered.",
           "cite": "OpenStax Astronomy 2e, 8.5, with the discovery history",
           "terms": ["iridium"]
         },
         {
           "n": 7,
           "title": "Now the part that is yours",
-          "body": "Impacts are a real habitability variable, and here is the uncomfortable part: for your exoplanet you can barely measure it. You have no impact history at all. And the tidy idea that a big outer planet acts as a shield turns out to be contested — some modeling finds a giant planet can raise the impact rate on an inner world rather than lower it. Write that into the Limitations section of your Goldilocks Report, in your own words, and say what you would need to observe to do better than a guess.",
+          "body": "Impacts are a real habitability variable, and here is the uncomfortable part: for your exoplanet you can barely measure it. You have no impact history at all. And the tidy idea that a big outer planet acts as a shield turns out to be contested: some modeling finds a giant planet can raise the impact rate on an inner world rather than lower it. Write that into the Limitations section of your Goldilocks Report, in your own words, and say what you would need to observe to do better than a guess.",
           "cite": "Links to the Goldilocks Report",
           "terms": ["near-Earth object"],
           "isTask": true
