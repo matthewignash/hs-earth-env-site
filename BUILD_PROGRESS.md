@@ -2,9 +2,9 @@
 
 > **Purpose:** Living status doc. Tells you (and future Claude Code sessions) what's built, what's stubbed, what to build next, and in what order. The charter is in `CLAUDE.md` — do NOT modify that. Update this file at the end of each build session.
 
-**Last updated:** 2026-12-10 (C49 Part B on branch `c49b-u5-u6`, 3 commits, pushed, pull request open, not merged, not deployed. `main` contains C49 Part A, which is live. Open placeholders by unit are counted in the C49 Part B entry below. Unit 7 is not built.)
+**Last updated:** 2026-12-10 (C49 Part B merged into `main` from branch `c49b-u5-u6` and deployed. `main` contains C49 Parts A and B, both live. Open placeholders by unit are counted in the C49 Part B entry below. Unit 7 is not built.)
 
-### 2026-12-10: C49 Part B, Units 5 and 6 (branch `c49b-u5-u6`, 3 commits, pull request open, not merged)
+### 2026-12-10: C49 Part B, Units 5 and 6 (branch `c49b-u5-u6`, 4 commits, merged and deployed)
 
 Task: `docs/c49/prompt-c49.md`, Part B. Run in a cloud session. Same pattern as Part A Step 6: one reading, one task, support and extension; sources opened and read before linking, and logged in `MEDIA_REVIEW.md` ("U5 reading pass", "U6 reading pass").
 
