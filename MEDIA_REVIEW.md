@@ -251,6 +251,35 @@ Every link opened and read on 2026-12-09. IPCC, Climate.gov and opentextbc.ca re
 
 **Considered and not used:** Earle, Physical Geology 2nd ed., 19.1 (long, and stronger on feedbacks than on the greenhouse effect or carbon cycle); NASA Earth Observatory, Climate and Earth's Energy Budget (19 min, technical); UK Met Office tipping points blog (no permafrost).
 
+### Confirmed: U5 reading pass (C49 Part B, placed 2026-12-10)
+
+Every link below was opened and read on 2026-12-10, in a browser from a cloud session. opentextbc.ca refuses plain fetches (403) and answers a real browser. Figures were not viewed; their captions and image descriptions were read.
+
+| Block | Source | URL | What it covers | Notes |
+|---|---|---|---|---|
+| U5 B2 Read | Earle, Physical Geology 2nd ed., 13.2 Drainage Basins | https://opentextbc.ca/physicalgeology2ed/chapter/13-2-drainage-basins/ | Drainage basin defined; a tributary basin inside a larger one (Fig. 13.2.1); the divide, and "watershed" as a synonym (Metro Vancouver, Fig. 13.2.3) | About 2,160 words in all; the first three paragraphs are assigned. Canadian examples. Does not give a water budget equation; the block page does. |
+| U5 B3 Read | Earle, Physical Geology 2nd ed., 14.1 Groundwater and Aquifers | https://opentextbc.ca/physicalgeology2ed/chapter/14-1-groundwater-and-aquifers/ | Porosity, permeability, aquifer, aquitard, confined and unconfined (Fig. 14.1.4) | About 2,090 words. Does not use "renewable" or "fossil" aquifer, and does not cover saltwater intrusion; the block's Story and support callout define those. |
+| U5 B3 source | NASA Earth Observatory: Water Shortages in India (28 June 2019) | https://science.nasa.gov/earth/earth-observatory/water-shortages-in-india-145242/ | Landsat 8 images of Puzhal Lake, 31 May 2018 and 19 June 2019; the four Chennai reservoirs at 0.2 percent of capacity as reported 21 June 2019; weak 2018 northeast monsoon; repeats the NITI Aayog statement that Chennai was one of 21 cities that could run out of groundwater by 2020 | About 830 words on the page, article about 350. Used as the government source in the OPVL set, and as the source of the bell ringer number. The 21-cities statement is repeated, not measured, by NASA, which is the point of the task. |
+| U5 B4 Read | US EPA: Basic Information about Nonpoint Source (NPS) Pollution | https://www.epa.gov/nps/basic-information-about-nonpoint-source-nps-pollution | Nonpoint pollution as runoff from many diffuse sources; the Clean Water Act definition of a point source; examples | About 1,330 words; "Overview" and "Nonpoint Sources vs. Point Sources" are assigned. US law and US examples. |
+
+**Read and not used:** Earle 13.1 The Hydrological Cycle (good on reservoir sizes and the residence-time exercise; Block 1 already has its own table), 14.3 Groundwater Extraction (cone of depression, falling water levels in California, impermeable surfaces), 14.4 Groundwater Quality (natural and human contamination of aquifers; Canadian cases).
+
+**Could not be opened from the cloud session (2026-12-10).** The session's network allowlist had to be widened by hand and only seven hosts were added. Not reachable: USGS Water Science School (allowed, but every page timed out or returned 504; note its pages have moved from `/special-topics/water-science-school/` to `/water-science-school/`), the Cauvery Water Management Authority (`cwma.gov.in`, connection refused; the library lists it as `cwma.nic.in`, not checked), the Central Ground Water Board, the Central Pollution Control Board, The Hindu, Chennai Metro Water. Nothing from these is linked. The cards that needed them are labeled placeholders, listed in `BUILD_PROGRESS.md` under C49 Part B.
+
+### Confirmed: U6 reading pass (C49 Part B, placed 2026-12-10)
+
+Every link below was opened and read on 2026-12-10, in a browser from a cloud session. ipcc.ch and opentextbc.ca refuse plain fetches (403) and answer a real browser. Images and figures were not viewed.
+
+| Block | Source | URL | What it covers | Notes |
+|---|---|---|---|---|
+| U6 B2 Read | US EPA: What Are Heat Islands? | https://www.epa.gov/heatislands/what-are-heat-islands | Definition; causes (reduced natural landscapes, urban materials, urban geometry, waste heat, weather and geography); surface and atmospheric heat islands; impacts | About 1,500 words; the opening and "Causes of Heat Islands" are assigned. US numbers in °F (daytime 1 to 7°F, night 2 to 5°F). |
+| U6 B2 Read | Earle, Physical Geology 2nd ed., 14.3, section "Impermeable Surfaces" | https://opentextbc.ca/physicalgeology2ed/chapter/14-3-groundwater-extraction/ | One paragraph: paving stops infiltration, water goes to storm sewers, rivers and the ocean; permeable paving and constructed wetlands as responses | The section is the last heading of 14.3; the rest of 14.3 is wells and observation data and is not assigned. |
+| U6 B2 Read | NASA Earth Observatory: Historic Rainfall Floods Southeast India (9 Dec 2015) | https://science.nasa.gov/earth/earth-observatory/historic-rainfall-floods-southeast-india-87131/ | 1 to 2 Dec 2015: more rain in 24 hours than any day since 1901; 1,218.6 mm in November 2015; 345 mm more in the storm; El Niño and warm seas | About 350 words of article. Early casualty figure ("at least 250"). Says nothing about drainage, tanks or land use; the block card says so. |
+| U6 B7 Read | IPCC AR6 WG2 Chapter 6: Cities, settlements and key infrastructure, Executive Summary | https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-6/ | The paragraph beginning "Intersectional, gender-responsive and inclusive action": greatest gains in well-being from prioritising low-income and marginalised residents and targeting informal settlements (high confidence). Also read: urban heat island "can add 2°C to local warming"; unplanned rapid urbanisation as a major driver of risk | Grade 12+ reading level; one paragraph assigned. The chapter's FAQs (6.1 to 6.5) are listed on the page but their text did not open, so they are not assigned. |
+| Library, U6 | Greater Chennai Corporation website | https://chennaicorporation.gov.in/gcc/ | Home page links: Know Your Zone & Division, SWD Network Map, Delimitation of Wards, Climate Budget 2025-2026 | The home page loads. The About, Zones and ward pages returned only site navigation from this session, so no ward figures were read. Its "Climate Action Plan of Chennai" link goes to another site, not opened. |
+
+**Not found, so not on the site:** a checked source for the eris and Pallikaranai account in the Block 1 and Block 2 Stories (the Stories are unchanged and still make those claims); any ward-level data for the Area Data Cards (Census 2011 tables, CMDA documents and OpenStreetMap could not be opened from the session); a student-level reading on displacement in Chennai; a primer on the 15-minute neighborhood (C40 could not be opened).
+
 ## Pending — librarian collaboration
 
 ### U0 Anchor Article specification — ✅ RESOLVED (2026-05-28)
