@@ -2,7 +2,67 @@
 
 > **Purpose:** Living status doc. Tells you (and future Claude Code sessions) what's built, what's stubbed, what to build next, and in what order. The charter is in `CLAUDE.md` — do NOT modify that. Update this file at the end of each build session.
 
-**Last updated:** 2026-12-09 (C49 Part A on branch `c49a-semester-2-ready`, committed, not pushed, not deployed. `main` and `origin/main` are at `88b3610`, which contains C48 and "Remove AI tutor and partner links from Unit 3"; both are live. Open placeholders by unit are counted in the C49 Part A entry below. Unit 7 is not built.)
+**Last updated:** 2026-12-10 (C49 Part B on branch `c49b-u5-u6`, 3 commits, pushed, pull request open, not merged, not deployed. `main` contains C49 Part A, which is live. Open placeholders by unit are counted in the C49 Part B entry below. Unit 7 is not built.)
+
+### 2026-12-10: C49 Part B, Units 5 and 6 (branch `c49b-u5-u6`, 3 commits, pull request open, not merged)
+
+Task: `docs/c49/prompt-c49.md`, Part B. Run in a cloud session. Same pattern as Part A Step 6: one reading, one task, support and extension; sources opened and read before linking, and logged in `MEDIA_REVIEW.md` ("U5 reading pass", "U6 reading pass").
+
+**What limited this session.** The cloud environment's network allowlist had to be widened by hand, and only seven hosts were added: opentextbc.ca, usgs.gov, epa.gov, ipcc.ch, science.nasa.gov, cwma.gov.in, chennaicorporation.gov.in. USGS timed out on every page and the Cauvery authority's site refused the connection. A second request (Central Ground Water Board, Central Pollution Control Board, The Hindu, CMDA, Census of India, C40, Climate.gov) was not applied. So every card that needed an Indian government, news or census source is a labeled placeholder, listed below. Nothing was linked without being read. `npm ci` needs `--replace-registry-host=registry.npmmirror.com` in a cloud session, because `package-lock.json` points at a mirror the session cannot reach; the lockfile was not changed.
+
+**Step 1, Unit 5.**
+- Blocks 2 to 9: the four-path board is gone. Each block has one `task`, one `support`, one `extend`, and a bell ringer in Block 1's format. A "Vocabulary support" card (the U5 pre-teach) is in an "Everyone does this" group on each.
+- All 17 "TBD:" cards are replaced. Real readings: Earle 13.2 (B2), Earle 14.1 and a NASA Earth Observatory article on the June 2019 shortage (B3), US EPA on point and nonpoint pollution (B4). Whole-class activities are live cards with logistics (B2 trace a basin, B3 walkthrough, B4 read the table, B5 sort the claims, B6 case study and worked example, B8 predict the challenges, B9 tables and order).
+- Block 7: the Watch card is removed and the instruction line no longer mentions it. The section switcher card, and the switcher on the landing page, are unchanged. The BoodleBox-only "Boodle Build progress" path is now a BoodleBox-only paragraph in the extension, same wording.
+- Outside the list, fixed because they were stale: Block 9 said "Fourth defense of the year", compared the Roundtable with a Unit 2 share-out that did not happen, and previewed the old Unit 6 (mangroves, plantations, a negotiation defense); the landing page said "fourth major deliverable" and "fourth defense"; Block 1 said "No choice board". Block 9's bell ringer does not use the old card's claim that Murray-Darling allocations "shifted three times in 20 years", which was not checked.
+
+Unit 5 videos to make (Watch cards removed):
+- B1: reservoirs and residence times (the card is still a placeholder on the page, and Step 3 of the block still says "Watch the primer"; Block 1 was outside this task).
+- B2: a watershed traced end to end, ideally the Cooum.
+- B3: aquifer types, recharge, cone of depression, saltwater intrusion.
+- B4: the six water-quality parameters on one annotated dataset.
+- B5: the four water-rights frameworks, one allocation example each.
+- B7: stakeholder analysis on one fully mapped Cauvery stakeholder.
+- B8: a clip of a real multi-stakeholder negotiation.
+
+Unit 5, still open (each is a labeled placeholder card that says "Posted in Google Classroom", so the material has to be there before the block):
+- **B2 water-budget data sheet.** No checkable monthly data for a Chennai-area watershed was found (Chennai Metro Water could not be opened). The task uses a teacher-made sheet and says on the page that the numbers are practice numbers, not measurements. The sheet has to be written. The block's Story still says the Cooum and Adyar are "typically in deficit through the dry months"; that sentence was already there and was not sourced.
+- **B3 news article** for the three-source OPVL set. The government source is the NASA article (real link); the AI source is made live on the class AI platform. The Central Ground Water Board and The Hindu could not be opened.
+- **B4 river water-quality table** (DO, BOD, pH, TDS, coliforms, turbidity) for a Chennai-area river. It must be real data; CPCB and TNPCB could not be opened. Also needed in the room: the set of about 12 pollution examples for sorting.
+- **B6 Cauvery primer.** The Cauvery Water Management Authority's site could not be reached, so no allocation figures were added anywhere.
+- B7: the Stakeholder Voice card keeps its existing "Placeholder" tag, untouched with the switcher. Its Show asks for 6 map fields while Block 6 and the handout use 7; left as found.
+- The Hydrologist and Stakeholder Voice still have no launch links (paste `flintUrl` before 16 Feb).
+
+**Step 2, Unit 6.**
+- Blocks 1 to 10: one `task`, one `support`, one `extend`, a bell ringer each, and the vocabulary card on Blocks 1 to 9. All 20 "TBD:" cards are replaced. Real readings: US EPA on heat islands, Earle 14.3 "Impermeable Surfaces" and a NASA article on the December 2015 rain (B2); one paragraph of the IPCC AR6 WG2 cities chapter (B7).
+- **Area data cards (B3): still a labeled placeholder.** No ward data was invented. Census 2011, CMDA and OpenStreetMap could not be opened, and the city corporation's ward pages returned no figures. The card says every number must name its source, and the task tells students to label estimates as estimates.
+- **Block 4: the paper grid and scoring table are the task.** Two 10 by 10 grids (the area now, then the redesign) and a seven-row table scored by counting squares. **The counting rules were written in this session and are new**: they are simple stand-ins, said to be so on the page, and want a teacher's read before Block 4. The Story, the landing card and the assessment page now say the simulator may come later.
+- Also "Posted in Google Classroom" placeholders, because the assessment page says they live there: the optimization worksheet (B5, the block's anchor) and the worked-example plan (B6). B8's consent steps are explained in class; the page links the assessment's formats section.
+- Outside the list: Block 9 said "the fifth defense of the year".
+- Foundations: `eal/u6.njk` rewritten for the 15-minute neighborhood (20 terms, new introduction, grid-sketch activity, no first-person voice). "Sustainable Land Plan" is "Sustainable Neighborhood Plan" on `eal/index.njk`, `eal/teacher-guide.njk` (heading, paragraph and two table cells), `eal/vocabulary.njk` (two example sentences), `the-rubric.njk`, and `for-parents.njk` (not on the list).
+- Library: the Unit 6 section's nine forest, biodiversity and ecology entries are replaced by six urban entries. Five were opened; the CMDA Master Plan is listed without a link and says it was not opened. Three cross-cutting lines that pointed to Unit 6 for Western Ghats and forests were trimmed.
+
+Unit 6 videos to make (Watch cards removed):
+- B1: the 15-minute neighborhood, framed for a fast-growing city.
+- B2: the five urban systems, with density against permeable land as the example.
+- B3: how to read an area data card.
+- B4: multi-objective optimization and the Pareto frontier on a two-objective example.
+- B5: a hidden trade-off statement beside an explicit one (the pair is now in the block's support callout).
+- B7: displacement and informal settlements in Chennai.
+- B8: public pieces that keep the trade-off visible beside ones that do not.
+- B9: a sample public station. There is no earlier class to record; make one after this year's Earth Week, with permission.
+
+Unit 6, still open:
+- The translations page (`eal/vocabulary.njk`, U6 section) still lists the old unit's 12 terms (biosphere, trophic level, agroforestry and so on). The new urban terms are not translated; the U6 pre-teach page says so. Translations were not machine-written here.
+- The Block 1 and 2 Stories' account of the eris and Pallikaranai has no checked source.
+- **"Hard cap" wording.** The landing page and Block 5 say that hiding the trade-off is "a hard cap" on the Thinking and Transfer score. `HANDOFF.md` says no strand caps anywhere. It is rubric wording, so it was left for a decision.
+- Block 10 and its preview describe Unit 7 as decided. Not touched.
+- The assessment page still carries a "Working handout" note that students can see.
+- Earth Week date still unconfirmed. Urban Planner and Equity & Resilience still have no launch links.
+
+**Step 3, checks on `_site/`.** "TBD" in `units/unit-5` and `units/unit-6`: none. The stale-phrase list: none. "choose one path" in Units 5 and 6: none. Em dashes outside the simulators: 0. `100 km|Sustainable Land Plan|Regional Planning`: one hit, the lithosphere definition ("~100 km thick") in the vocabulary reference, which is Unit 3. This Week still lists Unit 4 Block 1 on Jan 6 (A) and Jan 7 (B). Unit 5 Blocks 2, 3 and 7, Unit 6 Blocks 2 and 4, the U6 pre-teach and the library checked at 375 px: no sideways scroll. `npm test`: 17 pass.
+
+**Open placeholders by unit (count of "TBD" in block pages).** U0: 2. U1: 4. U2: 7, all on the not-taught Blocks 5 to 9. U3: 1, on a not-taught page. U4: 0, plus one labeled card. U5: 0, plus four labeled cards and the Block 1 Watch card. U6: 0, plus three labeled cards. Also 1 each on the Liquefaction and Tōhoku pages. No block in Units 4 to 6 uses the four-path board.
 
 ### 2026-12-09: C49 Part A, end of Semester 1 audit fixes (branch `c49a-semester-2-ready`, 10 commits, not pushed)
 
