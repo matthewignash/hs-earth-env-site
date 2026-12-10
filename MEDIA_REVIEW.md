@@ -251,6 +251,21 @@ Every link opened and read on 2026-12-09. IPCC, Climate.gov and opentextbc.ca re
 
 **Considered and not used:** Earle, Physical Geology 2nd ed., 19.1 (long, and stronger on feedbacks than on the greenhouse effect or carbon cycle); NASA Earth Observatory, Climate and Earth's Energy Budget (19 min, technical); UK Met Office tipping points blog (no permafrost).
 
+### Confirmed: U5 reading pass (C49 Part B, placed 2026-12-10)
+
+Every link below was opened and read on 2026-12-10, in a browser from a cloud session. opentextbc.ca refuses plain fetches (403) and answers a real browser. Figures were not viewed; their captions and image descriptions were read.
+
+| Block | Source | URL | What it covers | Notes |
+|---|---|---|---|---|
+| U5 B2 Read | Earle, Physical Geology 2nd ed., 13.2 Drainage Basins | https://opentextbc.ca/physicalgeology2ed/chapter/13-2-drainage-basins/ | Drainage basin defined; a tributary basin inside a larger one (Fig. 13.2.1); the divide, and "watershed" as a synonym (Metro Vancouver, Fig. 13.2.3) | About 2,160 words in all; the first three paragraphs are assigned. Canadian examples. Does not give a water budget equation; the block page does. |
+| U5 B3 Read | Earle, Physical Geology 2nd ed., 14.1 Groundwater and Aquifers | https://opentextbc.ca/physicalgeology2ed/chapter/14-1-groundwater-and-aquifers/ | Porosity, permeability, aquifer, aquitard, confined and unconfined (Fig. 14.1.4) | About 2,090 words. Does not use "renewable" or "fossil" aquifer, and does not cover saltwater intrusion; the block's Story and support callout define those. |
+| U5 B3 source | NASA Earth Observatory: Water Shortages in India (28 June 2019) | https://science.nasa.gov/earth/earth-observatory/water-shortages-in-india-145242/ | Landsat 8 images of Puzhal Lake, 31 May 2018 and 19 June 2019; the four Chennai reservoirs at 0.2 percent of capacity as reported 21 June 2019; weak 2018 northeast monsoon; repeats the NITI Aayog statement that Chennai was one of 21 cities that could run out of groundwater by 2020 | About 830 words on the page, article about 350. Used as the government source in the OPVL set, and as the source of the bell ringer number. The 21-cities statement is repeated, not measured, by NASA, which is the point of the task. |
+| U5 B4 Read | US EPA: Basic Information about Nonpoint Source (NPS) Pollution | https://www.epa.gov/nps/basic-information-about-nonpoint-source-nps-pollution | Nonpoint pollution as runoff from many diffuse sources; the Clean Water Act definition of a point source; examples | About 1,330 words; "Overview" and "Nonpoint Sources vs. Point Sources" are assigned. US law and US examples. |
+
+**Read and not used:** Earle 13.1 The Hydrological Cycle (good on reservoir sizes and the residence-time exercise; Block 1 already has its own table), 14.3 Groundwater Extraction (cone of depression, falling water levels in California, impermeable surfaces), 14.4 Groundwater Quality (natural and human contamination of aquifers; Canadian cases).
+
+**Could not be opened from the cloud session (2026-12-10).** The session's network allowlist had to be widened by hand and only seven hosts were added. Not reachable: USGS Water Science School (allowed, but every page timed out or returned 504; note its pages have moved from `/special-topics/water-science-school/` to `/water-science-school/`), the Cauvery Water Management Authority (`cwma.gov.in`, connection refused; the library lists it as `cwma.nic.in`, not checked), the Central Ground Water Board, the Central Pollution Control Board, The Hindu, Chennai Metro Water. Nothing from these is linked. The cards that needed them are labeled placeholders, listed in `BUILD_PROGRESS.md` under C49 Part B.
+
 ## Pending — librarian collaboration
 
 ### U0 Anchor Article specification — ✅ RESOLVED (2026-05-28)
