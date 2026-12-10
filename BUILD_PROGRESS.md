@@ -60,7 +60,7 @@ Unit 6, still open:
 - The assessment page still carries a "Working handout" note that students can see.
 - Earth Week date still unconfirmed. Urban Planner and Equity & Resilience still have no launch links.
 
-**Step 3, checks on `_site/`.** "TBD" in `units/unit-5` and `units/unit-6`: none. The stale-phrase list: none. "choose one path" in Units 5 and 6: none. Em dashes outside the simulators: 0. `100 km|Sustainable Land Plan|Regional Planning`: one hit, the lithosphere definition ("~100 km thick") in the vocabulary reference, which is Unit 3. This Week still lists Unit 4 Block 1 on Jan 6 (A) and Jan 7 (B). Unit 5 Blocks 2, 3 and 7, Unit 6 Blocks 2 and 4, the U6 pre-teach and the library checked at 375 px: no sideways scroll. `npm test`: 17 pass.
+**Step 3, checks on `_site/`.** "TBD" in `units/unit-5` and `units/unit-6`: none. The stale-phrase list: none. "choose one path" in Units 5 and 6: none. Em dashes outside the simulators: 0. `100 km|Sustainable Land Plan|Regional Planning`: one hit, the lithosphere definition ("~100 km thick") in the vocabulary reference, which is Unit 3. This Week still lists Unit 4 Block 1 on Jan 6 (A) and Jan 7 (B). Unit 5 Blocks 2 and 3, Unit 6 Blocks 2 and 4, the U6 pre-teach and the library checked at 375 px, and Unit 5 Block 7 at 1100 px: no sideways scroll. `npm test`: 17 pass.
 
 **Open placeholders by unit (count of "TBD" in block pages).** U0: 2. U1: 4. U2: 7, all on the not-taught Blocks 5 to 9. U3: 1, on a not-taught page. U4: 0, plus one labeled card. U5: 0, plus four labeled cards and the Block 1 Watch card. U6: 0, plus three labeled cards. Also 1 each on the Liquefaction and Tōhoku pages. No block in Units 4 to 6 uses the four-path board.
 
