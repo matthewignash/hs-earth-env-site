@@ -266,6 +266,20 @@ Every link below was opened and read on 2026-12-10, in a browser from a cloud se
 
 **Could not be opened from the cloud session (2026-12-10).** The session's network allowlist had to be widened by hand and only seven hosts were added. Not reachable: USGS Water Science School (allowed, but every page timed out or returned 504; note its pages have moved from `/special-topics/water-science-school/` to `/water-science-school/`), the Cauvery Water Management Authority (`cwma.gov.in`, connection refused; the library lists it as `cwma.nic.in`, not checked), the Central Ground Water Board, the Central Pollution Control Board, The Hindu, Chennai Metro Water. Nothing from these is linked. The cards that needed them are labeled placeholders, listed in `BUILD_PROGRESS.md` under C49 Part B.
 
+### Confirmed: U6 reading pass (C49 Part B, placed 2026-12-10)
+
+Every link below was opened and read on 2026-12-10, in a browser from a cloud session. ipcc.ch and opentextbc.ca refuse plain fetches (403) and answer a real browser. Images and figures were not viewed.
+
+| Block | Source | URL | What it covers | Notes |
+|---|---|---|---|---|
+| U6 B2 Read | US EPA: What Are Heat Islands? | https://www.epa.gov/heatislands/what-are-heat-islands | Definition; causes (reduced natural landscapes, urban materials, urban geometry, waste heat, weather and geography); surface and atmospheric heat islands; impacts | About 1,500 words; the opening and "Causes of Heat Islands" are assigned. US numbers in °F (daytime 1 to 7°F, night 2 to 5°F). |
+| U6 B2 Read | Earle, Physical Geology 2nd ed., 14.3, section "Impermeable Surfaces" | https://opentextbc.ca/physicalgeology2ed/chapter/14-3-groundwater-extraction/ | One paragraph: paving stops infiltration, water goes to storm sewers, rivers and the ocean; permeable paving and constructed wetlands as responses | The section is the last heading of 14.3; the rest of 14.3 is wells and observation data and is not assigned. |
+| U6 B2 Read | NASA Earth Observatory: Historic Rainfall Floods Southeast India (9 Dec 2015) | https://science.nasa.gov/earth/earth-observatory/historic-rainfall-floods-southeast-india-87131/ | 1 to 2 Dec 2015: more rain in 24 hours than any day since 1901; 1,218.6 mm in November 2015; 345 mm more in the storm; El Niño and warm seas | About 350 words of article. Early casualty figure ("at least 250"). Says nothing about drainage, tanks or land use; the block card says so. |
+| U6 B7 Read | IPCC AR6 WG2 Chapter 6: Cities, settlements and key infrastructure, Executive Summary | https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-6/ | The paragraph beginning "Intersectional, gender-responsive and inclusive action": greatest gains in well-being from prioritising low-income and marginalised residents and targeting informal settlements (high confidence). Also read: urban heat island "can add 2°C to local warming"; unplanned rapid urbanisation as a major driver of risk | Grade 12+ reading level; one paragraph assigned. The chapter's FAQs (6.1 to 6.5) are listed on the page but their text did not open, so they are not assigned. |
+| Library, U6 | Greater Chennai Corporation website | https://chennaicorporation.gov.in/gcc/ | Home page links: Know Your Zone & Division, SWD Network Map, Delimitation of Wards, Climate Budget 2025-2026 | The home page loads. The About, Zones and ward pages returned only site navigation from this session, so no ward figures were read. Its "Climate Action Plan of Chennai" link goes to another site, not opened. |
+
+**Not found, so not on the site:** a checked source for the eris and Pallikaranai account in the Block 1 and Block 2 Stories (the Stories are unchanged and still make those claims); any ward-level data for the Area Data Cards (Census 2011 tables, CMDA documents and OpenStreetMap could not be opened from the session); a student-level reading on displacement in Chennai; a primer on the 15-minute neighborhood (C40 could not be opened).
+
 ## Pending — librarian collaboration
 
 ### U0 Anchor Article specification — ✅ RESOLVED (2026-05-28)
