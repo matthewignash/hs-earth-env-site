@@ -1,0 +1,151 @@
+---
+layout: layouts/base.njk
+title: "Built for the Climate"
+tagline: The Unit 4 summative. Choose a real place and a real building. Design three changes so the building stays comfortable as the climate changes, and prove each choice with data from the Heat Lab.
+extraStylesheets: ["/assets/one-event.css", "/assets/built-for-the-climate.css"]
+breadcrumbs:
+  - { url: /, label: Home }
+  - { url: /units/, label: Units }
+  - { url: /units/unit-4/, label: "Unit 4: Atmosphere & Climate" }
+  - { label: "Built for the Climate" }
+---
+
+<div class="prose">
+
+<div class="callout">
+  <div class="callout-title">When things happen</div>
+  <ul>
+    <li><strong>Task launched, location cards released (Block 5):</strong> {{ collections.teachingBlocks | blockDateLabel(4, 5, rotationDates.days) }}</li>
+    <li><strong>Checkpoint 2: place chosen, site sketch, climate projection (Block 7):</strong> {{ collections.teachingBlocks | blockDateLabel(4, 7, rotationDates.days) }}</li>
+    <li><strong>Checkpoint 3: full draft for peer feedback (Block 11):</strong> {{ collections.teachingBlocks | blockDateLabel(4, 11, rotationDates.days) }}</li>
+    <li><strong>Gallery walk and final submission (Block 12):</strong> {{ collections.teachingBlocks | blockDateLabel(4, 12, rotationDates.days) }}</li>
+  </ul>
+</div>
+
+<h2>Your task</h2>
+<p>Choose a real place and a real building. Design three changes so the building stays comfortable as the climate changes, and prove each choice with data from our Heat Lab. You share your work at a gallery walk in <a href="/units/unit-4/block-12/">Block 12</a>.</p>
+<p><strong>The question:</strong> What gains heat and what stays cool, and how can a building use that to suit its climate?</p>
+{% set submit = { id: "u4-summative", text: "Submit via Google Classroom" } %}{% include "partials/submit-link.njk" %}
+
+<h2>Choosing your place</h2>
+<p>Pick one of the eight <a href="/units/unit-4/location-cards/">location cards</a>, or pitch your own place to Ms. Jayanthi/Mr. Matt by Block 7. You can choose a hot place, a cold place, or a place with both hot and cold seasons. If you choose your home or a family place, name the neighborhood or town only, never a street address.</p>
+
+<h2>Six parts your work must show</h2>
+<ol>
+  <li><strong>The place.</strong> Draw a site plan: a north arrow, where the sun comes from, the surfaces around the building, and who uses it. Add the climate numbers from your card.</li>
+  <li><strong>The changing climate.</strong> One projection for your region, with its scenario and where it comes from (your <a href="/units/unit-4/block-7/">Block 7</a> work).</li>
+  <li><strong>What gains heat and what stays cool.</strong> At least three numbers from your own data or the class data sheet, from at least two Heat Lab stations.</li>
+  <li><strong>Your design.</strong> Three changes to the building. Label each one on a drawing, and link it to a lab finding and the way it moves heat: reflecting sunlight, insulation, shading, thermal mass or evaporation.</li>
+  <li><strong>Trade-offs.</strong> For your changes: what they cost, the upkeep, the energy they save or use, and who benefits or is left out.</li>
+  <li><strong>Would this work in Chennai?</strong> Say what would work in Chennai and what would not, and why. If your place is Chennai, compare with the card whose climate is most different from Chennai's.</li>
+</ol>
+<p>The Heat Lab numbers are in the class data sheet. {% set submit = { id: "u4-classdata", text: "Open the class data sheet", pending: "Class data sheet" } %}{% include "partials/submit-link.njk" %}</p>
+
+<h2>Formats</h2>
+<p>You choose the format. Whatever you choose, your work must be mostly visual: pictures, drawings and data, with short text that explains them.</p>
+<table>
+  <thead><tr><th>Format</th><th>What it looks like</th><th>Good to know</th></tr></thead>
+  <tbody>
+    <tr><td>Poster</td><td>Paper or digital, A3 or larger</td><td>Easiest to display at the gallery walk</td></tr>
+    <tr><td>One-slide infographic</td><td>One large Google Slides page</td><td>Use the poster template your teacher shares</td></tr>
+    <tr><td>Narrated video</td><td>Up to 3 minutes, made in Google Vids</td><td>Needs some time at home; play it on a laptop at the gallery walk</td></tr>
+  </tbody>
+</table>
+<p><strong>Every format must include:</strong></p>
+<ul>
+  <li>a labeled drawing of your building at its site, showing your three changes</li>
+  <li>at least one graph or table of Heat Lab data</li>
+  <li>your sources, listed at the bottom or the end</li>
+</ul>
+
+<h2>The gallery walk (Block 12)</h2>
+<p>You set up your work and stand beside it. Classmates move around the room with a feedback card and ask you two things: which lab finding drove your design, and what is the biggest trade-off. Ms. Jayanthi/Mr. Matt will also ask you one question. The walk is not a test; your teacher marks the work itself.</p>
+
+<h2>Using AI</h2>
+<ul>
+  <li>You may use AI to help you research or check your wording. Fill in the <a href="/student-hub/ai-documentation-template/">AI Documentation Template</a> for any AI use. Work with missing AI documentation is returned as incomplete and is not scored until the documentation arrives. No strand is capped.</li>
+  <li><strong>AI may not make your design drawing.</strong> Draw it by hand or build it in a drawing tool yourself.</li>
+  <li><strong>AI may not make your data.</strong> Every number in part 3 comes from your group or the class data sheet.</li>
+</ul>
+
+<h2>Rubric</h2>
+<p>Your work gets three separate scores, one per strand, each on the 8-point scale. They are reported side by side, such as 6-7-5, and never added together.</p>
+
+<h3>Knowledge and Understanding (K/U)</h3>
+<p><em>The student recalls facts, terms and definitions while also explaining concepts, ideas, processes, themes, and the like. The student learns and performs skills related to their studies.</em></p>
+<table>
+  <thead>
+    <tr><th>7-8 Exemplary</th><th>5-6 Proficient</th><th>3-4 Developing</th><th>1-2 Limited</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Explains accurately how each design change moves heat (reflecting, insulating, shading, storing or evaporating), uses the correct terms, and explains what the climate projection means and why the region is warming.</td><td>Explains how most design changes move heat with only small errors, and describes the projection correctly.</td><td>Names the ways heat moves but explains them with errors or gaps; the projection is given but not explained.</td><td>Little accurate explanation of how heat moves or of the projection.</td></tr>
+  </tbody>
+</table>
+
+<h3>Thinking and Transfer (T/T)</h3>
+<p><em>The student plans for learning by formulating questions, generating ideas, and researching. The student thinks about learning critically by analyzing, interpreting, evaluating, and using other metacognitive skills. The student applies knowledge and skills to unfamiliar or new contexts.</em></p>
+<table>
+  <thead>
+    <tr><th>7-8 Exemplary</th><th>5-6 Proficient</th><th>3-4 Developing</th><th>1-2 Limited</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Every design change is backed by a specific lab number and suits the place's climate; trade-offs are weighed, including who benefits; the Chennai comparison explains clearly why each change would or would not transfer.</td><td>Most changes are backed by lab data and suit the climate; trade-offs and the Chennai comparison are reasonable but less complete.</td><td>Some lab data is used, but changes are not clearly matched to the climate; trade-offs or the Chennai comparison are thin.</td><td>Changes are not linked to data or to the climate; little evaluation.</td></tr>
+  </tbody>
+</table>
+
+<h3>Communication (C)</h3>
+<p><em>The student expresses and organizes ideas in multiple forms. The student adapts communication appropriately to different audiences and forms. The student uses conventions, terminology and vocabulary relevant to the discipline.</em></p>
+<table>
+  <thead>
+    <tr><th>7-8 Exemplary</th><th>5-6 Proficient</th><th>3-4 Developing</th><th>1-2 Limited</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>The visuals carry the argument: a clear labeled site and design drawing, data shown in a well-labeled graph or table, a logical order a visitor can follow without help, correct vocabulary, and all sources cited.</td><td>Visuals are clear and mostly labeled, the order is mostly easy to follow, and sources are cited.</td><td>Visuals are present but hard to follow or poorly labeled; the work leans on text; some sources are missing.</td><td>Mostly text or unclear visuals; little organization; sources missing.</td></tr>
+  </tbody>
+</table>
+
+<section class="plan-sheet" aria-labelledby="plan-h">
+<h2 id="plan-h">Planning template</h2>
+<p>Fill this in before you start your final product. Your teacher checks it at Checkpoint 2 (parts 1 and 2) and Checkpoint 3 (all of it). <button type="button" class="model-button print-button" hidden>Print the planning template and checklist</button></p>
+<table class="plan-table">
+  <thead><tr><th>Part</th><th>My plan</th></tr></thead>
+  <tbody>
+    <tr><td>Place and building</td><td></td></tr>
+    <tr><td>Who uses it</td><td></td></tr>
+    <tr><td>Climate numbers (from the card)</td><td></td></tr>
+    <tr><td>Hot, cold, or both? What does the building need most: to stay cool, to hold heat, or both?</td><td></td></tr>
+    <tr><td>Projection for my region, scenario and source</td><td></td></tr>
+  </tbody>
+</table>
+
+<h3>My three design changes</h3>
+<table class="plan-table">
+  <thead><tr><th>Change</th><th>How it moves heat</th><th>Lab evidence (number, station, own or class data)</th><th>Trade-off</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td></td><td></td><td></td></tr>
+    <tr><td>2</td><td></td><td></td><td></td></tr>
+    <tr><td>3</td><td></td><td></td><td></td></tr>
+  </tbody>
+</table>
+<p><strong>Sentence frame for each change:</strong> In [place], the building needs to <span class="fill-line"></span>, so I chose <span class="fill-line"></span>. In our lab, <span class="fill-line"></span> gained only <span class="fill-line"></span> °C while <span class="fill-line"></span> gained <span class="fill-line"></span> °C, because <span class="fill-line"></span>.</p>
+<p><strong>Would this work in Chennai?</strong> Which change would work there, and which would not? Why? (Think about humidity and how much it cools down at night.)</p>
+
+<h3>Final checklist</h3>
+{% set step = { id: "u4-final", checks: [
+  "My work is mostly visual, in my chosen format",
+  "My site drawing has a north arrow, the sun's direction, the surfaces around the building and who uses it",
+  "I give one climate projection with its scenario and source",
+  "I use at least three lab numbers from at least two stations",
+  "Each of my three changes is labeled on the drawing and linked to a lab finding",
+  "I explain the trade-offs, including who benefits",
+  "I answer \"Would this work in Chennai?\"",
+  "I list my sources and fill in the AI Documentation Template if I used AI",
+  "My design drawing is my own work, not made by AI"
+] } %}
+{% include "partials/step-checks.njk" %}
+</section>
+
+</div>
+
+<script src="/assets/step-checklist.js" defer></script>
+<script src="/assets/print-button.js" defer></script>

@@ -1,0 +1,13 @@
+/* Built for the Climate: the planning template, the location cards and the Heat Lab write-in lines. */
+.fill-line { display: inline-block; min-width: 4em; border-bottom: 1px solid var(--ink-quiet); }
+.plan-table td:empty { height: 3.2em; min-width: 9em; }
+.card-table th { width: 32%; text-transform: none; letter-spacing: 0; }
+.print-button { margin-top: var(--s2); }
+
+/* The print button prints the planning template and checklist on their own. */
+@media print {
+  .print-button { display: none; }
+  .print-plan .topnav, .print-plan .breadcrumbs, .print-plan .page-header, .print-plan .coming-up,
+  .print-plan .site-footer, .print-plan .prose > :not(.plan-sheet) { display: none; }
+  .plan-table td:empty { height: 4.5em; }
+}
