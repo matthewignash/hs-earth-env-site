@@ -1,0 +1,28 @@
+{# The rules every Heat Lab station shares (Unit 4, Stations 2 to 5). #}
+<div class="callout">
+  <div class="callout-title">How every Heat Lab station works</div>
+  <p>Every station asks the same question: <strong>what gained heat, and what stayed cool?</strong> You record your results, then add them to the class data sheet before you leave.</p>
+  <p><strong>Make it a fair test</strong></p>
+  <ul>
+    <li>Every material starts at the same temperature.</li>
+    <li>Every material gets the same sun (or shade) for the same time.</li>
+    <li>Measure the same way each time: the same thermometer, held the same distance away.</li>
+  </ul>
+  <p>If one of these was not true, write it in your notes. It is a limitation, not a mistake.</p>
+  <p><strong>Logging your data</strong></p>
+  <ol>
+    <li>Choose your class and group from the dropdowns on the right tab.</li>
+    <li>Type numbers only, no units. The sheet works out the changes for you.</li>
+    <li>Check the Summary tab: does your result match the class pattern? If not, say why in the notes.</li>
+  </ol>
+  <p>{% set submit = { id: "u4-classdata", text: "Open the class data sheet", pending: "Class data sheet" } %}{% include "partials/submit-link.njk" %}</p>
+  <p><strong>Sentence frame for every station:</strong> <span class="fill-line"></span> gained <span class="fill-line"></span> °C in <span class="fill-line"></span> minutes, but <span class="fill-line"></span> gained only <span class="fill-line"></span> °C, because <span class="fill-line"></span>.</p>
+</div>
+<div class="callout warn">
+  <div class="callout-title">Safety at every station</div>
+  <ul>
+    <li>Never point the thermometer's laser dot at a person, an animal, a window or a mirror. Point it down at what you are measuring.</li>
+    <li>Outside: hat, water, wait in the shade between readings. Tell your teacher straight away if you feel dizzy or sick.</li>
+    <li>Wipe up spilled water at once, so nobody slips.</li>
+  </ul>
+</div>
