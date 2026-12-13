@@ -1,62 +1,67 @@
 ---
 layout: layouts/block-page.njk
+extraStylesheets: ["/assets/block-page.css", "/assets/built-for-the-climate.css"]
 unit: 4
 unitTitle: Atmosphere & Climate
 block: 8
 blocksTotal: 12
-title: "Tipping Points + Feedback Loops"
+title: "Heat Lab A: Windows, Shading and Thermal Mass"
+notebookEntry: "Heat Lab A"
 minutes: 80
 week: 4
 day: B
 strands:
   active: ["T/T Thinking"]
   preview: ["K/U Knowledge"]
-aiPartners:
-  - { slug: climate-modeler, label: "The Climate Modeler" }
-  - { slug: systems-diagrammer, label: "The Systems Diagrammer" }
+aiPartners: []
 breadcrumbs:
   - { url: /, label: Home }
   - { url: /units/unit-4/, label: "Unit 4: Atmosphere & Climate" }
-  - { label: "Block 8: Tipping Points + Feedbacks" }
-prev: { url: /units/unit-4/block-7/, label: "Block 7: Regional Climate + Lock Challenge" }
-next: { url: /units/unit-4/block-9/, label: "Block 9: Adaptation vs. Mitigation" }
+  - { label: "Block 8: Heat Lab A" }
+prev: { url: /units/unit-4/block-7/, label: "Block 7: Regional Climate + Choose Your Place" }
+next: { url: /units/unit-4/block-9/, label: "Block 9: Heat Lab B" }
 unitMapUrl: /units/unit-4/
 bellRinger:
   tag: "Phenomenon hook"
   minutes: 5
   text: |
-    Push a coffee cup slowly toward the edge of the table. For a while, nothing happens. Then, all at once, something irreversible does.<br><strong>Task:</strong> Name one Earth system you suspect works the same way: slow push, sudden shift. Keep it; today gives you the vocabulary.
+    At noon on a beach the sand burns your feet, but the sea is cool. After sunset the sand is cold, and the sea feels warm.<br><strong>Task:</strong> Write one guess: why do sand and water behave so differently? Today's second station tests it.
 standards:
   ngss: ["HS-ESS2-4"]
   ailit: []
-learningIntention: "I can define tipping point, apply sign-and-direction reasoning to a climate feedback loop, and defend a position on whether tipping-point uncertainty should change my Brief's Recommendations."
-successCriteria: ["I can define tipping point.", "I can give one climate example of a tipping point.", "I can run sign-and-direction reasoning on a climate feedback loop.", "I can defend a position on how tipping-point uncertainty should affect my Brief's Recommendations."]
+learningIntention: "I can find where heat gets into a building, compare how fast materials gain and lose heat, and explain the ice-albedo feedback as an example of a tipping point."
+successCriteria: ["I can show with my own data where heat gets into a room.", "I can compare how fast different materials gain heat and lose heat.", "I can say what a tipping point is and give the ice-albedo feedback as an example."]
 ---
 
 <section class="block-section story">
   <span class="section-tag">Story</span>
   <h2>What today is about</h2>
-  <p class="sub">Climate is mostly gradual, but not always.</p>
-  <p>Some thresholds, once crossed, can't easily be uncrossed: <strong>West Antarctic Ice Sheet collapse</strong>, <strong>AMOC (Atlantic Meridional Overturning Circulation) slowdown</strong>, <strong>Amazon dieback</strong>, <strong>permafrost methane release</strong>. These are tipping points. Today: what makes a tipping point "tipping" vs. gradual, and which ones are real risks vs. tail-risk possibilities.</p>
-  <p>Then we apply <a href="/units/unit-1/">Unit 1's</a> feedback-loop muscle to climate-specific feedbacks. <strong>Ice-albedo feedback</strong>: less ice means darker surface, more absorbed radiation, more warming, less ice: positive (amplifying). <strong>Water-vapor feedback</strong>: warmer atmosphere holds more water vapor, which is itself a greenhouse gas: positive. <strong>Permafrost-methane feedback</strong>: warming thaws permafrost, releasing trapped methane, more warming: positive. The <a href="/ai-partners/systems-diagrammer/">Systems Diagrammer</a> from Unit 1 helps with sign-and-direction notation.</p>
-  <p>The block closes with the debate that feeds your <a href="/units/unit-4/assessment-chennai-climate-brief/">Climate Brief's Recommendations section</a>: do tipping-point uncertainties make YOUR Brief's Recommendations more cautious (don't risk crossing thresholds) or more aggressive (act now while gradual mitigation is still possible)? Either position is defensible; the move is to <em>defend</em> it with evidence.</p>
+  <p class="sub">Two Heat Lab stations, and a short reading on tipping points.</p>
+  <p>Station 3 asks where the heat gets into a building, and what stops it best. Station 4 asks which materials heat up fastest, and which hold their heat longest. Both feed the design in <a href="/units/unit-4/assessment-built-for-the-climate/">Built for the Climate</a>.</p>
+  <p>The reading is about <strong>tipping points</strong>: thresholds in the climate system that are hard to reverse once they are crossed. You already know the idea behind one of them. In <a href="/units/unit-4/block-2/">Block 2</a> you saw that dark surfaces absorb more sunlight than bright ones. When sea ice melts, bright ice is replaced by dark ocean, which absorbs more sunlight, which melts more ice. That loop is the <strong>ice-albedo feedback</strong>.</p>
 </section>
 
 <section class="block-section concepts">
   <span class="section-tag">Concepts</span>
   <h2>Before you start the work</h2>
-  <p class="sub">Start with the Read: it names the tipping points. Then we diagram a feedback loop together on the board.</p>
+  <p class="sub">Start with the Read: it names the tipping points and connects them to albedo. Then the stations.</p>
   <div class="entry-grid">
     <a class="entry-card kind-read" href="https://scied.ucar.edu/learning-zone/earth-system/climate-system/key-tipping-points" target="_blank" rel="noopener" style="text-decoration: none; color: inherit;">
       <div class="entry-title">Read (about 8 min)</div>
-      <div>UCAR Center for Science Education: Climate Tipping Points. What a tipping point is, and five examples: the Greenland and Antarctic ice sheets, ocean circulation, permafrost and the Amazon rainforest.</div>
+      <div>UCAR Center for Science Education: Climate Tipping Points. What a tipping point is, and five examples: the Greenland and Antarctic ice sheets, ocean circulation, permafrost and the Amazon rainforest. As you read, find the place where melting ice changes how much sunlight is absorbed.</div>
       <div class="entry-meta">Real link · UCAR Center for Science Education</div>
     </a>
     <div class="entry-card live-activity kind-investigate">
       <span class="live-activity-tag">Live in class</span>
-      <div class="entry-title">Diagram it together (about 15 min)</div>
-      <div>The ice-albedo feedback, drawn on the board with sign-and-direction labels. What reinforces, what dampens, and where the threshold sits. This is the model for your own diagram.</div>
-      <div class="entry-meta">Whole class, on the board.</div>
+      <div class="entry-title">Heat Lab Station 3: Windows and shading</div>
+      <div>Measure real windows in our building: glass in sun and in shade, the floor inside, curtains, and walls on different sides.</div>
+      <div class="entry-meta">Pairs · the steps are in today's work below.</div>
+    </div>
+    <div class="entry-card live-activity kind-investigate">
+      <span class="live-activity-tag">Live in class</span>
+      <div class="entry-title">Heat Lab Station 4: Thermal mass</div>
+      <div>Trays of water, sand and soil: 10 minutes in the sun, then 10 minutes in the shade.</div>
+      <div class="entry-meta">Groups, outside · the steps are in today's work below.</div>
     </div>
   </div>
 </section>
@@ -64,19 +69,76 @@ successCriteria: ["I can define tipping point.", "I can give one climate example
 <section class="block-section do">
   <span class="section-tag">Do</span>
   <h2>Today's work: everyone does this</h2>
-  <p class="sub">At least one labeled feedback diagram for your own challenge.</p>
-  <div class="callout task">
-    <div class="callout-title">The task: One feedback loop for your Brief</div>
-    <p>Choose the climate feedback closest to your adaptation challenge. Two examples: urban heat leads to more air conditioning, which leads to more emissions, which leads to more warming. Sea-level rise lets salt water into coastal aquifers, which leaves less fresh water. Draw the loop with sign-and-direction labels. Add it to the Background section of your Brief.</p>
-  </div>
+  <p class="sub">Both stations. Your teacher tells you which one your group starts with.</p>
+  {% include "partials/heat-lab-rules.njk" %}
+
+  <h3>Station 3: Windows and shading</h3>
+  <p>You measure real windows in our building: glass in sun and in shade, the floor inside, curtains, and walls on different sides. The question is where the heat gets in, and what stops it best.</p>
+  <p><strong>Steps</strong></p>
+  <ol>
+    <li>Find a window in direct sun and one in shade. Measure the glass of each from inside, from about 30 cm away.</li>
+    <li>Measure the floor in the patch of sunlight inside the window, then the floor just outside the patch.</li>
+    <li>If the window has a curtain or blind, close it for 5 minutes and measure the side facing the room.</li>
+    <li>Go outside and measure the wall of the building on two different sides: one in sun, one in shade.</li>
+    <li>For every reading, write which side of the building it is on: north, east, south or west. Your teacher shows you which way is north.</li>
+  </ol>
+  <table>
+  <thead><tr><th>Spot</th><th>Side of building</th><th>Sun or shade</th><th>Surface temperature (°C)</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Glass</td><td></td><td>Sun</td><td></td><td></td></tr>
+    <tr><td>Glass</td><td></td><td>Shade</td><td></td><td></td></tr>
+    <tr><td>Floor beside window</td><td></td><td>Sun</td><td></td><td></td></tr>
+    <tr><td>Floor beside window</td><td></td><td>Shade</td><td></td><td></td></tr>
+    <tr><td>Curtain or blind</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Outside wall</td><td></td><td>Sun</td><td></td><td></td></tr>
+    <tr><td>Outside wall</td><td></td><td>Shade</td><td></td><td></td></tr>
+  </tbody>
+</table>
+  <p>Time of day: <span class="fill-line"></span></p>
+  <p><strong>Questions</strong></p>
+  <ol>
+    <li>How much hotter was the floor in the sun patch than in shade? Where did that energy come from?</li>
+    <li>A curtain inside the window and a shade outside the window can both block the sun. Which one keeps more heat out of the room? Think about where the sunlight has already gone before the curtain stops it.</li>
+    <li>Which side of the building was hottest at this time of day? Would the answer be the same at 8 am, or at 4 pm?</li>
+    <li>In your place on the location cards, which side of a building gets the most sun? (Hint: is your place north or south of the equator?)</li>
+  </ol>
+  <p><strong>Before you leave:</strong> add your readings to the Station 3 tab of the class data sheet.</p>
+
+  <h3>Station 4: Thermal mass</h3>
+  <p>You heat trays of water, sand, soil and brick in the sun for 10 minutes, then move them into shade for 10 minutes. You find out what heats up fastest, and what holds its heat longest.</p>
+  <p><strong>Steps</strong></p>
+  <ol>
+    <li>Fill each tray to the same depth, about 2 cm: water, dry sand, damp soil. Add a brick or tile if your teacher gives you one. Carry bricks with two hands, and wash your hands after handling soil or sand.</li>
+    <li>Leave all trays in the shade for 5 minutes, then measure the surface of each. This is your start temperature.</li>
+    <li>Put all the trays in the sun together. Measure each surface every 2 minutes for 10 minutes.</li>
+    <li>Move all the trays into the shade together. Keep measuring every 2 minutes for another 10 minutes.</li>
+    <li>Draw a line graph: time (minutes) across the bottom, temperature (°C) up the side, one line per material. Shade the part of the graph that was in the sun.</li>
+  </ol>
+  <table>
+  <thead><tr><th>Minutes</th><th>0 (start)</th><th>2</th><th>4</th><th>6</th><th>8</th><th>10 (into shade)</th><th>12</th><th>14</th><th>16</th><th>18</th><th>20</th></tr></thead>
+  <tbody>
+    <tr><td>Water</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Dry sand</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Damp soil</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Brick or tile</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  </tbody>
+</table>
+  <p>On the class data sheet, enter the 0, 10 and 20 minute readings. The sheet works out how much each material gained and lost.</p>
+  <p><strong>Questions</strong></p>
+  <ol>
+    <li>Which material heated up fastest in the sun? Which heated up slowest?</li>
+    <li>Which one lost its heat slowest in the shade?</li>
+    <li>A thick stone wall heats up slowly by day and gives off heat slowly at night. In Jaipur, nights cool down a lot. In Chennai, nights stay above 20 °C. Where would a thick wall help, and where could it make a bedroom hotter at night?</li>
+    <li>How could a building in Seoul use thermal mass in winter?</li>
+  </ol>
+
   <div class="callout support">
     <div class="callout-title">If you want support</div>
-    <p>Sign-and-direction labels come from Unit 1. If you need to see them again, the <a href="/ai-partners/systems-diagrammer/">Systems Diagrammer</a> page shows the notation. Or come to the help table and label one loop with a partner.</p>
+    <p>If the Station 4 graph is hard to start, come to the help table and plot the water line with a partner. Then add the other lines yourself. Ms. Jayanthi/Mr. Matt will be there.</p>
   </div>
   <div class="callout extend">
     <div class="callout-title">If you want to go further</div>
-    <p>Draw one reinforcing loop and one balancing loop for your challenge. Then write 3 to 4 sentences: what does it mean for your Recommendations that both exist? Should a planner assume the system corrects itself?</p>
-    <p>Or ask the <a href="/ai-partners/climate-modeler/">Climate Modeler</a>: "What is the confidence level for [your tipping point]?" Push it on the range of uncertainty. Then decide how that uncertainty changes your Recommendations. Document the conversation in your <a href="/student-hub/ai-documentation-template/">AI Documentation Template</a>.</p>
+    <p>Draw the ice-albedo feedback as a loop, with the Unit 1 conventions: components in boxes, a verb on every arrow, and the sign test. Then write two sentences: how is a dark roof in a hot city like the dark ocean in this loop, and how is it different?</p>
   </div>
   {% include "partials/notebook-cue.njk" %}
 </section>
@@ -84,14 +146,14 @@ successCriteria: ["I can define tipping point.", "I can give one climate example
 <section class="block-section show">
   <span class="section-tag">Show</span>
   <h2>What you're submitting today</h2>
-  <p class="sub">Component 1 (K/U) of the Climate Brief locks today: feedback diagram + Recommendations implication.</p>
+  <p class="sub">Your results from both stations, and one sentence for each.</p>
   <div class="submission-callout">
-    <div class="label">Component 1: climate feedback diagram + Recommendations implication</div>
-    <p>One sign-and-direction-labeled feedback diagram applied to your Brief's challenge. Then two sentences: does this feedback make me <em>more cautious</em> (don't risk crossing thresholds) or <em>more aggressive</em> (act now while gradual mitigation works) in my Brief's Recommendations? Defend it. This is <strong>a K/U component and it locks today</strong>: you get a strand band that becomes part of your overall K/U mark.</p>
+    <div class="label">Stations 3 and 4: results and two sentences</div>
+    <p>Your Station 3 table, your Station 4 table and line graph, and one sentence for each station using the Heat Lab sentence frame. Your numbers also go in the class data sheet.</p>
     {% set submit = { id: "u4-b8", text: "Submit via Google Classroom" } %}{% include "partials/submit-link.njk" %}
   </div>
   <p class="rubric-meta">
-    <strong>Rubric link:</strong> Component 1 is K/U: correct feedback mechanisms, signs, and directions, applied to your specific challenge. It's the first lock in the <a href="/units/unit-4/assessment-chennai-climate-brief/">rolling-summative</a> sequence; the band you get today doesn't re-mark at the end. T/T 7-8 requires "projected impacts reasoned, not just cited"; that's what today's diagram-with-defense rehearses for the Block 10 Evidence + Impacts lock. See the <a href="/foundations/the-rubric/">rubric</a>.
+    <strong>Rubric link:</strong> Today's work is not scored. These numbers are evidence for part 3 of <a href="/units/unit-4/assessment-built-for-the-climate/">Built for the Climate</a>, and the T/T 7-8 band asks for every design change to be backed by a specific lab number. See the <a href="/foundations/the-rubric/">rubric</a>.
   </p>
 </section>
 
