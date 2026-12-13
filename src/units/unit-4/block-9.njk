@@ -1,26 +1,25 @@
 ---
 layout: layouts/block-page.njk
+extraStylesheets: ["/assets/block-page.css", "/assets/built-for-the-climate.css"]
 unit: 4
 unitTitle: Atmosphere & Climate
 block: 9
 blocksTotal: 12
-title: "Adaptation vs. Mitigation: What Chennai Can Actually Do"
-notebookEntry: "Adaptation vs Mitigation"
+title: "Heat Lab B: Evaporative Cooling, Adaptation and Mitigation"
+notebookEntry: "Heat Lab B"
 minutes: 80
 week: 5
 day: A
 strands:
   active: ["T/T Thinking"]
   preview: ["C Communication"]
-aiPartners:
-  - { slug: policy-aide, label: "The Policy Aide" }
-  - { slug: climate-modeler, label: "The Climate Modeler" }
+aiPartners: []
 breadcrumbs:
   - { url: /, label: Home }
   - { url: /units/unit-4/, label: "Unit 4: Atmosphere & Climate" }
-  - { label: "Block 9: Adaptation vs. Mitigation" }
-prev: { url: /units/unit-4/block-8/, label: "Block 8: Tipping Points + Feedbacks" }
-next: { url: /units/unit-4/block-10/, label: "Block 10: Brief Work Day + Worked Example" }
+  - { label: "Block 9: Heat Lab B" }
+prev: { url: /units/unit-4/block-8/, label: "Block 8: Heat Lab A" }
+next: { url: /units/unit-4/block-10/, label: "Block 10: Design Work Day" }
 unitMapUrl: /units/unit-4/
 bellRinger:
   tag: "Phenomenon hook"
@@ -28,24 +27,25 @@ bellRinger:
   text: |
     Two billboards in Chennai: one says 'Plant a tree, save the planet.' The other says 'New AC subsidies for low-income households during heat waves.'<br><strong>Task:</strong> Which billboard is about mitigation, which about adaptation? Are they competing or complementary?
 standards:
-  ngss: ["HS-ESS3-6", "HS-ETS1-3"]
+  ngss: ["HS-ETS1-3"]
   ailit: []
-learningIntention: "I can define and distinguish mitigation and adaptation with one Chennai example each, identify which lever applies to my challenge, and draft 3-5 specific, actionable, evidence-anchored Recommendations."
-successCriteria: ["I can define mitigation and adaptation.", "I can distinguish mitigation from adaptation.", "I can identify which lever applies to my challenge (or both).", "I can defend a position on which is more urgent for my challenge."]
+learningIntention: "I can explain how evaporation cools and why it cools less in humid air, sort the five ways heat moves, and choose the ones that suit my place."
+successCriteria: ["I can explain where the heat goes when a wet cloth cools down.", "I can define mitigation and adaptation and tell them apart.", "I can sort the five ways heat moves by what they do for a building.", "I can choose the ways that suit the climate of my place, and say why."]
 ---
 
 <section class="block-section story">
   <span class="section-tag">Story</span>
   <h2>What today is about</h2>
-  <p class="sub">The defining climate-policy distinction. Today: draft your Brief's Recommendations.</p>
-  <p><strong>Mitigation</strong> = reduce the cause (cut emissions). <strong>Adaptation</strong> = reduce the impact (build resilience to changes already locked in). Both matter, but Chennai (as a city government, not a national one) has far more <em>adaptation</em> levers than mitigation levers. National policy decides on power plants and fuel taxes. The Greater Chennai Corporation decides on drainage, building codes, cooling shelters, mangrove restoration. Data centers belong on this list too: Chennai is a growing data-center hub, and their cooling draws on the same stressed water system the rest of the city shares; the demand side of Block 4's story becomes an adaptation question here.</p>
-  <p>The bell ringer makes the distinction visible: two Chennai billboards, side-by-side. One says "Plant a tree, save the planet." The other says "New AC subsidies for low-income households during heat waves." One is mitigation; one is adaptation. Both could be in the same year's budget. Today you internalize the distinction, then apply it to YOUR challenge by drafting the <a href="/units/unit-4/assessment-chennai-climate-brief/">Brief's Recommendations section</a>: 3-5 specific, evidence-anchored, actionable items.</p>
+  <p class="sub">The last Heat Lab station. Then you put all five stations together and choose what your place needs.</p>
+  <p>Station 5 tests evaporation: a dry cloth and a wet cloth, fanned by hand. It also explains something from Block 2, where the water and the grass stayed cooler than their albedo predicted.</p>
+  <p>Then the defining climate distinction, applied to a building. <strong>Mitigation</strong> reduces the cause of warming: fewer greenhouse gases going into the air. <strong>Adaptation</strong> reduces the impact: living well in the climate that is here or coming. A change to a building can be one, the other, or both. A building that stays cool without air conditioning protects the people inside, and it also uses less electricity.</p>
+  <p>You now have five ways heat moves, one from each station: reflecting sunlight, insulation, shading, thermal mass and evaporation. Today you decide which of them matter for your place in <a href="/units/unit-4/assessment-built-for-the-climate/">Built for the Climate</a>.</p>
 </section>
 
 <section class="block-section concepts">
   <span class="section-tag">Concepts</span>
   <h2>Before you start the work</h2>
-  <p class="sub">Start with the Read: it defines the key words for the block. The whole-class sort comes after it.</p>
+  <p class="sub">Start with the Read: it defines the key words for the block. Then the station.</p>
   <div class="entry-grid">
     <a class="entry-card kind-read" href="https://science.nasa.gov/climate-change/adaptation-mitigation/" target="_blank" rel="noopener" style="text-decoration: none; color: inherit;">
       <div class="entry-title">Read (about 10 min)</div>
@@ -54,9 +54,9 @@ successCriteria: ["I can define mitigation and adaptation.", "I can distinguish 
     </a>
     <div class="entry-card live-activity kind-investigate">
       <span class="live-activity-tag">Live in class</span>
-      <div class="entry-title">Sort it together (about 15 min)</div>
-      <div>Eight example actions, projected one at a time. For each: mitigation, adaptation, or both? Thirty seconds to vote, one minute to discuss.</div>
-      <div class="entry-meta">Whole class, projected.</div>
+      <div class="entry-title">Heat Lab Station 5: Evaporative cooling</div>
+      <div>Fan a dry cloth and a wet cloth for 5 minutes and measure which stays cooler. Then use today's humidity to think about other places.</div>
+      <div class="entry-meta">Pairs · the steps are in today's work below.</div>
     </div>
   </div>
 </section>
@@ -64,20 +64,65 @@ successCriteria: ["I can define mitigation and adaptation.", "I can distinguish 
 <section class="block-section do">
   <span class="section-tag">Do</span>
   <h2>Today's work: everyone does this</h2>
-  <p class="sub">A first draft of your Recommendations section: 3 to 5 items.</p>
+  <p class="sub">Station 5 first, then the sort.</p>
+  {% include "partials/heat-lab-rules.njk" %}
+
+  <h3>Station 5: Evaporative cooling</h3>
+  <p>You fan a dry cloth and a wet cloth and measure which one stays cooler. Then you use today's humidity to predict how well this would work in other places.</p>
+  <p><strong>Steps</strong></p>
+  <ol>
+    <li>Look up today's humidity in Chennai on a weather app and write it down.</li>
+    <li>Lay two identical cotton squares side by side on a tray: one dry, one soaked in room-temperature water and wrung out.</li>
+    <li>Measure both. This is your start temperature.</li>
+    <li>Fan both cloths with a piece of card for 5 minutes, the same way and from the same distance. Swap who fans every minute.</li>
+    <li>Measure both cloths every minute.</li>
+  </ol>
+  <p>Today's humidity: <span class="fill-line"></span> %</p>
+  <table>
+  <thead><tr><th>Cloth</th><th>Start (°C)</th><th>1 min</th><th>2 min</th><th>3 min</th><th>4 min</th><th>5 min (°C)</th><th>Change (°C)</th></tr></thead>
+  <tbody>
+    <tr><td>Dry cloth</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Wet cloth</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  </tbody>
+</table>
+  <p>On the class data sheet, enter the humidity, the start and the 5-minute reading for each cloth.</p>
+  <p><strong>Questions</strong></p>
+  <ol>
+    <li>How much cooler was the wet cloth after 5 minutes? Where did the heat go?</li>
+    <li>In Station 1, the water bucket and the grass stayed cooler than their albedo predicted. Use this station to explain why.</li>
+    <li>On May afternoons in Jaipur, the humidity is about 19%. In Chennai it is often around 70%. Where would a wet cloth, a clay water pot or a wetted screen cool a room better? Why?</li>
+    <li>Name one way a building in your chosen place could use evaporation, or explain why it should not.</li>
+  </ol>
+
   <div class="callout task">
-    <div class="callout-title">The task: Draft your Recommendations</div>
-    <p>Write 3 to 5 recommendations for the Greater Chennai Corporation. Each one must be specific, must be something the city has the power to do, and must point to evidence from your own sources. Label each one adaptation, mitigation, or both. "Raise awareness" is not a recommendation.</p>
+    <div class="callout-title">The task: Sort the five ways heat moves</div>
+    <p>The five ways: reflecting sunlight (Station 1), insulation (Station 2), shading (Station 3), thermal mass (Station 4) and evaporation (Station 5).</p>
+    <ol>
+      <li>Sort the five into three groups: <strong>stays cool</strong>, <strong>slows heat</strong> and <strong>stores heat</strong>. Write one number from the class data sheet beside each one as your evidence.</li>
+      <li>Label each one adaptation, mitigation or both, and give your reason.</li>
+      <li>Choose the ones that matter most for your place. Look at the climate numbers on your card: does the building need to stay cool, to hold heat, or both? Write one sentence for each one you choose, and one sentence for one you reject.</li>
+    </ol>
   </div>
+  <table>
+    <thead><tr><th>Way heat moves</th><th>Stays cool, slows heat or stores heat?</th><th>My evidence (number and station)</th><th>Adaptation, mitigation or both?</th><th>Does my place need it? Why?</th></tr></thead>
+    <tbody>
+      <tr><td>Reflecting sunlight</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Insulation</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Shading</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Thermal mass</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Evaporation</td><td></td><td></td><td></td><td></td></tr>
+    </tbody>
+  </table>
+  <p>If you finish early, start the design table in the <a href="/units/unit-4/assessment-built-for-the-climate/#plan-h">planning template</a>. Block 10 is the design work day.</p>
+
   <div class="callout support">
     <div class="callout-title">If you want support</div>
     <p>If adaptation and mitigation still feel the same, come to the help table and sort five examples with a partner. Ms. Jayanthi/Mr. Matt will be there.</p>
-    <p>A sentence frame: "The city should ___ in ___ by ___, because ___ shows ___."</p>
+    <p>A sentence frame: "My place is <span class="fill-line"></span>, so the building needs to <span class="fill-line"></span>. That means <span class="fill-line"></span> matters more than <span class="fill-line"></span>, because <span class="fill-line"></span>."</p>
   </div>
   <div class="callout extend">
     <div class="callout-title">If you want to go further</div>
-    <p>For each recommendation add: a rough cost (high, medium or low), who benefits, and who carries the burden. The rubric asks for cost, feasibility and equity in the top T/T band.</p>
-    <p>Or paste your draft into the <a href="/ai-partners/policy-aide/">Policy Aide</a>. It will push back on any vague recommendation. Rewrite, then document the conversation in your <a href="/student-hub/ai-documentation-template/">AI Documentation Template</a>.</p>
+    <p>Choose one way that helps in your place and would not help in Chennai, or the other way round. Explain the difference using humidity or how much it cools down at night. This is the start of part 6 of your work, "Would this work in Chennai?"</p>
   </div>
   {% include "partials/notebook-cue.njk" %}
 </section>
@@ -85,14 +130,14 @@ successCriteria: ["I can define mitigation and adaptation.", "I can distinguish 
 <section class="block-section show">
   <span class="section-tag">Show</span>
   <h2>What you're submitting today</h2>
-  <p class="sub">Component 2 (T/T) of the Climate Brief locks today: Recommendations. "Raise awareness" caps this component at 3-4.</p>
+  <p class="sub">Your Station 5 result and your completed sort.</p>
   <div class="submission-callout">
-    <div class="label">Component 2: Recommendations section</div>
-    <p>3-5 items. Each item: <strong>specific action</strong> + <strong>evidence anchor</strong> + <strong>label as adaptation / mitigation / both</strong>. Format: bulleted list. Example of a strong recommendation: "Install monitoring stations at 12 high-vulnerability coastal points along the Cooum estuary; cost ~₹40 lakh; data goes to GCC adaptation desk monthly." Example of a weak one: "Raise awareness about climate change." Don't submit the second kind. This is <strong>a T/T component and it locks today</strong>: the band becomes part of your overall T/T mark.</p>
+    <div class="label">Station 5 result + the five ways, sorted</div>
+    <p>Your Station 5 table, and your sort table with all five rows filled in: the group, your evidence, the label, and whether your place needs it. Your Station 5 numbers also go in the class data sheet.</p>
     {% set submit = { id: "u4-b9", text: "Submit via Google Classroom" } %}{% include "partials/submit-link.njk" %}
   </div>
   <p class="rubric-meta">
-    <strong>Rubric link:</strong> Component 2 is the T/T-primary core of the <a href="/units/unit-4/assessment-chennai-climate-brief/">Brief</a> and the second lock in the rolling-summative sequence. The specificity cap is explicit: vague or unsupported recommendations hold this component's band at 3-4, and that band carries into your overall T/T mark with no end-of-unit re-mark. See the <a href="/foundations/the-rubric/">rubric</a>.
+    <strong>Rubric link:</strong> Today's work is not scored. Matching each change to the climate of the place is the Thinking and Transfer strand of <a href="/units/unit-4/assessment-built-for-the-climate/">Built for the Climate</a>. See the <a href="/foundations/the-rubric/">rubric</a>.
   </p>
 </section>
 

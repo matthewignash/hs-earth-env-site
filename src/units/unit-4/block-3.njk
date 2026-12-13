@@ -1,5 +1,6 @@
 ---
 layout: layouts/block-page.njk
+extraStylesheets: ["/assets/block-page.css", "/assets/built-for-the-climate.css"]
 unit: 4
 unitTitle: Atmosphere & Climate
 block: 3
@@ -17,14 +18,14 @@ breadcrumbs:
   - { url: /, label: Home }
   - { url: /units/unit-4/, label: "Unit 4: Atmosphere & Climate" }
   - { label: "Block 3: The Carbon Cycle" }
-prev: { url: /units/unit-4/block-2/, label: "Block 2: Energy Balance Math" }
+prev: { url: /units/unit-4/block-2/, label: "Block 2: Campus Heat Survey" }
 next: { url: /units/unit-4/block-4/, label: "Block 4: Human Acceleration + Warming Signal" }
 unitMapUrl: /units/unit-4/
 bellRinger:
   tag: "Prior-knowledge probe"
   minutes: 5
   text: |
-    From last block: Earth's energy balance sets the temperature. But what sets the CO₂?<br><strong>Task:</strong> List every place you think carbon is stored on Earth: 60 seconds, go for count. Today we organize your list into a cycle.
+    From Block 1: Earth's energy balance sets the temperature, and CO₂ is part of that balance. But what sets the CO₂?<br><strong>Task:</strong> List every place you think carbon is stored on Earth: 60 seconds, go for count. Today we organize your list into a cycle.
 standards:
   ngss: ["HS-ESS2-6"]
   ailit: []
@@ -37,19 +38,26 @@ successCriteria: ["I can name the four major carbon reservoirs.", "I can sort th
   <h2>What today is about</h2>
   <p class="sub">Carbon doesn't sit still. It moves between reservoirs on wildly different timescales.</p>
   <p>Atmosphere ↔ biosphere on seasonal scales (photosynthesis takes CO₂ out in summer; respiration puts it back in winter). Atmosphere ↔ ocean on decadal scales (the ocean absorbs ~25% of human CO₂ emissions, slowly). Atmosphere ↔ geosphere on million-year scales (rock weathering removes CO₂; volcanic outgassing puts it back). The Keeling curve's seasonal sawtooth pattern is the fast cycle in real time. The 100,000-year ice-age oscillations are partly the slow cycle.</p>
-  <p>Today you build the model. Next class (Block 4) you add humans to it and see what breaks. The distinction between "fast" reservoirs (responsive to human action on human timescales) and "slow" reservoirs (geologic-time only) is foundational to every adaptation-vs-mitigation argument the <a href="/units/unit-4/assessment-chennai-climate-brief/">Climate Brief</a> Recommendations section will make.</p>
+  <p>Today you build the model. Next class (Block 4) you add humans to it and see what breaks. The difference between "fast" reservoirs (which respond to human action on human timescales) and "slow" reservoirs (geologic time only) explains why the warming you design for in <a href="/units/unit-4/assessment-built-for-the-climate/">Built for the Climate</a> will last: carbon added quickly leaves slowly.</p>
+  <p>Before you build the diagram, you watch one pathway happen in a cup. In Breath in the Ocean you breathe carbon dioxide into water and see what it does.</p>
 </section>
 
 <section class="block-section concepts">
   <span class="section-tag">Concepts</span>
   <h2>Before you start the work</h2>
-  <p class="sub">Start with the Read: it has the numbers for your diagram. Then build the diagram.</p>
+  <p class="sub">Start with the Read: it has the numbers for your diagram. Then Breath in the Ocean, then the diagram.</p>
   <div class="entry-grid">
     <a class="entry-card kind-read" href="https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle" target="_blank" rel="noopener" style="text-decoration: none; color: inherit;">
       <div class="entry-title">Read (about 15 min)</div>
       <div>NASA Earth Observatory: The Carbon Cycle. Read two sections, "The Slow Carbon Cycle" and "The Fast Carbon Cycle", and study the diagram of stores and flows. The page was written in 2011, so its CO₂ number is older than the one you will use in Block 4.</div>
       <div class="entry-meta">Real link · NASA Science</div>
     </a>
+    <div class="entry-card live-activity kind-investigate">
+      <span class="live-activity-tag">Live in class</span>
+      <div class="entry-title">Breath in the Ocean (about 20 min)</div>
+      <div>You breathe carbon dioxide into water and watch it turn the water acidic. Then you see why seawater holds out longer.</div>
+      <div class="entry-meta">Pairs, goggles on · the steps are in today's work below.</div>
+    </div>
     <div class="entry-card live-activity kind-investigate">
       <span class="live-activity-tag">Live in class</span>
       <div class="entry-title">Build it (about 30 min)</div>
@@ -62,7 +70,7 @@ successCriteria: ["I can name the four major carbon reservoirs.", "I can sort th
     <div class="entry-required-grid">
     <a class="entry-card" href="/foundations/eal/u4/" style="text-decoration: none; color: inherit;">
       <div class="entry-title">Vocabulary support</div>
-      <div>The U4 pre-teach: 15 terms with definitions and sentence stems. Several are in today's block.</div>
+      <div>The Unit 4 key words, with definitions and sentence starters. Several are in today's block.</div>
       <div class="entry-meta">Real link · Foundations · EAL</div>
     </a>
     </div>
@@ -72,10 +80,68 @@ successCriteria: ["I can name the four major carbon reservoirs.", "I can sort th
 <section class="block-section do">
   <span class="section-tag">Do</span>
   <h2>Today's work: everyone does this</h2>
-  <p class="sub">One carbon-cycle diagram, then the exit ticket on how long carbon stays stored.</p>
+  <p class="sub">Breath in the Ocean first, then the carbon-cycle diagram, then the exit ticket on how long carbon stays stored.</p>
+
+  <div class="callout activity">
+    <div class="callout-title">Activity: Breath in the Ocean (about 20 minutes)</div>
+    <p><strong>The question:</strong> What happens when carbon dioxide from the air meets water, and why does the ocean resist the change?</p>
+    <p><strong>What is happening:</strong> carbon dioxide dissolves in water and makes a weak acid called carbonic acid. <strong>Bromothymol blue</strong> is an indicator: it changes color with acidity.</p>
+    <table>
+  <thead><tr><th>Color</th><th>What it means</th></tr></thead>
+  <tbody>
+    <tr><td>Blue</td><td>Neutral or slightly basic</td></tr>
+    <tr><td>Green</td><td>Starting to turn acidic</td></tr>
+    <tr><td>Yellow</td><td>Acidic</td></tr>
+  </tbody>
+</table>
+    <p>Your breath has about 100 times more carbon dioxide than the air around you, so the change happens in minutes instead of years.</p>
+  </div>
+
+  <div class="callout warn">
+    <div class="callout-title">Safety</div>
+    <ul>
+      <li>Goggles on from the start until the cups are emptied. The indicator stings if it splashes in an eye, and it stains clothes.</li>
+      <li><strong>Breathe out only.</strong> Never suck through the straw.</li>
+      <li>Use your own straw, then put it straight in the bin.</li>
+      <li>Sit down and take normal breaths. Swap with your partner every 30 seconds. If you feel dizzy, stop and breathe normally.</li>
+      <li>If anything splashes in your eye, rinse it at the eyewash for 20 minutes. Your partner tells the teacher while you rinse.</li>
+    </ul>
+  </div>
+
+  <p><strong>Your setup (prepared by your teacher).</strong> Three clear cups, each with the same amount of water and indicator:</p>
+  <ul>
+    <li><strong>Cup A:</strong> plain water. Nobody blows into this one. It shows what "no change" looks like.</li>
+    <li><strong>Cup B:</strong> plain water.</li>
+    <li><strong>Cup C:</strong> the ocean model, water with a small amount of baking soda added.</li>
+  </ul>
+  <p><strong>Steps</strong></p>
+  <ol>
+    <li>Write the starting color of each cup.</li>
+    <li>Blow gently through a straw into Cup B. Your partner times it. Stop when the color is yellow, or at 3 minutes. If it never turns yellow, write the final color and "not yellow after 180 s".</li>
+    <li>Do the same with Cup C.</li>
+    <li>Compare all three cups.</li>
+  </ol>
+  <table>
+  <thead><tr><th>Cup</th><th>Starting color</th><th>Final color</th><th>Time to turn yellow (seconds)</th></tr></thead>
+  <tbody>
+    <tr><td>A: plain water, no breath</td><td></td><td></td><td>Not blown into</td></tr>
+    <tr><td>B: plain water</td><td></td><td></td><td></td></tr>
+    <tr><td>C: ocean model</td><td></td><td></td><td></td></tr>
+  </tbody>
+</table>
+  <p><strong>Teacher demonstration: shell in vinegar.</strong> A seashell has been sitting in vinegar since the start of class. Look at it closely.</p>
+  <p><strong>Questions</strong></p>
+  <ol>
+    <li>What happened to Cup B, and what does the color change tell you?</li>
+    <li>Why did Cup C take longer? In this model, the baking soda stands for something in real seawater. What do you think it does?</li>
+    <li>What happened to the shell in vinegar? What could more acidic seawater mean for corals and shellfish?</li>
+    <li>Name one way our model is different from the real ocean.</li>
+  </ol>
+
   <div class="callout task">
     <div class="callout-title">The task: Four stores, fast and slow</div>
     <p>Draw four boxes: atmosphere, ocean, biosphere (living things and soil) and geosphere (rock). Draw arrows for the main flows between them and write a number on each, from the reading. Use one color for fast pathways and another for slow pathways.</p>
+    <p>Add an arrow from the atmosphere to the ocean, and label it fast or slow. Breath in the Ocean showed you this pathway.</p>
   </div>
   <div class="callout support">
     <div class="callout-title">If you want support</div>
@@ -84,7 +150,7 @@ successCriteria: ["I can name the four major carbon reservoirs.", "I can sort th
   </div>
   <div class="callout extend">
     <div class="callout-title">If you want to go further</div>
-    <p>Label each flow with its timescale: years, decades, thousands of years, or millions of years. Then mark the flows people could change within 30 years. Those are the levers for a city plan.</p>
+    <p>Label each flow with its timescale: years, decades, thousands of years, or millions of years. Then mark the flows people could change within 30 years.</p>
     <p>Or ask the <a href="/ai-partners/climate-modeler/">Climate Modeler</a> one specific question about a store, for example: "What happens to the ocean's carbon uptake if surface water warms by 2°C?" Document the conversation in your <a href="/student-hub/ai-documentation-template/">AI Documentation Template</a>.</p>
   </div>
   {% include "partials/notebook-cue.njk" %}
@@ -100,7 +166,7 @@ successCriteria: ["I can name the four major carbon reservoirs.", "I can sort th
     {% set submit = { id: "u4-b3", text: "Submit via Google Classroom" } %}{% include "partials/submit-link.njk" %}
   </div>
   <p class="rubric-meta">
-    <strong>Rubric link:</strong> Naming reservoirs + timescales accurately is K/U bedrock for the <a href="/units/unit-4/assessment-chennai-climate-brief/">Chennai Climate Brief's Background section</a>. Adaptation reasoning (T/T) depends on you knowing which carbon flows are addressable on a 30-year horizon and which aren't. See the <a href="/foundations/the-rubric/">rubric</a>.
+    <strong>Rubric link:</strong> Naming reservoirs and timescales accurately is Knowledge and Understanding. In <a href="/units/unit-4/assessment-built-for-the-climate/">Built for the Climate</a>, the K/U strand asks you to explain why your region is warming, and the carbon cycle is part of that answer. See the <a href="/foundations/the-rubric/">rubric</a>.
   </p>
 </section>
 

@@ -2,7 +2,101 @@
 
 > **Purpose:** Living status doc. Tells you (and future Claude Code sessions) what's built, what's stubbed, what to build next, and in what order. The charter is in `CLAUDE.md` — do NOT modify that. Update this file at the end of each build session.
 
-**Last updated:** 2026-12-10 (C49 Part B merged into `main` from branch `c49b-u5-u6` and deployed. `main` contains C49 Parts A and B, both live. Open placeholders by unit are counted in the C49 Part B entry below. Unit 7 is not built.)
+**Last updated:** 2026-12-13 (C50, the Unit 4 rebuild, merged into `main` from branch `c50-u4-built-for-the-climate` after bringing in C49 Part B. `main` contains C49 Parts A and B and C50. Unit 7 is not built.)
+
+### 2026-12-13: C50, Unit 4 rebuild around Built for the Climate (branch `c50-u4-built-for-the-climate`, merged into `main`)
+
+Unit 4 now ends with **Built for the Climate** and runs five **Heat Lab** stations. The Chennai Climate Brief and the Policy Panel are retired. Content came from the C50 payload (five files, kept outside this repo). Decisions applied: Policy Aide marked not in use; Block 8 tipping points are a short reading only; checkpoints get written feedback, not a band.
+
+**Step 1, landing.** `units/unit-4/index.njk`: new tagline, anchor question and prose; twelve block cards; a Heat Lab section (five station cards, class data sheet line on key `u4-classdata`); assessment cards for Built for the Climate and the location cards; partners are the Climate Modeler (Blocks 5 to 7), the Source Evaluator and the Skeptic. The debatable guiding question was reworded for a building design.
+
+**Step 2, assessment page.** New `units/unit-4/assessment-built-for-the-climate.njk`: key dates from the rotation data (Blocks 5, 7, 11, 12), the six parts, formats, gallery walk, AI rules, three strand rubrics with the verbatim strand definitions, planning template, final checklist. Submit id `u4-summative`. New `assets/built-for-the-climate.css` (write-in lines, blank table cells, print rules) and `assets/print-button.js`: the button prints the planning template and checklist on their own. The checklist reuses `step-checks.njk` and `step-checklist.js`, so ticks are saved on the device.
+
+**Step 3, location cards.** New `units/unit-4/location-cards.njk`: how to use, the at-a-glance table, eight cards under four climate headings, pitching a place, sources with the check date (13 Dec 2026, a citation date, not a schedule date).
+
+**Step 4, Climate Brief retired.** `assessment-chennai-climate-brief.njk` still builds, with `notRun: true` and the banner "Not used this year. Unit 4 ends with Built for the Climate." `not-run-banner.njk` gained an optional `notRunNote` / `notRunLink` for pages retired for a reason other than the full-length unit. The Block 7 Chennai Climate Action Plan placeholder card is removed.
+
+**Steps 5 to 11, blocks.**
+- **Block 2:** Heat Lab Station 1, the Campus Heat Survey, Checkpoint 1 (`scheduleTag`, so it shows in Coming up). Read card: NASA "Climate and Earth's Energy Budget". The three-planet task and the 280/420/560 ppm Show box are gone.
+- **Block 3:** Breath in the Ocean added before the carbon cycle task; the task gains the atmosphere-to-ocean arrow. Payload question 4 (the same arrow) moved into the task so it is asked once.
+- **Block 5:** launch of Built for the Climate and the location cards; Station 2 (Insulation) in the background; the Policy Aide card is gone.
+- **Block 7:** choose the place, find one projection (IPCC Interactive Atlas or the regional fact sheets), draw the site plan. Checkpoint 2, submit id `u4-b7`.
+- **Block 8:** Heat Lab A, Stations 3 and 4. Tipping points is one Read card with the ice-albedo link to Block 2; the feedback-loop diagram is now the extension.
+- **Block 9:** Heat Lab B, Station 5, then the five-ways sort (stays cool, slows heat, stores heat; adaptation, mitigation or both; which ones the place needs).
+- **Block 10:** design work day: the design table, the sentence frame, the class data Summary tab.
+- **Block 11:** draft and peer feedback, Checkpoint 3, submit id `u4-b11`.
+- **Block 12:** gallery walk, final submission (`u4-summative`), unit reflection.
+- New partial `partials/heat-lab-rules.njk` (fair test, logging, sentence frame, safety) is included in Blocks 5, 8 and 9.
+
+**Choices made where the prompt and payload were silent.** Each is easy to reverse.
+- Block 5 had no scenario task on the C49 page (its task was the top-three challenge list). A short one was written from the block's own success criteria: compare a low and a high scenario on Figure SPM.8 panel (a), then say why each is a projection. The top-three list became "three places from the location cards".
+- Rubrics are laid out as four band columns to match the other assessment pages. The payload has them as band rows; the wording is unchanged.
+- The data-sheet dropdown line says "choose your class", not "pick your section", and tabs other than Surfaces are named by station number, because the payload does not give the tab names.
+- Checkpoint 1's last line is "one sentence of advice for Chennai" (the payload names the Greater Chennai Corporation).
+- The AI literacy pieces from the old Blocks 10 and 11 were kept and reworded: the ten-minute division-of-labour plan (Manage 1, Manage 3) in Block 10, the Revision Trail (Create 3) and the plan follow-up in Block 11. Remove them if the pilot no longer needs them in Unit 4.
+- Standards tags: Blocks 9 to 12 are now HS-ETS1-3 (with SEP-6 on Block 10 and SEP-7 on Blocks 11 and 12). HS-ESS3-6 is no longer tagged on any Unit 4 block and was taken off the Unit 4 row of the standards map.
+- New bell ringers for Blocks 2 (the payload's prediction), 7, 8, 10, 11 and 12. Block 9 keeps the two billboards.
+- Blocks 2, 8, 9 and 12 list no AI partner (`aiPartners: []`), which still shows the "every AI use gets documented" box, as on Unit 1 Block 2b.
+
+**Step 12, every other page.** Files changed:
+- Unit 4 kept blocks: `block-1.njk` (next label, rubric link), `block-4.njk` (next label, rubric link), `block-6.njk` (prev and next labels, Story, extension, rubric link). Blocks 1, 3 and 6 vocabulary cards no longer say "15 terms".
+- `units/index.njk` (Unit 4 card).
+- `foundations/how-the-year-fits-together.njk` (Unit 4 conceptual statements: the third reworded, a fourth added on heat and climate).
+- `foundations/how-this-class-works.njk` (FourThought row: Unit 4 removed, since the Block 9 to 10 FourThought prewriting went with the Brief; first taught is now Unit 5, planned).
+- `foundations/the-rubric.njk` (per-assessment table row).
+- `foundations/for-parents.njk` (three sentences).
+- `foundations/class-expectations.njk`, `welcome.njk`, `defending-your-work.njk` (two lists), `peer-review.njk`: "Policy Panel" replaced by the gallery walk in the lists of formats.
+- `foundations/how-to-use-ai-partners.njk` (Policy Aide row removed).
+- `foundations/standards-map.njk` (Unit 4 row).
+- `foundations/eal/index.njk`, `eal/u4.njk`, `eal/vocabulary.njk`, `eal/teacher-guide.njk` (two table cells and the Unit 4 paragraph).
+- `units/unit-1/assessment-goldilocks-report.njk`, `units/unit-1/block-10.njk` (the list of later defenses; it also named a U3 Engineering Defense and a U6 Planning Board, both removed).
+- `units/unit-5/index.njk`, `unit-5/block-3.njk` (the stretch path now cross-references the IPCC Asia fact sheet), `unit-5/block-8.njk`, `unit-5/block-9.njk`.
+- `units/unit-6/block-10.njk` (two lines).
+- `ai-partners/index.njk` (Policy Aide moved to "Partners not in use this year"), `climate-modeler.njk` (Blocks 5 to 7, reading projections), `policy-aide.njk` (not-in-use callout), `the-skeptic.njk`, `defense-practice-partner.njk`, `engineering-coach.njk` (its Unit 4 mention).
+- `reference/library.njk` (four Value lines).
+- `_data/standardsCatalog.json`: `assessedAt` and `onTrack` for HS-ESS2-4, HS-ESS2-6, HS-ESS3-5, HS-ESS3-6 and HS-ETS1-3 (assessed in Unit 4 by Built for the Climate, parts 4 and 5); Manage 3 names the Built for the Climate plan; the HS-ESS3-6 help link is the Climate Modeler, not the Policy Aide.
+
+**EAL.** `eal/u4.njk` has 22 terms: policy brief removed; albedo, insulation, thermal mass, evaporation, humidity, shading and trade-off added; projection, scenario, adaptation and mitigation kept. **Translation coming (not machine-translated), six terms on `eal/vocabulary.njk`:** albedo, insulation, thermal mass, evaporation, humidity, shading. Trade-off already has translations in the Unit 6 list, and the Unit 4 section links to it. The policy brief entry was removed from the vocabulary page.
+
+**Step 13, data.** `classroomLinks.json`: `u4-classdata` and `u4-summative` added, empty. `u4-b7` and `u4-b11` already existed. `u4-brief`, `u4-b9-fourthought` and `u4-b12` are kept and no longer used by any page. `videos.json` unchanged.
+
+Unit 4 videos to make, by the new block topics:
+- B1: greenhouse mechanism (which gases, natural vs enhanced).
+- B2: how to use the IR thermometer, and what albedo is.
+- B3: fast and slow carbon cycles.
+- B4: the Mauna Loa CO2 record and who Keeling was.
+- B5: what the IPCC is, the five SSP scenarios, the confidence words.
+- B7: why regional climate differs from the global average; how to find a region in the Interactive Atlas.
+- B8: tipping points (ice sheets, AMOC, Amazon, permafrost).
+- B9: mitigation and adaptation, with building examples.
+
+**External links checked (logged in `MEDIA_REVIEW.md`, "U4 rebuild (C50)").** NASA Climate and Earth's Energy Budget (new, Block 2); IPCC WGI Interactive Atlas and the IPCC fact sheets index (new, Block 7, opened in a browser); the eight Wikipedia climate pages on the location cards (200). Kept links re-checked: Figure SPM.8, the Asia fact sheet, UCAR tipping points, NASA mitigation and adaptation. No link failed.
+
+**Step 14, checks on `_site/`.** `npm run build` passes the gate (63 Concepts sections); no gate rule was changed. `npm test`: 17 pass. "climate brief" or "policy panel" in `units/unit-4`: only the retired assessment page. "TBD": none. Em dashes: none. No typed schedule dates in any Unit 4 source file. Block cards: Block 2 is A: Fri Jan 8, B: Mon Jan 11; Block 12 is A: Thu Feb 11, B: Fri Feb 12. No broken internal links on the Unit 4 pages. Block 2, the assessment page and the cards page at 375 px: no sideways scroll, and wide tables scroll inside their own box.
+
+**Review pass (independent read of the built pages against the payload).** Payload numbers, steps, safety lines, tables and rubric text matched; no teacher-only text or section codes found. Fixed afterwards:
+- `foundations/defending-your-work.njk`, `foundations/class-expectations.njk`, `units/unit-5/block-9.njk`: the gallery walk is no longer listed as a defense format (Unit 4 says it is not a test).
+- Unit 4 landing: the Station 1 card no longer gives away the Block 2 prediction; the Block 8 card title matches the page ("Windows, Shading and Thermal Mass").
+- Block 6: "That distinction will appear on the rubric" replaced; the new rubric does not name projection versus prediction.
+- Block 5: the shared station rules and safety box now come before Station 2, as in Blocks 8 and 9.
+- Retired Climate Brief banner no longer says "Not used this year" twice.
+- American spelling on changed lines: practicing, councilor, division-of-labor.
+
+**Merge with C49 Part B.** `main` had gained C49 Part B (Units 5 and 6) after this branch was cut. Eight files overlapped. In each, the C49 Part B text was kept and the Unit 4 wording was applied to it: `foundations/eal/teacher-guide.njk`, `foundations/for-parents.njk`, `units/unit-5/index.njk`, `units/unit-5/block-3.njk` (the extension now compares a source with the IPCC Asia fact sheet from Unit 4 Block 7, since there is no Climate Brief to compare with), `units/unit-5/block-9.njk` (compares the Roundtable with the Unit 1 NASA Committee only), `units/unit-6/block-10.njk`, and the two record files.
+
+**Left open.**
+- Block 2 Checkpoint 1 asks for "advice for Chennai"; the payload says "advice to the Greater Chennai Corporation". Change it back if the named audience matters.
+- Blocks 11 and 12 carry the SEP-7 tag, whose year-wide catalog text says "Assessed: Every defense (C strand)". It reads oddly beside a gallery walk that is not scored as a defense.
+- Block 1 and the landing card say Earth with no atmosphere would be about -18 °C; the Block 2 albedo table (from the payload) says about -19.
+- `foundations/welcome.njk` and `foundations/for-parents.njk` list the gallery walk among the ways units end with "presenting or defending". Left, since a gallery walk is presenting.
+- Outside this repo: share the class data sheet and post its link; paste the Climate Modeler `flintUrl` / `boodleboxUrl` before Block 5; share the one-slide poster template; the Revision Trail template and feedback cards for Blocks 11 and 12.
+- The class data sheet's tab names are not on the site except "Surfaces" and "Summary". If the tabs are named differently from "Station 2", "Station 3", edit Blocks 5 and 8.
+- Blocks 1, 3 and 4 still list the Climate Modeler as an available partner and Block 3's extension still points to it, though the landing page says Blocks 5 to 7. Left as built in C49.
+- HS-ESS3-4 (secondary in the unit plan) and HS-PS3-4 (touched) are not in `standardsCatalog.json`, so they are not tagged.
+- The Defense Practice Partner page (not in use) still quotes its opening message, which names a U4 policy reviewer.
+- Six EAL terms need translations (listed above).
+- The IPCC Interactive Atlas was opened but not driven; try it on a student account before Block 7.
+- The print button was checked for presence only; the printed sheet was not measured on paper.
 
 ### 2026-12-10: C49 Part B, Units 5 and 6 (branch `c49b-u5-u6`, 4 commits, merged and deployed)
 
@@ -114,7 +208,7 @@ Unit 4 videos to make (Watch cards removed):
 - B11 and B12: a sample 4-minute pitch. There is no earlier class to record; make one after this year's panel, with permission.
 
 Unit 4, still open:
-- **B7 Chennai Climate Action Plan excerpt (visible placeholder card).** No student-readable official version was found. Needs a teacher-made excerpt posted in Google Classroom.
+- ~~B7 Chennai Climate Action Plan excerpt (visible placeholder card).~~ Removed in C50; no longer needed.
 - B2: the original Path A (Earth at 280, 420 and 560 ppm) needed an absorption lookup table that has no checked source. The task is now the no-atmosphere temperature of Earth, Venus and Mars from the NASA fact sheets. The block's learning intention still mentions "different GHG concentrations".
 - B4: the human flux numbers (about 10, 1 to 2, 0.4, 1 to 2 GtC a year) were already on the page and are given in class; not re-sourced.
 - B9: the city's own list of adaptation priorities is not on the page, for the same reason as B7.

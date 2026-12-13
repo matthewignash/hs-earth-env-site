@@ -1,73 +1,71 @@
 ---
 layout: layouts/block-page.njk
+extraStylesheets: ["/assets/block-page.css", "/assets/built-for-the-climate.css"]
 unit: 4
 unitTitle: Atmosphere & Climate
 block: 2
 blocksTotal: 12
-title: "Earth's Energy Balance: The Math"
+title: "Campus Heat Survey: What Gets Hottest?"
+notebookEntry: "Campus Heat Survey"
+scheduleTag: "Checkpoint 1"
 minutes: 80
 week: 1
 day: B
 strands:
-  active: ["K/U Knowledge"]
-  preview: ["T/T Thinking"]
-aiPartners:
-  - { slug: climate-modeler, label: "The Climate Modeler" }
+  active: ["T/T Thinking"]
+  preview: ["K/U Knowledge"]
+aiPartners: []
 breadcrumbs:
   - { url: /, label: Home }
   - { url: /units/unit-4/, label: "Unit 4: Atmosphere & Climate" }
-  - { label: "Block 2: Energy Balance Math" }
+  - { label: "Block 2: Campus Heat Survey" }
 prev: { url: /units/unit-4/block-1/, label: "Block 1: The Greenhouse Effect" }
 next: { url: /units/unit-4/block-3/, label: "Block 3: The Carbon Cycle" }
 unitMapUrl: /units/unit-4/
 bellRinger:
-  tag: "Data interpretation"
-  minutes: 5
+  tag: "Prediction check"
+  minutes: 3
   text: |
-    Three numbers, three worlds. Average surface temperature: Venus 464°C, Earth 15°C, Mars −63°C. Venus is closer to the Sun than Earth, but not that much closer.<br><strong>Task:</strong> What could explain a 449-degree gap between neighbors? Write one guess. Today's math answers it.
+    Predict first, alone. Rank these six surfaces from hottest (1) to coolest (6) in the midday sun: asphalt, concrete path, grass, bare soil, white wall, water.<br><strong>Task:</strong> Write your ranking. Then write one sentence: why did you put your number 1 at the top?
 standards:
   ngss: ["HS-ESS2-4"]
   ailit: []
-learningIntention: "I can explain the role of albedo + atmospheric absorption + thermal output in the energy-balance equation, estimate planetary temperature under different GHG concentrations, and explain why this math works for Earth but produces very different outputs for Venus or Mars."
-successCriteria: ["I can explain what albedo, atmospheric absorption, and thermal output each do in the energy-balance equation.", "I can estimate a planet's temperature under different greenhouse-gas concentrations.", "I can explain why the same math gives such different answers for Earth, Venus, and Mars."]
+learningIntention: "I can measure surface temperature fairly, explain the pattern in my data with albedo, and name one thing albedo does not explain."
+successCriteria: ["I can measure the temperature of a surface fairly: three readings, the same distance, the same method.", "I can explain the pattern in my data using albedo.", "I can name one thing in my data that albedo does not explain."]
 ---
 
 <section class="block-section story">
   <span class="section-tag">Story</span>
   <h2>What today is about</h2>
-  <p class="sub">Block 1 was the qualitative version. Today is quantitative.</p>
-  <p>The energy-balance equation (solar input minus albedo-reflected, plus atmospheric trapping, equals thermal output) has a real numerical answer. Plug in the numbers: you get a planetary temperature. Plug in different greenhouse-gas concentrations: you get different temperatures. This is how climate science <em>predicts</em>. Not by hand-waving; by math.</p>
-  <p>Today also connects directly back to <a href="/units/unit-1/">Unit 1</a>. The same energy-balance logic you'll work through here applies to Earth, Mars, and Venus in the <a href="/units/unit-1/assessment-goldilocks-report/">Goldilocks Report</a> habitability framework. Now you have the equations behind the framework, and the <a href="/units/unit-1/habitability-zone-calculator/">Habitability Zone Calculator</a> becomes a checkable model rather than a black box.</p>
+  <p class="sub">Heat Lab Station 1. The question: which surfaces on our campus get hottest in the sun, and why?</p>
+  <p>Today you measure how hot different surfaces on campus get in the midday sun, and explain the pattern with one idea: albedo. This lab is Checkpoint 1 for Unit 4, and its data goes into <a href="/units/unit-4/assessment-built-for-the-climate/">Built for the Climate</a>.</p>
+  <p><strong>Albedo</strong> is the fraction of sunlight a surface reflects. An albedo of 0 means the surface absorbs all the sunlight. An albedo of 1 means it reflects all of it. Earth as a whole has an albedo of about 0.30.</p>
+  <p>This is the first of five Heat Lab stations. Every station asks the same question: what gained heat, and what stayed cool?</p>
 </section>
 
 <section class="block-section concepts">
   <span class="section-tag">Concepts</span>
   <h2>Before you start the work</h2>
-  <p class="sub">Use all of these. The worked example comes first, then you practice with the data table and the calculator.</p>
+  <p class="sub">Start with the Read: it shows how much sunlight Earth reflects and how much it absorbs. Then we go outside and measure.</p>
   <div class="entry-grid">
+    <a class="entry-card kind-read" href="https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/" target="_blank" rel="noopener" style="text-decoration: none; color: inherit;">
+      <div class="entry-title">Read (about 8 min)</div>
+      <div>NASA Earth Observatory: Climate and Earth's Energy Budget. Read the sections "Incoming Sunlight" and "Heating Imbalances". Find the percentage of sunlight Earth reflects back to space, and what the page says about bright snow and ice.</div>
+      <div class="entry-meta">Real link · NASA Science</div>
+    </a>
     <div class="entry-card live-activity kind-investigate">
       <span class="live-activity-tag">Live in class</span>
-      <div class="entry-title">Worked example (about 10 min)</div>
-      <div>The energy-balance calculation, step by step on the board, with one full numerical example for Earth: sunlight arriving, the part reflected (albedo), and the heat the planet gives off.</div>
-      <div class="entry-meta">Whole class, on the board.</div>
+      <div class="entry-title">Campus Heat Survey (about 25 min outside)</div>
+      <div>In pairs, with an infrared thermometer. You measure every site on the route, three readings per site.</div>
+      <div class="entry-meta">Pairs, outside, on the route your teacher shows you.</div>
     </div>
-    <a class="entry-card kind-read" href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" target="_blank" rel="noopener" style="text-decoration: none; color: inherit;">
-      <div class="entry-title">Read (about 5 min)</div>
-      <div>NASA Planetary Fact Sheet. One table with distance from the Sun and mean temperature for every planet. Each planet name links to its own sheet, which gives the albedo and the solar irradiance you need for the calculation.</div>
-      <div class="entry-meta">Real link · NASA Space Science Data Coordinated Archive</div>
-    </a>
-    <a class="entry-card kind-investigate" href="/units/unit-1/habitability-zone-calculator/" style="text-decoration: none; color: inherit;">
-      <div class="entry-title">Interact (about 25 min)</div>
-      <div>The Habitability Zone Calculator from Unit 1. Use it to check your hand calculation: the two should agree within a few degrees.</div>
-      <div class="entry-meta">Real link · Unit 1 simulator.</div>
-    </a>
   </div>
   <div class="entry-required">
     <p class="entry-required-label">Everyone does this</p>
     <div class="entry-required-grid">
     <a class="entry-card" href="/foundations/eal/u4/" style="text-decoration: none; color: inherit;">
       <div class="entry-title">Vocabulary support</div>
-      <div>The U4 pre-teach: 15 terms with definitions and sentence stems. Several are in today's block.</div>
+      <div>The Unit 4 key words, with definitions and sentence starters. Today's word is albedo.</div>
       <div class="entry-meta">Real link · Foundations · EAL</div>
     </a>
     </div>
@@ -77,21 +75,105 @@ successCriteria: ["I can explain what albedo, atmospheric absorption, and therma
 <section class="block-section do">
   <span class="section-tag">Do</span>
   <h2>Today's work: everyone does this</h2>
-  <p class="sub">Three calculations and a two-sentence claim.</p>
-  <div class="callout task">
-    <div class="callout-title">The task: Three planets, no atmosphere</div>
-    <p>Calculate the temperature Earth, Venus and Mars would have with no atmosphere. Take the solar irradiance and albedo for each planet from its NASA fact sheet. Show your work.</p>
-    <p>Check each answer against the Habitability Zone Calculator. Then compare each answer with the real mean temperature in the fact sheet table. The difference is the greenhouse effect. Write two sentences: which planet has the largest difference, and what does that tell you about its atmosphere?</p>
+  <p class="sub">Measure outside, then turn your readings into a graph and a claim.</p>
+
+  <div class="callout warn">
+    <div class="callout-title">Safety: read this before you go outside</div>
+    <ul>
+      <li><strong>The laser dot.</strong> The thermometer shines a small laser dot to show where it is aiming. Never point it at a person, an animal, a window or a car mirror. Hold it above the surface and point it down.</li>
+      <li><strong>Hot surfaces.</strong> Do not touch a surface to check it. Asphalt in the midday sun can be hot enough to burn skin.</li>
+      <li><strong>Sun and heat.</strong> Bring your water bottle and a hat. Wait in the shade between readings. If you feel dizzy, sick or get a headache, go to the shade and tell your teacher straight away.</li>
+      <li><strong>The route.</strong> Stay in your pair and on the route your teacher shows you. Keep away from the driveway and the car park. Be back in the classroom at the time on the board.</li>
+    </ul>
   </div>
+
+  <div class="callout task">
+    <div class="callout-title">The task: Campus Heat Survey</div>
+    <p>Each pair measures every site on the route, three readings per site, in about 25 minutes outside.</p>
+    <p><strong>Each pair takes:</strong> one infrared (IR) thermometer, a clipboard, the data sheet and a pencil. A phone for one photo per site is optional.</p>
+    <p><strong>How to use the IR thermometer</strong></p>
+    <ul>
+      <li>It measures the temperature of a <strong>surface</strong>, not the air.</li>
+      <li>Hold it about 30 cm above the surface and point straight down. The farther away you hold it, the bigger the patch it measures.</li>
+      <li>It cannot see through glass. It measures the glass.</li>
+      <li>Shiny metal gives a reading that is too low. If you measure shiny metal, mark the reading with a star and explain it in the analysis.</li>
+    </ul>
+    <p><strong>Steps</strong></p>
+    <ol>
+      <li>At each site, take three readings on the same surface, about 1 meter apart. Write all three down.</li>
+      <li>Write whether the spot is in sun or shade, and describe its color and material.</li>
+      <li>Move to the next site. Wait in the shade if another pair is measuring.</li>
+      <li>Your teacher records the air temperature in the shade at the start and the end. Copy it into the box below the table.</li>
+    </ol>
+  </div>
+
+  <h3>Data table</h3>
+  <table>
+  <thead><tr><th>Site</th><th>Sun or shade</th><th>Color and material</th><th>Reading 1 (°C)</th><th>Reading 2 (°C)</th><th>Reading 3 (°C)</th><th>Mean (°C)</th><th>Range (°C)</th><th>Albedo (from the reference table)</th></tr></thead>
+  <tbody>
+    <tr><td>Asphalt</td><td>Sun</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Asphalt</td><td>Shade</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Concrete path</td><td>Sun</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>White or light wall</td><td>Sun</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Grass</td><td>Sun</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Grass</td><td>Shade</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Bare soil</td><td>Sun</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Water (bucket left in the sun since morning)</td><td>Sun</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Your choice:</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  </tbody>
+</table>
+  <p>Air temperature in the shade: start <span class="fill-line"></span> °C at <span class="fill-line"></span> (time), end <span class="fill-line"></span> °C at <span class="fill-line"></span> (time).</p>
+  <p><strong>Before you leave:</strong> add your readings to the Surfaces tab of the class data sheet. Choose your class and your site from the dropdowns. The sheet works out your mean, and the Summary tab shows the class average for every site.</p>
+  <p>{% set submit = { id: "u4-classdata", text: "Open the class data sheet", pending: "Class data sheet" } %}{% include "partials/submit-link.njk" %}</p>
+
+  <h3>Albedo reference table</h3>
+  <p>Typical values. A real surface can be a little higher or lower, depending on age, dirt and wetness.</p>
+  <table>
+  <thead><tr><th>Surface</th><th>Typical albedo</th></tr></thead>
+  <tbody>
+    <tr><td>Fresh, black asphalt</td><td>0.04</td></tr>
+    <tr><td>Older, gray asphalt</td><td>0.12</td></tr>
+    <tr><td>Bare soil</td><td>0.17</td></tr>
+    <tr><td>Trees</td><td>0.15 to 0.18</td></tr>
+    <tr><td>Grass</td><td>0.25</td></tr>
+    <tr><td>Older concrete</td><td>about 0.3</td></tr>
+    <tr><td>New, pale concrete</td><td>0.55</td></tr>
+    <tr><td>White wall or white paint</td><td>about 0.7</td></tr>
+    <tr><td>Water, with the sun high</td><td>about 0.06</td></tr>
+  </tbody>
+</table>
+
+  <h3>Work with your data</h3>
+  <p>Back in the classroom, turn your readings into a graph and a claim (about 30 minutes).</p>
+  <ol>
+    <li>Work out the mean and the range for each site. The range is the highest reading minus the lowest. A large range means your three readings disagreed.</li>
+    <li>Make a scatter graph of your <strong>sunny</strong> sites only. Put albedo on the x-axis and mean surface temperature (°C) on the y-axis. Label each point with the site name.</li>
+    <li>Describe the pattern in one sentence: as albedo goes up, surface temperature <span class="fill-line"></span>.</li>
+    <li>Which sunny site does not fit the pattern? Suggest a reason. Hint: think about where the energy goes when water evaporates from a surface, and how much energy water needs to warm up.</li>
+    <li>Compare one surface in sun and in shade. What is the difference in °C? What does that suggest about trees in a city?</li>
+    <li>Look back at your prediction. Which surface surprised you most?</li>
+  </ol>
+
+  <h3>From campus to planet</h3>
+  <p>The Block 1 energy-balance idea works for the whole Earth too. With no atmosphere, Earth's temperature would depend on its albedo like this:</p>
+  <table>
+  <thead><tr><th>Earth's average albedo</th><th>Temperature with no atmosphere (°C)</th></tr></thead>
+  <tbody>
+    <tr><td>0.35 (more ice and cloud)</td><td>about −23</td></tr>
+    <tr><td>0.30 (today)</td><td>about −19</td></tr>
+    <tr><td>0.25 (less ice)</td><td>about −14</td></tr>
+  </tbody>
+</table>
+  <p>Sea ice has a high albedo. Open ocean has a very low one. If warming melts sea ice, what happens to Earth's albedo, and what happens next? Use one number from your campus data in your answer. You will meet this again in <a href="/units/unit-4/block-8/">Block 8</a> as the ice-albedo feedback.</p>
+
   <div class="callout support">
     <div class="callout-title">If you want support</div>
-    <p>If the calculation is not clear yet, come to the help table. Work through the Earth example again with a partner, one step at a time. Ms. Jayanthi/Mr. Matt will be there.</p>
-    <p>Start with the <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html" target="_blank" rel="noopener">Earth Fact Sheet</a>: find "Bond albedo" and "Solar irradiance" first.</p>
+    <p>If the graph is hard to start, come to the help table. Plot your first two points with a partner, then finish the rest yourself. Ms. Jayanthi/Mr. Matt will be there.</p>
+    <p>A sentence frame for your reasoning: "<span class="fill-line"></span> was hotter than <span class="fill-line"></span> because its albedo is <span class="fill-line"></span>, so it absorbs <span class="fill-line"></span> sunlight."</p>
   </div>
   <div class="callout extend">
     <div class="callout-title">If you want to go further</div>
-    <p>Your Venus answer will be very far from the real surface temperature of about 464°C. Explain why in a short paragraph.</p>
-    <p>Or take your Earth calculation to the <a href="/ai-partners/climate-modeler/">Climate Modeler</a>. Ask what your albedo value depends on, and what the real climate has that this equation leaves out. Document the conversation in your <a href="/student-hub/ai-documentation-template/">AI Documentation Template</a>.</p>
+    <p>Use the Summary tab of the class data sheet. Does the class average show the same pattern as your own pair's data? Find the site where your reading is farthest from the class average, and suggest a reason that is about the method.</p>
   </div>
   {% include "partials/notebook-cue.njk" %}
 </section>
@@ -99,14 +181,30 @@ successCriteria: ["I can explain what albedo, atmospheric absorption, and therma
 <section class="block-section show">
   <span class="section-tag">Show</span>
   <h2>What you're submitting today</h2>
-  <p class="sub">Three numbers + two sentences. The numbers have to be correct; the sentences have to be precise.</p>
+  <p class="sub">Checkpoint 1: your data table, your graph and one paragraph.</p>
   <div class="submission-callout">
-    <div class="label">Three temperature calculations + sensitivity claim</div>
-    <p>Three Earth temperatures (at 280 / 420 / 560 ppm CO₂) <strong>with work shown</strong>. Then a 2-sentence claim about temperature-sensitivity: "If CO₂ doubles from 280 to 560 ppm, planetary temperature changes by ___ °C, which is consistent / inconsistent with IPCC equilibrium climate sensitivity estimates of 2-4°C because ___."</p>
+    <div class="label">Checkpoint 1: Campus Heat Survey</div>
+    <p>Hand in your completed data table, your graph and this paragraph. You get written feedback before you start Built for the Climate.</p>
+    <ul>
+      <li><strong>Claim:</strong> one sentence that answers the lab question.</li>
+      <li><strong>Evidence:</strong> at least two numbers from your own data.</li>
+      <li><strong>Reasoning:</strong> explain the pattern using albedo, and name one thing albedo does not explain.</li>
+      <li><strong>Limitation:</strong> one thing about how we measured that could make the data less trustworthy.</li>
+      <li><strong>For Chennai:</strong> one sentence of advice for Chennai about roofs, pavements or trees.</li>
+    </ul>
     {% set submit = { id: "u4-b2", text: "Submit via Google Classroom" } %}{% include "partials/submit-link.njk" %}
   </div>
+  <p><strong>Check your work</strong></p>
+  <ul>
+    <li>My table has three readings, a mean and a range for every site.</li>
+    <li>My graph uses sunny sites only, with labeled axes and units.</li>
+    <li>My evidence quotes my own numbers.</li>
+    <li>My reasoning names one thing albedo does not explain.</li>
+    <li>My limitation is about our method, not "we made mistakes".</li>
+  </ul>
+  <p>The data must be your own. If you use AI to check your graph or your wording, fill in the <a href="/student-hub/ai-documentation-template/">AI Documentation Template</a>.</p>
   <p class="rubric-meta">
-    <strong>Rubric link:</strong> Quantitative reasoning about climate physics is K/U bedrock for the <a href="/units/unit-4/assessment-chennai-climate-brief/">Chennai Climate Brief's Background section</a>. The K/U 7-8 band requires "energy balance, greenhouse effect, carbon cycle correctly applied." See the <a href="/foundations/the-rubric/">rubric</a>.
+    <strong>Rubric link:</strong> Checkpoint 1 practices Thinking and Transfer: using your own data as evidence and judging how far it can be trusted. It gets written feedback, not a score. The same skill is the T/T strand of <a href="/units/unit-4/assessment-built-for-the-climate/">Built for the Climate</a>. See the <a href="/foundations/the-rubric/">rubric</a>.
   </p>
 </section>
 
@@ -114,6 +212,5 @@ successCriteria: ["I can explain what albedo, atmospheric absorption, and therma
   <span class="section-tag">Reflect</span>
   <h2>One question before you leave</h2>
   <p class="sub">Three to five minutes. Your answer is saved to your reflection journal, where you can read back everything you have written this year.</p>
-  <p class="sub">Surface the step that needs Block 3 to build on.</p>
   {% include "partials/reflect.njk" %}
 </section>

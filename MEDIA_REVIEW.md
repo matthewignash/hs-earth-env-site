@@ -251,6 +251,18 @@ Every link opened and read on 2026-12-09. IPCC, Climate.gov and opentextbc.ca re
 
 **Considered and not used:** Earle, Physical Geology 2nd ed., 19.1 (long, and stronger on feedbacks than on the greenhouse effect or carbon cycle); NASA Earth Observatory, Climate and Earth's Energy Budget (19 min, technical); UK Met Office tipping points blog (no permafrost).
 
+### Confirmed: U4 rebuild (C50, placed 2026-12-13)
+
+Every link opened on 2026-12-13. The two IPCC pages refuse automated fetches (403) and were opened in a browser. The Wikipedia pages were checked for a 200 response only; the climate numbers on the location cards come from the payload (checked by Matt on 13 Dec) and were not re-read against the tables.
+
+| Where | Source | URL | What it covers | Notes |
+|---|---|---|---|---|
+| U4 B2 Read | NASA Earth Observatory: Climate and Earth's Energy Budget | https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/ | Incoming sunlight, the 29% reflected by clouds and bright surfaces, reflectivity (albedo) of snow and ice, the ice feedback | Old earthobservatory.nasa.gov/features/EnergyBalance URL redirects here. Long page; two sections assigned ("Incoming Sunlight", "Heating Imbalances"). The word "albedo" appears once; the page mostly says "reflect". Replaces the NASA Planetary Fact Sheet card, which left Block 2 with the three-planet task. |
+| U4 B7 task | IPCC WGI Interactive Atlas | https://interactive-atlas.ipcc.ch/ | Regional projections by warming level and scenario; "Regional information" and "Regional synthesis" entries | Opened in a browser: loads, title "IPCC WGI Interactive Atlas". The map tool itself was not driven. Check it on a student account and the school network before Block 7. |
+| U4 B7 task | IPCC AR6 WG1 Fact Sheets (index) | https://www.ipcc.ch/report/ar6/wg1/resources/factsheets/ | Regional fact sheets: Africa, Asia, Australasia, Central and South America, Europe, Mountains, North and Central America, Ocean, Polar Regions, Small Islands, Urban Areas | Opened in a browser. Covers every region on the location cards (Asia for six cards, Europe for Athens and Oslo). |
+| U4 location cards | Wikipedia climate tables: Chennai, Climate of Singapore, Dubai, Jaipur, Athens, Tokyo, Seoul, Oslo | https://en.wikipedia.org/wiki/Chennai and the seven others listed on the page | 1991 to 2020 averages from the national weather services named on the page | All eight return 200. Dubai's table gives no averaging period; the page says so. |
+
+Kept from the C49 reading pass, still on their blocks: B5 Figure SPM.8, B7 Asia fact sheet, B8 UCAR tipping points, B9 NASA mitigation and adaptation. Re-checked on 2026-12-13: the Asia fact sheet, UCAR and NASA pages returned 200, and Figure SPM.8 loaded in a browser.
 ### Confirmed: U5 reading pass (C49 Part B, placed 2026-12-10)
 
 Every link below was opened and read on 2026-12-10, in a browser from a cloud session. opentextbc.ca refuses plain fetches (403) and answers a real browser. Figures were not viewed; their captions and image descriptions were read.
