@@ -74,7 +74,19 @@ Unit 4 videos to make, by the new block topics:
 
 **Step 14, checks on `_site/`.** `npm run build` passes the gate (63 Concepts sections); no gate rule was changed. `npm test`: 17 pass. "climate brief" or "policy panel" in `units/unit-4`: only the retired assessment page. "TBD": none. Em dashes: none. No typed schedule dates in any Unit 4 source file. Block cards: Block 2 is A: Fri Jan 8, B: Mon Jan 11; Block 12 is A: Thu Feb 11, B: Fri Feb 12. No broken internal links on the Unit 4 pages. Block 2, the assessment page and the cards page at 375 px: no sideways scroll, and wide tables scroll inside their own box.
 
+**Review pass (independent read of the built pages against the payload).** Payload numbers, steps, safety lines, tables and rubric text matched; no teacher-only text or section codes found. Fixed afterwards:
+- `foundations/defending-your-work.njk`, `foundations/class-expectations.njk`, `units/unit-5/block-9.njk`: the gallery walk is no longer listed as a defense format (Unit 4 says it is not a test).
+- Unit 4 landing: the Station 1 card no longer gives away the Block 2 prediction; the Block 8 card title matches the page ("Windows, Shading and Thermal Mass").
+- Block 6: "That distinction will appear on the rubric" replaced; the new rubric does not name projection versus prediction.
+- Block 5: the shared station rules and safety box now come before Station 2, as in Blocks 8 and 9.
+- Retired Climate Brief banner no longer says "Not used this year" twice.
+- American spelling on changed lines: practicing, councilor, division-of-labor.
+
 **Left open.**
+- Block 2 Checkpoint 1 asks for "advice for Chennai"; the payload says "advice to the Greater Chennai Corporation". Change it back if the named audience matters.
+- Blocks 11 and 12 carry the SEP-7 tag, whose year-wide catalog text says "Assessed: Every defense (C strand)". It reads oddly beside a gallery walk that is not scored as a defense.
+- Block 1 and the landing card say Earth with no atmosphere would be about -18 °C; the Block 2 albedo table (from the payload) says about -19.
+- `foundations/welcome.njk` and `foundations/for-parents.njk` list the gallery walk among the ways units end with "presenting or defending". Left, since a gallery walk is presenting.
 - Outside this repo: share the class data sheet and post its link; paste the Climate Modeler `flintUrl` / `boodleboxUrl` before Block 5; share the one-slide poster template; the Revision Trail template and feedback cards for Blocks 11 and 12.
 - The class data sheet's tab names are not on the site except "Surfaces" and "Summary". If the tabs are named differently from "Station 2", "Station 3", edit Blocks 5 and 8.
 - Blocks 1, 3 and 4 still list the Climate Modeler as an available partner and Block 3's extension still points to it, though the landing page says Blocks 5 to 7. Left as built in C49.
