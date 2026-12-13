@@ -130,8 +130,8 @@
     "lens": "CCC-cause",
     "official": "Use a model to describe how variations in the flow of energy into and out of Earth's systems result in changes in climate.",
     "plain": "I can use a model to show how energy in vs. energy out sets Earth's climate.",
-    "assessedAt": "Chennai Climate Brief: the science sections (K/U components)",
-    "onTrack": "Your brief's physics section traces an energy flow, not just names 'greenhouse effect.'",
+    "assessedAt": "Unit 4 Checkpoint 1 (Campus Heat Survey) and Built for the Climate: how each design change moves heat (K/U)",
+    "onTrack": "Your explanation traces where the energy goes, not just names 'albedo' or 'greenhouse effect.'",
     "help": [
       {
         "label": "The Climate Modeler",
@@ -145,7 +145,7 @@
     "lens": "CCC-energy",
     "official": "Develop a quantitative model to describe the cycling of carbon among the hydrosphere, atmosphere, geosphere, and biosphere.",
     "plain": "I can follow carbon through Earth's four spheres, with numbers.",
-    "assessedAt": "Chennai Climate Brief science sections (K/U)",
+    "assessedAt": "Unit 4 Block 3: the carbon cycle diagram and exit ticket. Built for the Climate: why your region is warming (K/U)",
     "onTrack": "You can say where the ~10 GtC/year of human carbon goes, and why the one-way flux matters.",
     "help": [
       {
@@ -164,8 +164,8 @@
     "lens": "CCC-stability",
     "official": "Analyze geoscience data and the results from global climate models to make an evidence-based forecast of the current rate of global or regional climate change and associated future impacts to Earth systems.",
     "plain": "I can use real data and model results to forecast climate change where I live, and say how confident to be.",
-    "assessedAt": "Chennai Climate Brief: the regional-projection components (T/T)",
-    "onTrack": "Your Chennai projections cite data AND name the model's uncertainty: forecast, not prophecy.",
+    "assessedAt": "Unit 4 Checkpoint 2 and Built for the Climate part 2: one projection for your region, with its scenario and source (K/U)",
+    "onTrack": "Your projection names its scenario and its source, and you can say what it does and does not tell you: forecast, not prophecy.",
     "help": [
       {
         "label": "The Climate Modeler",
@@ -179,12 +179,12 @@
     "lens": "CCC-systems",
     "official": "Use a computational representation to illustrate the relationships among Earth systems and how those relationships are being modified due to human activity.",
     "plain": "I can use models and data tools to show how human activity is changing the links between Earth's systems.",
-    "assessedAt": "Chennai Climate Brief: adaptation analysis (T/T) + Policy Panel (C)",
-    "onTrack": "Your recommendation connects a human decision to a system response, with a tool or dataset behind it.",
+    "assessedAt": "Not assessed in Unit 4 this year. The Unit 4 summative, Built for the Climate, assesses HS-ETS1-3.",
+    "onTrack": "You connect a human decision to a system response, with a tool or dataset behind it.",
     "help": [
       {
-        "label": "The Policy Aide",
-        "url": "/ai-partners/policy-aide/"
+        "label": "The Climate Modeler",
+        "url": "/ai-partners/climate-modeler/"
       }
     ]
   },
@@ -231,8 +231,8 @@
     "dimension": "idea",
     "official": "Evaluate a solution to a complex real-world problem based on prioritized criteria and trade-offs that account for a range of constraints, including cost, safety, reliability, and aesthetics, as well as possible social, cultural, and environmental impacts.",
     "plain": "I can judge a design by weighing its trade-offs: cost, safety, who it protects, who it leaves out.",
-    "assessedAt": "Not assessed in Unit 3 this year. The engineering design thread starts in Unit 4 or later. In the full-length unit: Final Defense (C + T/T)",
-    "onTrack": "In the full-length unit: Your defense names what your design sacrifices, not just what it achieves.",
+    "assessedAt": "Unit 4: Built for the Climate, parts 4 and 5, the design and its trade-offs (T/T). Not assessed in Unit 3 this year.",
+    "onTrack": "Each design change is backed by a lab number, and you name what it costs and who is left out, not just what it achieves.",
     "help": [
       {
         "label": "Defending Your Work",
@@ -423,7 +423,7 @@
     "dimension": "ai-literacy",
     "official": "Decompose a problem to determine when and how AI systems should be used to automate or augment tasks (paraphrased; full framework at ailiteracyframework.org)",
     "plain": "I can break a task into steps and say which ones I will do, which AI will do, and why.",
-    "assessedAt": "U3 Block 6 rehearsal; U4 Climate Brief plan; assessed with the U5 Position Paper division-of-labour plan plus a post-hoc check against what actually happened",
+    "assessedAt": "U3 Block 6 rehearsal; U4 Built for the Climate plan (Block 10); assessed with the U5 Position Paper division-of-labour plan plus a post-hoc check against what actually happened",
     "onTrack": "Your plan names a step you kept for yourself and says why AI was the wrong tool for it, not just which steps you handed over.",
     "help": [
       {
