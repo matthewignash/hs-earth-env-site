@@ -263,6 +263,16 @@ Every link opened on 2026-12-13. The two IPCC pages refuse automated fetches (40
 | U4 location cards | Wikipedia climate tables: Chennai, Climate of Singapore, Dubai, Jaipur, Athens, Tokyo, Seoul, Oslo | https://en.wikipedia.org/wiki/Chennai and the seven others listed on the page | 1991 to 2020 averages from the national weather services named on the page | All eight return 200. Dubai's table gives no averaging period; the page says so. |
 
 Kept from the C49 reading pass, still on their blocks: B5 Figure SPM.8, B7 Asia fact sheet, B8 UCAR tipping points, B9 NASA mitigation and adaptation. Re-checked on 2026-12-13: the Asia fact sheet, UCAR and NASA pages returned 200, and Figure SPM.8 loaded in a browser.
+
+### Confirmed: U4 Block 4 graph (C51, placed 2026-12-16)
+
+Both links opened in a browser on 2026-12-16. The graph is linked and opens at its source. No copy, crop, screenshot or embed of it is in this repo: the source's index page allows classroom use and asks for permission before the illustrations go into web documents.
+
+| Where | Source | URL | What it covers | Notes |
+|---|---|---|---|---|
+| U4 B4 Look card, pair task, library | L. Bruce Railsback, Fundamentals of Quaternary Science: "Temperatures from the Last Glacial Maximum to the future" | https://railsback.org/FQS/FQS22katoFutureTemps03.pdf | One page: global temperature from 22,000 years ago to now, the NASA instrumental record at the right edge, the IPCC (2013) range for 2100 and the 2015 Paris cap | Returns 200 as a PDF (about 136 KB) and the title matches the card. The address ends in `03`; the footer printed on the page reads `FQS22katoFutureTemps02.odg 7/2016`. Made in 2016, which is the point of the task: students read it as a source to evaluate. The index page (http://railsback.org/FQS/FQS.html, 200) asks educators who use the illustrations to tell the author by email. A PDF link opens in the browser's viewer on a laptop and may download on a phone. |
+| U4 B4 pair task, question 4 | World Meteorological Organization press release, 14 January 2026: "WMO confirms 2025 was one of warmest years on record" | https://wmo.int/media/press-release/wmo-confirms-2025-was-one-of-warmest-years-record | 2025 was 1.44 °C (plus or minus 0.13 °C) above the 1850 to 1900 average, from eight datasets; 2023 to 2025 averaged 1.48 °C | Returns 200 and says what the task and the Story claim. The Story rounds it to "about 1.4 °C". WMO had not published a 2026 statement on 2026-12-16; it is expected in mid January 2027. If it is out before Block 4, swap this link and the Story figure. |
+
 ### Confirmed: U5 reading pass (C49 Part B, placed 2026-12-10)
 
 Every link below was opened and read on 2026-12-10, in a browser from a cloud session. opentextbc.ca refuses plain fetches (403) and answers a real browser. Figures were not viewed; their captions and image descriptions were read.

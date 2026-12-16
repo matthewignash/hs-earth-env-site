@@ -2,7 +2,33 @@
 
 > **Purpose:** Living status doc. Tells you (and future Claude Code sessions) what's built, what's stubbed, what to build next, and in what order. The charter is in `CLAUDE.md` — do NOT modify that. Update this file at the end of each build session.
 
-**Last updated:** 2026-12-13 (C50, the Unit 4 rebuild, merged into `main` from branch `c50-u4-built-for-the-climate` after bringing in C49 Part B. `main` contains C49 Parts A and B and C50. Unit 7 is not built.)
+**Last updated:** 2026-12-16 (C51, the ice age to now graph on Unit 4 Block 4, on branch `c51-u4-b4-ice-age-graph`: committed, not pushed, not merged. `main` contains C49 Parts A and B and C50. Unit 7 is not built.)
+
+### 2026-12-16: C51, Unit 4 Block 4, the ice age to now graph (branch `c51-u4-b4-ice-age-graph`, not pushed)
+
+Unit 4 Block 4 gains one linked source, Railsback's "Temperatures from the Last Glacial Maximum to the future", and a short pair task that reads it as a source to evaluate. The graph opens at its source. No copy of the image or the PDF is in this repo. No new submission and no new checkpoint.
+
+**DECISION values used.** DECISION 1: `Concepts card plus a short pair task before Build it`. DECISION 2: `update`.
+
+**Step 1, Look card** (`units/unit-4/block-4.njk`). A third Concepts card, "Look (about 8 min, with a partner)", between the Read card and "Build it", with the same `entry-card kind-read` markup as the NOAA card. "Build it" went from about 25 to about 20 minutes. The instruction line now reads "Start with the Read: it is the record behind the block. Then look at the long view with a partner, and add people to the model you built in Block 3." The gate passes: the line still opens with "Start with the Read" and uses no number word.
+
+**Step 2a, pair task.** A new `callout task`, "First, with a partner: how fast is fast?", before "The task: Add the human arrows": five questions, the WMO link for "where are we now", and the line tying questions 4 and 5 to Limitation and Value, linked to the OPVL page. One support line added under "If you want support". Step 2b was not used.
+
+**Step 3, Story.** One sentence added about the longer view. `(~1.2°C warming)` became `(about 1.4 °C above the 1850 to 1900 average in 2025, by the World Meteorological Organization's count)`. The WMO figure is 1.44 °C.
+
+**Every `1.2°C` or `1.2 °C` hit in `src/units/unit-4/`.** One was the warming figure, on Block 4, now changed. The other four are on `location-cards.njk` and are monthly temperatures, not the warming figure, so they stay: lines 29 and 51 (Chennai, January low 21.2 °C) and lines 34 and 132 (Tokyo, January low 1.2 °C). No other page in the unit states the amount of warming as 1.2.
+
+**Step 4, front matter.** One success criterion added at the end: "I can compare how fast Earth warmed after the last ice age with how fast it is warming now." The target bar on the page now counts six.
+
+**Step 5, library and key words.** `reference/library.njk`: the graph is the last entry under U4, in the same Origin, Purpose, Value, Limitations format, link only. `foundations/eal/u4.njk`: neither "Last Glacial Maximum" nor "Holocene" was on the page, so both were added, each with a one-line definition marked "Translation coming" and a sentence stem to fill the table's third column. The page's count went from 22 to 24 terms. Nothing was added to `ealTerms.js` or to the five-language vocabulary page.
+
+**External links, each opened in a browser on 2026-12-16** (logged in `MEDIA_REVIEW.md` under "U4 Block 4 graph (C51)").
+- `https://railsback.org/FQS/FQS22katoFutureTemps03.pdf`: resolves, and the title and content match the card.
+- `https://wmo.int/media/press-release/wmo-confirms-2025-was-one-of-warmest-years-record`: resolves, dated 14 January 2026, gives 1.44 °C above the 1850 to 1900 average. WMO has not published a 2026 statement yet, so the 2025 one is linked.
+
+**Step 6, verified against `_site/`.** `npm run build` passes the gate and `npm test` passes (17 tests). On `_site/units/unit-4/block-4/`: the Railsback link goes to `railsback.org` with `target="_blank" rel="noopener"`; no `<img>` points at that domain; no Railsback file is under `_site/assets/`; no em dash; no "tomorrow" or "tonight". At 375 px the page does not scroll sideways. None of the teacher notes (expected readings, the list of the graph's problems) is on the site.
+
+**Still to do outside this repo.** The optional note to the author; telling Ms. Jayanthi the block gains this task, since the A3 co-planning sheet lists Block 4 as unchanged; swapping in the WMO 2026 figure if it is out before Block 4.
 
 ### 2026-12-13: C50, Unit 4 rebuild around Built for the Climate (branch `c50-u4-built-for-the-climate`, merged into `main`)
 
