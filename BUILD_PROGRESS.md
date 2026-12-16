@@ -2,9 +2,9 @@
 
 > **Purpose:** Living status doc. Tells you (and future Claude Code sessions) what's built, what's stubbed, what to build next, and in what order. The charter is in `CLAUDE.md` — do NOT modify that. Update this file at the end of each build session.
 
-**Last updated:** 2026-12-16 (C51, the ice age to now graph on Unit 4 Block 4, on branch `c51-u4-b4-ice-age-graph`: committed, not pushed, not merged. `main` contains C49 Parts A and B and C50. Unit 7 is not built.)
+**Last updated:** 2026-12-16 (C51, the ice age to now graph on Unit 4 Block 4, merged into `main` from branch `c51-u4-b4-ice-age-graph`, pushed and live. `main` contains C49 Parts A and B, C50 and C51. Unit 7 is not built.)
 
-### 2026-12-16: C51, Unit 4 Block 4, the ice age to now graph (branch `c51-u4-b4-ice-age-graph`, not pushed)
+### 2026-12-16: C51, Unit 4 Block 4, the ice age to now graph (branch `c51-u4-b4-ice-age-graph`, merged into `main` and pushed on 2026-12-16)
 
 Unit 4 Block 4 gains one linked source, Railsback's "Temperatures from the Last Glacial Maximum to the future", and a short pair task that reads it as a source to evaluate. The graph opens at its source. No copy of the image or the PDF is in this repo. No new submission and no new checkpoint.
 
@@ -27,6 +27,8 @@ Unit 4 Block 4 gains one linked source, Railsback's "Temperatures from the Last 
 - `https://wmo.int/media/press-release/wmo-confirms-2025-was-one-of-warmest-years-record`: resolves, dated 14 January 2026, gives 1.44 °C above the 1850 to 1900 average. WMO has not published a 2026 statement yet, so the 2025 one is linked.
 
 **Step 6, verified against `_site/`.** `npm run build` passes the gate and `npm test` passes (17 tests). On `_site/units/unit-4/block-4/`: the Railsback link goes to `railsback.org` with `target="_blank" rel="noopener"`; no `<img>` points at that domain; no Railsback file is under `_site/assets/`; no em dash; no "tomorrow" or "tonight". At 375 px the page does not scroll sideways. None of the teacher notes (expected readings, the list of the graph's problems) is on the site.
+
+**Merged and live.** Fast-forwarded into `main` and pushed on 2026-12-16. The live Block 4 page, the Unit 4 key words page and the library were fetched after the deploy and serve the new content.
 
 **Still to do outside this repo.** The optional note to the author; telling Ms. Jayanthi the block gains this task, since the A3 co-planning sheet lists Block 4 as unchanged; swapping in the WMO 2026 figure if it is out before Block 4.
 
